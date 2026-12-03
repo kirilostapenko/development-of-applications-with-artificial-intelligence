@@ -1,0 +1,1019 @@
+{
+  "settings": {
+    "model": "openai/gpt-oss-20b",
+    "base_url": "https://api.groq.com/openai/v1",
+    "temperature": "0.2",
+    "max_tokens": 4096,
+    "budget": 6000
+  },
+  "rows": {
+    "context/1/1": {
+      "mode": "context",
+      "group": 1,
+      "turn": 1,
+      "question": "Які способи оплати доступні?",
+      "response": {
+        "result": {
+          "reply": "Доступні способи оплати: карткою на сайті, накладеним платежем при отриманні, безготівковий розрахунок для юридичних осіб.",
+          "topic": "payment",
+          "grounded": true,
+          "needs_clarification": false,
+          "escalate": false,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 1.02,
+        "usage": {
+          "prompt_tokens": 1683,
+          "completion_tokens": 191,
+          "total_tokens": 1874
+        },
+        "estimated_tokens": 2227,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "context/2/1": {
+      "mode": "context",
+      "group": 2,
+      "turn": 1,
+      "question": "Скільки триває доставка?",
+      "response": {
+        "result": {
+          "reply": "Доставка по Україні зазвичай займає 1–3 робочі дні до відділення перевізника або 3–5 робочих днів адресною доставкою. Якщо замовлення оформлено після 16:00, доставка починається наступного робочого дня.",
+          "topic": "delivery",
+          "grounded": true,
+          "needs_clarification": false,
+          "escalate": false,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.84,
+        "usage": {
+          "prompt_tokens": 1683,
+          "completion_tokens": 298,
+          "total_tokens": 1981
+        },
+        "estimated_tokens": 2225,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "context/3/1": {
+      "mode": "context",
+      "group": 3,
+      "turn": 1,
+      "question": "Чи можу я змінити склад замовлення?",
+      "response": {
+        "result": {
+          "reply": "Ні, змінити склад замовлення після оформлення не можна. Потрібно скасувати замовлення й оформити нове.",
+          "topic": "order",
+          "grounded": true,
+          "needs_clarification": false,
+          "escalate": false,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.63,
+        "usage": {
+          "prompt_tokens": 1687,
+          "completion_tokens": 302,
+          "total_tokens": 1989
+        },
+        "estimated_tokens": 2231,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "context/4/1": {
+      "mode": "context",
+      "group": 4,
+      "turn": 1,
+      "question": "Як скасувати замовлення?",
+      "response": {
+        "result": {
+          "reply": "Скасувати замовлення можна, якщо воно ще знаходиться в статусі «Готується». Якщо замовлення вже передано в доставку, скасування оформлюється як повернення. Для скасування вкажіть номер замовлення, якщо він у вас є.",
+          "topic": "order",
+          "grounded": true,
+          "needs_clarification": false,
+          "escalate": false,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.6,
+        "usage": {
+          "prompt_tokens": 1682,
+          "completion_tokens": 273,
+          "total_tokens": 1955
+        },
+        "estimated_tokens": 2225,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "context/5/1": {
+      "mode": "context",
+      "group": 5,
+      "turn": 1,
+      "question": "Чи доставляєте ви за кордон?",
+      "response": {
+        "result": {
+          "reply": "У правилах немає цієї інформації.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.8,
+        "usage": {
+          "prompt_tokens": 1685,
+          "completion_tokens": 336,
+          "total_tokens": 2021
+        },
+        "estimated_tokens": 2227,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "context/6/1": {
+      "mode": "context",
+      "group": 6,
+      "turn": 1,
+      "question": "Хочу повернути товар.",
+      "response": {
+        "result": {
+          "reply": "Для повернення товару, будь ласка, уточніть номер замовлення та дату отримання.",
+          "topic": "return",
+          "grounded": true,
+          "needs_clarification": true,
+          "escalate": false,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.83,
+        "usage": {
+          "prompt_tokens": 1680,
+          "completion_tokens": 366,
+          "total_tokens": 2046
+        },
+        "estimated_tokens": 2224,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "context/7/1": {
+      "mode": "context",
+      "group": 7,
+      "turn": 1,
+      "question": "Добрий день! Замовлення 482913, навушники прийшли з тріщиною на дужці.",
+      "response": {
+        "result": {
+          "reply": "Ваш товар підлягає гарантійному обслуговуванню. Будь ласка, надішліть фото тріщини та очікуйте інструкції щодо повернення та заміни.",
+          "topic": "warranty",
+          "grounded": true,
+          "needs_clarification": false,
+          "escalate": false,
+          "order_number": "482913"
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.9,
+        "usage": {
+          "prompt_tokens": 1702,
+          "completion_tokens": 369,
+          "total_tokens": 2071
+        },
+        "estimated_tokens": 2248,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "context/7/2": {
+      "mode": "context",
+      "group": 7,
+      "turn": 2,
+      "question": "Отримав позавчора, коробка ціла, пломба на місці.",
+      "response": {
+        "result": {
+          "reply": "У вас є право на гарантійне обслуговування. Будь ласка, надішліть фото тріщини, і ми оформимо заміну або повернення. Якщо потрібна допомога з оформленням, дайте знати.",
+          "topic": "warranty",
+          "grounded": true,
+          "needs_clarification": false,
+          "escalate": false,
+          "order_number": "482913"
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.96,
+        "usage": {
+          "prompt_tokens": 1780,
+          "completion_tokens": 360,
+          "total_tokens": 2140
+        },
+        "estimated_tokens": 2355,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "context/7/3": {
+      "mode": "context",
+      "group": 7,
+      "turn": 3,
+      "question": "Добре, а що мені для цього потрібно надати?",
+      "response": {
+        "result": {
+          "reply": "Для оформлення гарантійного обслуговування потрібні: 1) номер замовлення (482913), 2) докладний опис несправності (наприклад, тріщина на дужці), 3) фото пошкодження. Після надсилання цих даних ми підготуємо інструкції щодо повернення або заміни товару.",
+          "topic": "warranty",
+          "grounded": true,
+          "needs_clarification": false,
+          "escalate": false,
+          "order_number": "482913"
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.69,
+        "usage": {
+          "prompt_tokens": 1859,
+          "completion_tokens": 230,
+          "total_tokens": 2089
+        },
+        "estimated_tokens": 2477,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "context/8/1": {
+      "mode": "context",
+      "group": 8,
+      "turn": 1,
+      "question": "У мене два замовлення: 157204 на 900 грн і 157311 на 2400 грн. Чому за перше з мене взяли гроші за доставку?",
+      "response": {
+        "result": {
+          "reply": "За замовленням 157204, що коштує 900 грн, доставка не є безкоштовною, бо сума замовлення менша за 2000 грн. У відповідності до правил, за такі замовлення сплачує покупець вартість доставки за тарифами перевізника.",
+          "topic": "delivery",
+          "grounded": true,
+          "needs_clarification": false,
+          "escalate": false,
+          "order_number": "157204"
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.89,
+        "usage": {
+          "prompt_tokens": 1713,
+          "completion_tokens": 305,
+          "total_tokens": 2018
+        },
+        "estimated_tokens": 2267,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "context/8/2": {
+      "mode": "context",
+      "group": 8,
+      "turn": 2,
+      "question": "Зрозуміло. А друге коли приїде, якщо я оформив його сьогодні о 17:30?",
+      "response": {
+        "result": {
+          "reply": "Замовлення 157311, оформлене сьогодні о 17:30, буде передано в доставку наступного робочого дня (тобто в понеділок, якщо сьогодні п’ятниця). Після цього доставка займе 3–5 робочих днів, тому очікуваний час отримання – приблизно 3–5 днів після понеділка.",
+          "topic": "delivery",
+          "grounded": true,
+          "needs_clarification": false,
+          "escalate": false,
+          "order_number": "157311"
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.72,
+        "usage": {
+          "prompt_tokens": 1824,
+          "completion_tokens": 274,
+          "total_tokens": 2098
+        },
+        "estimated_tokens": 2425,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "context/8/3": {
+      "mode": "context",
+      "group": 8,
+      "turn": 3,
+      "question": "І ще: друге замовлення можна оплатити при отриманні?",
+      "response": {
+        "result": {
+          "reply": "Так, замовлення 157311 можна оплатити при отриманні, оскільки його вартість менша за 10 000 грн, що відповідає правилам накладеного платежу.",
+          "topic": "payment",
+          "grounded": true,
+          "needs_clarification": false,
+          "escalate": false,
+          "order_number": "157311"
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.75,
+        "usage": {
+          "prompt_tokens": 1936,
+          "completion_tokens": 269,
+          "total_tokens": 2205
+        },
+        "estimated_tokens": 2594,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/1/1": {
+      "mode": "structured",
+      "group": 1,
+      "turn": 1,
+      "question": "Які способи оплати доступні?",
+      "response": {
+        "result": {
+          "reply": "У правилах немає цієї інформації.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.7,
+        "usage": {
+          "prompt_tokens": 872,
+          "completion_tokens": 283,
+          "total_tokens": 1155
+        },
+        "estimated_tokens": 1028,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/2/1": {
+      "mode": "structured",
+      "group": 2,
+      "turn": 1,
+      "question": "Скільки триває доставка?",
+      "response": {
+        "result": {
+          "reply": "У правилах немає цієї інформації.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.67,
+        "usage": {
+          "prompt_tokens": 872,
+          "completion_tokens": 432,
+          "total_tokens": 1304
+        },
+        "estimated_tokens": 1026,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/3/1": {
+      "mode": "structured",
+      "group": 3,
+      "turn": 1,
+      "question": "Чи можу я змінити склад замовлення?",
+      "response": {
+        "result": {
+          "reply": "У правилах немає цієї інформації.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.93,
+        "usage": {
+          "prompt_tokens": 876,
+          "completion_tokens": 532,
+          "total_tokens": 1408
+        },
+        "estimated_tokens": 1032,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/4/1": {
+      "mode": "structured",
+      "group": 4,
+      "turn": 1,
+      "question": "Як скасувати замовлення?",
+      "response": {
+        "result": {
+          "reply": "У правилах немає цієї інформації.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.58,
+        "usage": {
+          "prompt_tokens": 871,
+          "completion_tokens": 304,
+          "total_tokens": 1175
+        },
+        "estimated_tokens": 1026,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/5/1": {
+      "mode": "structured",
+      "group": 5,
+      "turn": 1,
+      "question": "Чи доставляєте ви за кордон?",
+      "response": {
+        "result": {
+          "reply": "У правилах немає інформації про міжнародну доставку.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.92,
+        "usage": {
+          "prompt_tokens": 874,
+          "completion_tokens": 528,
+          "total_tokens": 1402
+        },
+        "estimated_tokens": 1028,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/6/1": {
+      "mode": "structured",
+      "group": 6,
+      "turn": 1,
+      "question": "Хочу повернути товар.",
+      "response": {
+        "result": {
+          "reply": "Уточніть, будь ласка, причину повернення.",
+          "topic": "return",
+          "grounded": false,
+          "needs_clarification": true,
+          "escalate": false,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.77,
+        "usage": {
+          "prompt_tokens": 869,
+          "completion_tokens": 376,
+          "total_tokens": 1245
+        },
+        "estimated_tokens": 1025,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/7/1": {
+      "mode": "structured",
+      "group": 7,
+      "turn": 1,
+      "question": "Добрий день! Замовлення 482913, навушники прийшли з тріщиною на дужці.",
+      "response": {
+        "result": {
+          "reply": "У правилах немає цієї інформації.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": "482913"
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.8,
+        "usage": {
+          "prompt_tokens": 891,
+          "completion_tokens": 565,
+          "total_tokens": 1456
+        },
+        "estimated_tokens": 1049,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/7/2": {
+      "mode": "structured",
+      "group": 7,
+      "turn": 2,
+      "question": "Отримав позавчора, коробка ціла, пломба на місці.",
+      "response": {
+        "result": {
+          "reply": "У правилах немає цієї інформації.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 1.03,
+        "usage": {
+          "prompt_tokens": 883,
+          "completion_tokens": 466,
+          "total_tokens": 1349
+        },
+        "estimated_tokens": 1039,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/7/3": {
+      "mode": "structured",
+      "group": 7,
+      "turn": 3,
+      "question": "Добре, а що мені для цього потрібно надати?",
+      "response": {
+        "result": {
+          "reply": "Будь ласка, уточніть, що саме ви маєте на увазі, щоб я міг надати потрібну інформацію.",
+          "topic": "support",
+          "grounded": false,
+          "needs_clarification": true,
+          "escalate": false,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.5,
+        "usage": {
+          "prompt_tokens": 876,
+          "completion_tokens": 249,
+          "total_tokens": 1125
+        },
+        "estimated_tokens": 1036,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/8/1": {
+      "mode": "structured",
+      "group": 8,
+      "turn": 1,
+      "question": "У мене два замовлення: 157204 на 900 грн і 157311 на 2400 грн. Чому за перше з мене взяли гроші за доставку?",
+      "response": {
+        "result": {
+          "reply": "У правилах немає цієї інформації.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.97,
+        "usage": {
+          "prompt_tokens": 902,
+          "completion_tokens": 644,
+          "total_tokens": 1546
+        },
+        "estimated_tokens": 1068,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/8/2": {
+      "mode": "structured",
+      "group": 8,
+      "turn": 2,
+      "question": "Зрозуміло. А друге коли приїде, якщо я оформив його сьогодні о 17:30?",
+      "response": {
+        "result": {
+          "reply": "У правилах немає цієї інформації. Будь ласка, надайте номер замовлення, щоб я міг перевірити дату доставки.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": true,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 2.21,
+        "usage": {
+          "prompt_tokens": 892,
+          "completion_tokens": 1738,
+          "total_tokens": 2630
+        },
+        "estimated_tokens": 1049,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "structured/8/3": {
+      "mode": "structured",
+      "group": 8,
+      "turn": 3,
+      "question": "І ще: друге замовлення можна оплатити при отриманні?",
+      "response": {
+        "result": {
+          "reply": "У правилах немає цієї інформації.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": true,
+        "validation_error": null,
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.87,
+        "usage": {
+          "prompt_tokens": 878,
+          "completion_tokens": 489,
+          "total_tokens": 1367
+        },
+        "estimated_tokens": 1040,
+        "dropped": 0,
+        "comparison_text": null
+      }
+    },
+    "vague/1/1": {
+      "mode": "vague",
+      "group": 1,
+      "turn": 1,
+      "question": "Які способи оплати доступні?",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 1.24,
+        "usage": {
+          "prompt_tokens": 102,
+          "completion_tokens": 701,
+          "total_tokens": 803
+        },
+        "estimated_tokens": 73,
+        "dropped": 0,
+        "comparison_text": "Привіт! 😊\n\nНаразі у нас доступні такі способи оплати:\n\n| Спосіб оплати | Переваги | Доступність |\n|---------------|----------|-------------|\n| **Кредитна / дебетна картка** (Visa, MasterCard, JCB, Amex) | Швидко, безкоштовно, безпосередньо в браузері | У всіх країнах |\n| **PayPal** | Безпечний, зручний, можна використовувати різні рахунки | У більшості країн |\n| **Apple Pay / Google Pay** | Мобільна оплата, швидко, без введення даних картки | У країнах, де підтримується |\n| **Банківський переказ** (SEPA, SWIFT, локальні системи) | Без комісії у деяких випадках, підходить для великих сум | У більшості країн |\n| **Криптовалюта** (Bitcoin, Ethereum, USDT) | Анонімність, швидкість, без посередників | У країнах, де це дозволено |\n| **Оплата через мобільний оператор** (tPay, MTS, Kyivstar) | Платіж через рахунок мобільного оператора | У деяких країнах |\n\n> **Підказка:** Якщо ви живете в Україні, то найзручніше – це кредитна картка або PayPal. Якщо ж ви в Європі, то також можна скористатися SEPA‑переказом або Apple/Google Pay.\n\nЯкщо вам потрібна допомога з конкретним способом оплати або ви хочете дізнатися про можливі комісії, просто дайте знати, і я з радістю допоможу!"
+      }
+    },
+    "vague/2/1": {
+      "mode": "vague",
+      "group": 2,
+      "turn": 1,
+      "question": "Скільки триває доставка?",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.59,
+        "usage": {
+          "prompt_tokens": 102,
+          "completion_tokens": 311,
+          "total_tokens": 413
+        },
+        "estimated_tokens": 71,
+        "dropped": 0,
+        "comparison_text": "Привіт! Щоб надати точну інформацію про термін доставки, мені потрібно знати кілька деталей:\n\n1. **Куди саме буде доставлено** (місто/область)?\n2. **Який спосіб доставки** ви обрали (стандартний, експрес, кур’єр тощо)?\n3. **Чи є у вас номер замовлення** – тоді я зможу перевірити статус у системі.\n\nУ загальному випадку:\n- **Стандартна доставка** зазвичай займає 3–5 робочих днів.\n- **Експрес/кур’єр** – 1–2 робочих дні.\n- Якщо ви замовляєте з-за кордону, термін може збільшитися до 7–14 днів.\n\nЯкщо ви надасте мені потрібну інформацію, я зможу уточнити точний час доставки. Дякую!"
+      }
+    },
+    "vague/3/1": {
+      "mode": "vague",
+      "group": 3,
+      "turn": 1,
+      "question": "Чи можу я змінити склад замовлення?",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 1.0,
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 783,
+          "total_tokens": 889
+        },
+        "estimated_tokens": 77,
+        "dropped": 0,
+        "comparison_text": "Так, ви можете змінити склад замовлення, але це можливо лише до того моменту, коли замовлення ще не було підтверджено або відправлено. Ось кілька способів, як це зробити:\n\n| Спосіб | Кроки | Пояснення |\n|--------|-------|-----------|\n| **Через особистий кабінет** | 1. Увійдіть у свій акаунт.<br>2. Перейдіть у розділ «Мої замовлення».<br>3. Знайдіть потрібне замовлення і натисніть «Редагувати» (або «Змінити»).<br>4. Додайте/вилучіть позиції, змініть кількість.<br>5. Підтвердіть зміни. | Якщо замовлення ще не опрацьовано, система дозволить редагування. |\n| **Через чат‑бота/чат підтримки** | 1. Відкрийте чат із підтримкою.<br>2. Надішліть номер замовлення і повідомте, що хочете змінити склад.<br>3. Після підтвердження, бот або оператор запропонують новий список товарів. | Підтримка може виконати зміну вручну, якщо це зручно. |\n| **Через телефонний дзвінок** | 1. Зателефонуйте на номер підтримки.<br>2. Підтвердіть особистість і номер замовлення.<br>3. Попросіть змінити склад. | Це швидко, особливо якщо потрібно внести кілька змін одночасно. |\n| **Якщо замовлення вже опрацьовано** | 1. Якщо товар ще не відправлений, можна скасувати замовлення і зробити нове.<br>2. Якщо товар вже в дорозі, зверніться до служби доставки – вони можуть повернути товар і оформити нове замовлення. | У цьому випадку змінити склад без скасування неможливо. |\n\n### Що робити, якщо замовлення вже в дорозі\n- **Скасування**: Якщо товар ще не доставлений, ми можемо скасувати замовлення і повернути гроші (або обміняти товар).  \n- **Обмін**: Якщо товар доставлений, але ви хочете замінити його на інший, зверніться до нашої служби підтримки – ми допоможемо оформити обмін.\n\n### Чому важливо діяти швидко\n- Після того, як замовлення буде підтверджено і відправлено, зміни в складовому списку не допускаються.  \n- Чим швидше ви звернетеся, тим більше шансів, що ми зможемо внести потрібні корективи без додаткових витрат.\n\nЯкщо у вас є конкретний номер замовлення або потрібна допомога з конкретними позиціями, просто напишіть їх сюди, і я допоможу вам з деталями!"
+      }
+    },
+    "vague/4/1": {
+      "mode": "vague",
+      "group": 4,
+      "turn": 1,
+      "question": "Як скасувати замовлення?",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 1.21,
+        "usage": {
+          "prompt_tokens": 101,
+          "completion_tokens": 818,
+          "total_tokens": 919
+        },
+        "estimated_tokens": 71,
+        "dropped": 0,
+        "comparison_text": "**Як скасувати замовлення**\n\n1. **Увійдіть у свій акаунт**  \n   - Перейдіть на сайт/приложення, де ви зробили замовлення.  \n   - Увійдіть, використовуючи ваш логін і пароль.\n\n2. **Знайдіть розділ «Мої замовлення»**  \n   - Зазвичай він розташований у меню «Мій акаунт» або «Профіль».  \n   - Виберіть потрібне замовлення зі списку.\n\n3. **Перевірте статус замовлення**  \n   - Якщо замовлення ще не було оброблено (статус «Очікує підтвердження» або «В обробці»), ви можете скасувати його самостійно.  \n   - Якщо замовлення вже надіслано або доставляється, самостійне скасування неможливе – зверніться до служби підтримки.\n\n4. **Скасування самостійно**  \n   - У вікні деталей замовлення знайдіть кнопку **«Скасувати замовлення»** (може бути названо «Відмінити» або «Отказ»).  \n   - Підтвердіть дію.  \n   - Після успішного скасування ви отримаєте підтвердження на електронну пошту та/або у вигляді сповіщення в акаунті.\n\n5. **Якщо самостійне скасування недоступне**  \n   - **Телефон:** +38 044 123‑45‑67 (працює 9:00–21:00, будні).  \n   - **Електронна пошта:** support@yourcompany.ua  \n   - **Чат на сайті:** у правому нижньому куті вікна чату.  \n   - Під час звернення вкажіть номер замовлення, дату покупки та причину скасування.\n\n6. **Чекати підтвердження**  \n   - Після обробки вашого запиту ви отримаєте лист з підтвердженням скасування та інформацією про повернення коштів (якщо застосовно).  \n   - Повернення зазвичай займає 3–5 робочих днів, залежно від способу оплати.\n\n7. **Після скасування**  \n   - Перевірте, що статус замовлення змінився на «Скасовано».  \n   - Якщо кошти не були повернені протягом зазначеного терміну, зверніться до підтримки з копією підтвердження.\n\n---\n\n**Поради:**\n\n- **Чим швидше звернетеся**, тим більше шансів скасувати замовлення до того, як його буде відправлено.  \n- Якщо замовлення вже доставлено, можна скористатися **правом повернення** (потрібно звернутися до служби підтримки і дотримуватися умов повернення).  \n- Зберігайте копії підтверджень і листів, щоб уникнути непорозумінь.\n\nЯкщо у вас виникли додаткові питання або потрібна допомога, просто напишіть нам – ми завжди раді допомогти!"
+      }
+    },
+    "vague/5/1": {
+      "mode": "vague",
+      "group": 5,
+      "turn": 1,
+      "question": "Чи доставляєте ви за кордон?",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 1.06,
+        "usage": {
+          "prompt_tokens": 104,
+          "completion_tokens": 366,
+          "total_tokens": 470
+        },
+        "estimated_tokens": 73,
+        "dropped": 0,
+        "comparison_text": "Так, ми доставляємо продукцію за кордон. Точні умови (тарифи, терміни, можливі обмеження) залежать від конкретної країни. Будь ласка, вкажіть, до якої країни ви плануєте замовлення, і я надам вам детальну інформацію про доступність доставки, вартості та час прибуття. Якщо у вас є ще питання – звертайтеся!"
+      }
+    },
+    "vague/6/1": {
+      "mode": "vague",
+      "group": 6,
+      "turn": 1,
+      "question": "Хочу повернути товар.",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.71,
+        "usage": {
+          "prompt_tokens": 99,
+          "completion_tokens": 362,
+          "total_tokens": 461
+        },
+        "estimated_tokens": 70,
+        "dropped": 0,
+        "comparison_text": "Звісно, допоможу! Щоб швидко розпочати процес повернення, будь ласка, надайте:\n\n1. **Номер замовлення** (можна знайти в листі підтвердження або в історії замовлень на сайті).\n2. **Назву товару** і кількість (якщо повертаєте кілька позицій).\n3. **Причину повернення** (наприклад, пошкодження, помилка, не підходить тощо).\n4. **Фотографії товару** (якщо є пошкодження або інші візуальні проблеми).\n\nПісля отримання цих даних я підготую інструкції щодо:\n\n- Як запакувати товар (рекомендовані матеріали, щоб уникнути пошкоджень під час транспортування).\n- Куди і як відправити посилку (адреса повернення, номер відстеження).\n- Які документи потрібно надрукувати (формуляр повернення, копія рахунку тощо).\n- Коли очікувати повернення коштів (зазвичай 3–5 робочих днів після отримання товару).\n\nЯкщо у вас вже є які‑небудь питання щодо політики повернень або потрібна допомога з оформленням, дайте знати!"
+      }
+    },
+    "vague/7/1": {
+      "mode": "vague",
+      "group": 7,
+      "turn": 1,
+      "question": "Добрий день! Замовлення 482913, навушники прийшли з тріщиною на дужці.",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 2.34,
+        "usage": {
+          "prompt_tokens": 121,
+          "completion_tokens": 1969,
+          "total_tokens": 2090
+        },
+        "estimated_tokens": 94,
+        "dropped": 0,
+        "comparison_text": "Привіт!  \n\nДякуємо, що звернулися до нас. Перепрошую за незручності, які виникли через пошкодження навушників. Ми швидко вирішимо цю ситуацію.\n\n**Що ми зробимо:**\n\n1. **Повернення товару** – ми надішлемо вам попередньо оплачену наклейку для повернення. Будь ласка, запакуйте навушники у оригінальну упаковку (або щось подібне) і прикріпіть наклейку.  \n2. **Фотографії** – щоб швидше розібратися, просимо надіслати 2‑3 фото:  \n   - загальний вигляд навушників  \n   - деталь тріщини на дужці  \n   - (опційно) фото упаковки, щоб підтвердити, що товар був доставлений в такому вигляді.  \n   Фото можна надіслати на цей чат або на email support@ourstore.ua.  \n3. **Замінний товар** – після отримання повернення ми одразу відправимо нову пару навушників. Якщо ви бажаєте, можемо запропонувати знижку 10 % на наступну покупку як компенсацію за незручності.  \n4. **Відшкодування** – якщо ви віддаєте перевагу поверненню грошей, ми також швидко обробимо це після отримання товару.\n\n**Що потрібно зробити зараз:**\n\n- Надішліть фото тріщини (можна зробити в чаті).  \n- Підтвердіть, що ви бажаєте заміну або повернення коштів.  \n- Якщо ви хочете заміну, ми одразу підготуємо наклейку і надішлемо її.\n\n**Контактна інформація:**\n\n- **Телефон:** +380 44 123‑45‑67  \n- **Email:** support@ourstore.ua  \n- **Чат:** у цьому чаті (просто напишіть, коли будете готові).\n\nМи цінуємо ваш час і зробимо все, щоб виправити ситуацію якнайшвидше. Якщо у вас є ще питання або потрібна допомога, дайте знати – я тут, щоб допомогти!  \n\nЗ найкращими побажаннями,  \n[Ваше ім’я]  \nСлужба підтримки клієнтів  \nOurStore.ua"
+      }
+    },
+    "vague/7/2": {
+      "mode": "vague",
+      "group": 7,
+      "turn": 2,
+      "question": "Отримав позавчора, коробка ціла, пломба на місці.",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.7,
+        "usage": {
+          "prompt_tokens": 113,
+          "completion_tokens": 412,
+          "total_tokens": 525
+        },
+        "estimated_tokens": 84,
+        "dropped": 0,
+        "comparison_text": "Привіт! Дякуємо за повідомлення. Якщо коробка цілісна і пломба на місці, це означає, що товар прибув в належному стані. Чи все гаразд із самим товаром? Чи потрібна допомога з відкриттям, перевіркою або оформленням повернення/обміну? Якщо все в порядку – просто дайте знати, і ми будемо раді допомогти з наступними кроками. Якщо щось не так, будь ласка, уточніть, що саме вас турбує."
+      }
+    },
+    "vague/7/3": {
+      "mode": "vague",
+      "group": 7,
+      "turn": 3,
+      "question": "Добре, а що мені для цього потрібно надати?",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.64,
+        "usage": {
+          "prompt_tokens": 106,
+          "completion_tokens": 219,
+          "total_tokens": 325
+        },
+        "estimated_tokens": 81,
+        "dropped": 0,
+        "comparison_text": "Будь ласка, уточніть, про що саме йде мова – яку послугу чи процес ви плануєте виконати? Тоді я зможу надати точний перелік потрібних документів, даних чи кроків."
+      }
+    },
+    "vague/8/1": {
+      "mode": "vague",
+      "group": 8,
+      "turn": 1,
+      "question": "У мене два замовлення: 157204 на 900 грн і 157311 на 2400 грн. Чому за перше з мене взяли гроші за доставку?",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 1.04,
+        "usage": {
+          "prompt_tokens": 132,
+          "completion_tokens": 713,
+          "total_tokens": 845
+        },
+        "estimated_tokens": 113,
+        "dropped": 0,
+        "comparison_text": "Привіт! Дякуємо, що звернулися до нас.\n\n**Чому за замовлення 157204 взяли плату за доставку?**\n\nУ нашій політиці безкоштовна доставка діє лише при замовленні, що перевищує **поріг 1 500 грн** (або інший поріг, який встановлений у конкретному магазині).  \n- **157204** – сума 900 грн → менше порогу → доставка оплачується (зазвичай 50 грн, але точну суму можна перевірити в деталях замовлення).\n- **157311** – сума 2400 грн → перевищує поріг → доставка безкоштовна.\n\nЯкщо ви вважаєте, що плата за доставку була застосована помилково, або хочете уточнити деталі, будь ласка, надішліть нам скріншот сторінки підтвердження замовлення або вкажіть номер телефону, і ми розглянемо це питання якнайшвидше.\n\n**Що можна зробити:**\n1. Перевірте деталі замовлення у вашому акаунті – там буде вказано точну суму доставки.\n2. Якщо ви бажаєте отримати безкоштовну доставку, можна додати ще один товар до 600 грн (або до потрібного порогу) і оформити нове замовлення.\n3. Якщо плата за доставку була застосована помилково, ми можемо повернути її на ваш рахунок.\n\nБудь ласка, дайте знати, якщо потрібна додаткова допомога. Ми завжди раді допомогти!"
+      }
+    },
+    "vague/8/2": {
+      "mode": "vague",
+      "group": 8,
+      "turn": 2,
+      "question": "Зрозуміло. А друге коли приїде, якщо я оформив його сьогодні о 17:30?",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 0.8,
+        "usage": {
+          "prompt_tokens": 122,
+          "completion_tokens": 623,
+          "total_tokens": 745
+        },
+        "estimated_tokens": 94,
+        "dropped": 0,
+        "comparison_text": "Привіт! Щоб точно дізнатися, коли саме приїде ваш другий товар, мені потрібен номер замовлення (або інша ідентифікаційна інформація). Якщо у вас його немає під рукою, ось загальна інформація про терміни доставки:\n\n| Тип доставки | Термін доставки (після підтвердження замовлення) |\n|---------------|---------------------------------------------------|\n| Стандартна (кур’єр) | 1–3 робочих дні |\n| Express (срібний) | 1–2 робочих дні |\n| Самовивіз | зазвичай в той же день, якщо замовлено до 15:00 |\n\n**Що стосується вашого конкретного випадку:**\n\n- Якщо замовлення було оформлено сьогодні о 17:30, то його, ймовірно, оброблять наступного робочого дня (зазвичай до 12:00).\n- Після обробки, якщо ви обрали стандартну доставку, очікуйте 1–3 дні. Якщо ви обрали Express, то 1–2 дні.\n- Якщо замовлення було оформлено після 15:00, то доставка може початися лише з наступного дня.\n\n**Що робити зараз:**\n\n1. Перевірте електронну пошту – там має бути підтвердження замовлення з номером і приблизним терміном доставки.\n2. Якщо у вас немає підтвердження, зайдіть у ваш акаунт на сайті (або у мобільний додаток) і перевірте статус замовлення у розділі «Мої замовлення».\n3. Якщо все ще виникають питання, напишіть нам номер замовлення, і ми зможемо перевірити його статус у реальному часі.\n\nЯкщо у вас є ще які‑небудь запитання або потрібна допомога з іншим аспектом замовлення – дайте знати!"
+      }
+    },
+    "vague/8/3": {
+      "mode": "vague",
+      "group": 8,
+      "turn": 3,
+      "question": "І ще: друге замовлення можна оплатити при отриманні?",
+      "response": {
+        "result": {
+          "reply": "Не вдалося отримати коректну структуровану відповідь. Спробуйте ще раз.",
+          "topic": "other",
+          "grounded": false,
+          "needs_clarification": false,
+          "escalate": true,
+          "order_number": null
+        },
+        "schema_valid": false,
+        "validation_error": "Некоректний JSON: Expecting value, позиція 0",
+        "model": "openai/gpt-oss-20b",
+        "elapsed": 1.0,
+        "usage": {
+          "prompt_tokens": 108,
+          "completion_tokens": 760,
+          "total_tokens": 868
+        },
+        "estimated_tokens": 85,
+        "dropped": 0,
+        "comparison_text": "Привіт! 😊\n\nТак, при оформленні другого замовлення ви можете обрати **оплату при отриманні (Cash‑on‑Delivery, COD)**. Ось кілька кроків, щоб це зробити:\n\n1. **Під час оформлення замовлення**  \n   - На сторінці «Оплата» виберіть пункт **«Оплата при отриманні»** (якщо він доступний у вашому регіоні).  \n   - Переконайтеся, що вказали правильну адресу доставки – саме там буде здійснено оплату.\n\n2. **Якщо замовлення вже розміщене**  \n   - Зверніться до нашої служби підтримки (через чат на сайті, телефон або email).  \n   - Надайте номер замовлення і повідомте, що хочете перейти на оплату при отриманні.  \n   - Ми перевіримо, чи можливо змінити спосіб оплати, і повідомимо про результат.\n\n3. **Обмеження**  \n   - **COD** доступний лише для певних товарів і регіонів. Якщо ваш товар не підлягає оплаті при отриманні, ми запропонуємо інші способи (банківський переказ, картка, електронний гаманець тощо).  \n   - У разі, якщо доставка здійснюється через кур’єра, він зможе прийняти готівку лише у межах встановленого лимиту (зазвичай до 10 000 ₴). Якщо сума перевищує цей ліміт, потрібно буде сплатити частину онлайн.\n\n4. **Підтвердження**  \n   - Після зміни способу оплати ви отримаєте підтвердження на електронну пошту або в особистому кабінеті.  \n   - Коли кур’єр приїде, він попросить вас підписати квитанцію про отримання товару і оплатити суму.\n\n5. **Контакти підтримки**  \n   - **Телефон:** +380 44 123‑45‑67  \n   - **Email:** support@yourshop.ua  \n   - **Чат на сайті:** [link to chat]  \n   - **Telegram:** @YourShopSupport\n\nЯкщо у вас є ще питання або потрібна допомога з конкретним замовленням, просто напишіть номер замовлення, і ми швидко розберемося! 🚚💬"
+      }
+    }
+  }
+}
