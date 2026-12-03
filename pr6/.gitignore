@@ -1,0 +1,6 @@
+.env
+.venv/
+index/
+index_backup/
+__pycache__/
+*.pyc
