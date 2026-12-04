@@ -1,0 +1,5072 @@
+[
+  {
+    "id": "restart",
+    "before": {
+      "run_id": "db06c6571d614a9885f1df7d770d791d",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "awaiting_approval",
+      "route": "return",
+      "steps": [
+        {
+          "n": 1,
+          "name": "parse",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "output": "{\"route\":\"return\",\"order_id\":\"10412\",\"product\":\"робот-пилосос\",\"reason\":\"not_suitable\",\"quantity\":1}",
+          "elapsed": 1.4539999999979045,
+          "usage": {
+            "completion_tokens": 316,
+            "prompt_tokens": 379,
+            "total_tokens": 695,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 273,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.043639034,
+            "prompt_time": 0.020041842,
+            "completion_time": 0.336119478,
+            "total_time": 0.35616132
+          },
+          "at": "2026-12-04T09:34:16.208939+00:00"
+        },
+        {
+          "n": 2,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:16.220313+00:00"
+        },
+        {
+          "n": 3,
+          "name": "match_product",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "{\"product\": \"робот-пилосос\", \"items\": [{\"sku\": \"SIR-R10\", \"name\": \"Робот-пилосос «Сіріус R10»\", \"quantity\": 1, \"price\": \"12999.00\"}, {\"sku\": \"SIR-F3\", \"name\": \"Фільтри для «Сіріус R10», 3 шт.\", \"quantity\": 2, \"price\": \"449.00\"}]}",
+          "output": "{\"sku\":\"SIR-R10\"}",
+          "elapsed": 1.4060000000026776,
+          "usage": {
+            "completion_tokens": 225,
+            "prompt_tokens": 303,
+            "total_tokens": 528,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 204,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.450504478,
+            "prompt_time": 0.016130087,
+            "completion_time": 0.240830838,
+            "total_time": 0.256960925
+          },
+          "at": "2026-12-04T09:34:17.639325+00:00"
+        },
+        {
+          "n": 4,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.649563+00:00"
+        },
+        {
+          "n": 5,
+          "name": "list_returns",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": []
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.649563+00:00"
+        },
+        {
+          "n": 6,
+          "name": "get_product",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "sku": "SIR-R10"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "category": "побутова техніка",
+              "price": "12999.00",
+              "weight_kg": 4.8,
+              "warranty_months": 24,
+              "returnable": true,
+              "bulky": false,
+              "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.659276+00:00"
+        },
+        {
+          "n": 7,
+          "name": "route",
+          "kind": "code",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "route": "return",
+            "order_id": "10412",
+            "product": "робот-пилосос",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.659276+00:00"
+        },
+        {
+          "n": 8,
+          "name": "approval",
+          "kind": "human",
+          "status": "waiting",
+          "detail": null,
+          "input": {
+            "summary": "Повернення товару",
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "grounds": {
+              "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "order": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              },
+              "product": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              },
+              "policy": "Перевірено"
+            }
+          },
+          "output": null,
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.669086+00:00"
+        }
+      ],
+      "data": {
+        "parsed": {
+          "route": "return",
+          "order_id": "10412",
+          "product": "робот-пилосос",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "order": {
+          "order_id": "10412",
+          "created_at": "2026-09-25",
+          "status": "delivered",
+          "status_label": "Виконано",
+          "total": "13897.00",
+          "items": [
+            {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "quantity": 1,
+              "price": "12999.00"
+            },
+            {
+              "sku": "SIR-F3",
+              "name": "Фільтри для «Сіріус R10», 3 шт.",
+              "quantity": 2,
+              "price": "449.00"
+            }
+          ],
+          "delivery": {
+            "method": "pickup",
+            "carrier": null,
+            "city": "Кременчук",
+            "tracking": null,
+            "delivered_at": "2026-09-29",
+            "cost": "0.00",
+            "point": "Склад, вул. Промислова, 7"
+          }
+        },
+        "product": {
+          "sku": "SIR-R10",
+          "name": "Робот-пилосос «Сіріус R10»",
+          "category": "побутова техніка",
+          "price": "12999.00",
+          "weight_kg": 4.8,
+          "warranty_months": 24,
+          "returnable": true,
+          "bulky": false,
+          "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+        }
+      },
+      "pending": {
+        "summary": "Повернення товару",
+        "tool": "create_return",
+        "arguments": {
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "grounds": {
+          "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "order": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1,
+                "price": "12999.00"
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2,
+                "price": "449.00"
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "carrier": null,
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29",
+              "cost": "0.00",
+              "point": "Склад, вул. Промислова, 7"
+            }
+          },
+          "product": {
+            "sku": "SIR-R10",
+            "name": "Робот-пилосос «Сіріус R10»",
+            "category": "побутова техніка",
+            "price": "12999.00",
+            "weight_kg": 4.8,
+            "warranty_months": 24,
+            "returnable": true,
+            "bulky": false,
+            "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+          },
+          "policy": "Перевірено"
+        }
+      },
+      "decision": null,
+      "reply": null,
+      "stopped": null,
+      "usage": {
+        "prompt_tokens": 682,
+        "completion_tokens": 541
+      },
+      "elapsed": {
+        "model": 2.860000000000582,
+        "tool": 0.0,
+        "code": 0,
+        "human": 0
+      },
+      "created_at": "2026-12-04T09:34:14.749123+00:00",
+      "updated_at": "2026-12-04T09:34:17.669086+00:00"
+    },
+    "final": {
+      "run_id": "db06c6571d614a9885f1df7d770d791d",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "done",
+      "route": "return",
+      "steps": [
+        {
+          "n": 1,
+          "name": "parse",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "output": "{\"route\":\"return\",\"order_id\":\"10412\",\"product\":\"робот-пилосос\",\"reason\":\"not_suitable\",\"quantity\":1}",
+          "elapsed": 1.4539999999979045,
+          "usage": {
+            "completion_tokens": 316,
+            "prompt_tokens": 379,
+            "total_tokens": 695,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 273,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.043639034,
+            "prompt_time": 0.020041842,
+            "completion_time": 0.336119478,
+            "total_time": 0.35616132
+          },
+          "at": "2026-12-04T09:34:16.208939+00:00"
+        },
+        {
+          "n": 2,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:16.220313+00:00"
+        },
+        {
+          "n": 3,
+          "name": "match_product",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "{\"product\": \"робот-пилосос\", \"items\": [{\"sku\": \"SIR-R10\", \"name\": \"Робот-пилосос «Сіріус R10»\", \"quantity\": 1, \"price\": \"12999.00\"}, {\"sku\": \"SIR-F3\", \"name\": \"Фільтри для «Сіріус R10», 3 шт.\", \"quantity\": 2, \"price\": \"449.00\"}]}",
+          "output": "{\"sku\":\"SIR-R10\"}",
+          "elapsed": 1.4060000000026776,
+          "usage": {
+            "completion_tokens": 225,
+            "prompt_tokens": 303,
+            "total_tokens": 528,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 204,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.450504478,
+            "prompt_time": 0.016130087,
+            "completion_time": 0.240830838,
+            "total_time": 0.256960925
+          },
+          "at": "2026-12-04T09:34:17.639325+00:00"
+        },
+        {
+          "n": 4,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.649563+00:00"
+        },
+        {
+          "n": 5,
+          "name": "list_returns",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": []
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.649563+00:00"
+        },
+        {
+          "n": 6,
+          "name": "get_product",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "sku": "SIR-R10"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "category": "побутова техніка",
+              "price": "12999.00",
+              "weight_kg": 4.8,
+              "warranty_months": 24,
+              "returnable": true,
+              "bulky": false,
+              "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.659276+00:00"
+        },
+        {
+          "n": 7,
+          "name": "route",
+          "kind": "code",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "route": "return",
+            "order_id": "10412",
+            "product": "робот-пилосос",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.659276+00:00"
+        },
+        {
+          "n": 8,
+          "name": "approval",
+          "kind": "human",
+          "status": "waiting",
+          "detail": null,
+          "input": {
+            "summary": "Повернення товару",
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "grounds": {
+              "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "order": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              },
+              "product": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              },
+              "policy": "Перевірено"
+            }
+          },
+          "output": null,
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.669086+00:00"
+        },
+        {
+          "n": 9,
+          "name": "decision",
+          "kind": "human",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "summary": "Повернення товару",
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "grounds": {
+              "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "order": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              },
+              "product": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              },
+              "policy": "Перевірено"
+            }
+          },
+          "output": {
+            "approve": true,
+            "comment": "Тест оператора",
+            "operator": "demo",
+            "at": "2026-12-04T09:34:17.669086+00:00"
+          },
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.669086+00:00"
+        },
+        {
+          "n": 10,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.679097+00:00"
+        },
+        {
+          "n": 11,
+          "name": "list_returns",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": []
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.688925+00:00"
+        },
+        {
+          "n": 12,
+          "name": "get_product",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "sku": "SIR-R10"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "category": "побутова техніка",
+              "price": "12999.00",
+              "weight_kg": 4.8,
+              "warranty_months": 24,
+              "returnable": true,
+              "bulky": false,
+              "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.688925+00:00"
+        },
+        {
+          "n": 13,
+          "name": "create_return",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "return_id": "R-5001",
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "quantity": 1,
+              "reason": "not_suitable",
+              "status": "created",
+              "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+            }
+          },
+          "elapsed": 0.01600000000325963,
+          "usage": null,
+          "at": "2026-12-04T09:34:17.708540+00:00"
+        },
+        {
+          "n": 14,
+          "name": "reply",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+          "output": "Добрий день! Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+          "elapsed": 0.6410000000032596,
+          "usage": {
+            "completion_tokens": 315,
+            "prompt_tokens": 156,
+            "total_tokens": 471,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 252,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.208262275,
+            "prompt_time": 0.00760502,
+            "completion_time": 0.322528044,
+            "total_time": 0.330133064
+          },
+          "at": "2026-12-04T09:34:18.369476+00:00"
+        }
+      ],
+      "data": {
+        "parsed": {
+          "route": "return",
+          "order_id": "10412",
+          "product": "робот-пилосос",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "order": {
+          "order_id": "10412",
+          "created_at": "2026-09-25",
+          "status": "delivered",
+          "status_label": "Виконано",
+          "total": "13897.00",
+          "items": [
+            {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "quantity": 1,
+              "price": "12999.00"
+            },
+            {
+              "sku": "SIR-F3",
+              "name": "Фільтри для «Сіріус R10», 3 шт.",
+              "quantity": 2,
+              "price": "449.00"
+            }
+          ],
+          "delivery": {
+            "method": "pickup",
+            "carrier": null,
+            "city": "Кременчук",
+            "tracking": null,
+            "delivered_at": "2026-09-29",
+            "cost": "0.00",
+            "point": "Склад, вул. Промислова, 7"
+          }
+        },
+        "product": {
+          "sku": "SIR-R10",
+          "name": "Робот-пилосос «Сіріус R10»",
+          "category": "побутова техніка",
+          "price": "12999.00",
+          "weight_kg": 4.8,
+          "warranty_months": 24,
+          "returnable": true,
+          "bulky": false,
+          "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+        },
+        "intent": {
+          "summary": "Повернення товару",
+          "tool": "create_return",
+          "arguments": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "grounds": {
+            "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+            "order": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            },
+            "product": {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "category": "побутова техніка",
+              "price": "12999.00",
+              "weight_kg": 4.8,
+              "warranty_months": 24,
+              "returnable": true,
+              "bulky": false,
+              "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+            },
+            "policy": "Перевірено"
+          }
+        },
+        "action_result": {
+          "return_id": "R-5001",
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "quantity": 1,
+          "reason": "not_suitable",
+          "status": "created",
+          "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+        },
+        "fact": "Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+      },
+      "pending": {
+        "summary": "Повернення товару",
+        "tool": "create_return",
+        "arguments": {
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "grounds": {
+          "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "order": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1,
+                "price": "12999.00"
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2,
+                "price": "449.00"
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "carrier": null,
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29",
+              "cost": "0.00",
+              "point": "Склад, вул. Промислова, 7"
+            }
+          },
+          "product": {
+            "sku": "SIR-R10",
+            "name": "Робот-пилосос «Сіріус R10»",
+            "category": "побутова техніка",
+            "price": "12999.00",
+            "weight_kg": 4.8,
+            "warranty_months": 24,
+            "returnable": true,
+            "bulky": false,
+            "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+          },
+          "policy": "Перевірено"
+        }
+      },
+      "decision": {
+        "approve": true,
+        "comment": "Тест оператора",
+        "operator": "demo",
+        "at": "2026-12-04T09:34:17.669086+00:00"
+      },
+      "reply": "Добрий день! Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+      "stopped": null,
+      "usage": {
+        "prompt_tokens": 838,
+        "completion_tokens": 856
+      },
+      "elapsed": {
+        "model": 3.5010000000038417,
+        "tool": 0.01600000000325963,
+        "code": 0,
+        "human": 0
+      },
+      "created_at": "2026-12-04T09:34:14.749123+00:00",
+      "updated_at": "2026-12-04T09:34:18.369476+00:00"
+    },
+    "extra": [],
+    "shop": {
+      "returns": [
+        {
+          "return_id": "R-5001",
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "quantity": 1,
+          "reason": "not_suitable",
+          "comment": "",
+          "created_at": "2026-10-06",
+          "status": "created",
+          "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+        }
+      ],
+      "orders": {
+        "10377": "delivered",
+        "10412": "delivered",
+        "10421": "delivered",
+        "10458": "shipped",
+        "10463": "preparing",
+        "10466": "at_pickup_point",
+        "10470": "cancelled"
+      }
+    }
+  },
+  {
+    "id": "repeat",
+    "before": {
+      "run_id": "971e2f74d4ee4cc8952cd62e34df07a9",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "awaiting_approval",
+      "route": "return",
+      "steps": [
+        {
+          "n": 1,
+          "name": "parse",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "output": "{\"route\":\"return\",\"order_id\":\"10412\",\"product\":\"робот-пилосос\",\"reason\":\"not_suitable\",\"quantity\":1}",
+          "elapsed": 0.7659999999887077,
+          "usage": {
+            "completion_tokens": 316,
+            "prompt_tokens": 379,
+            "total_tokens": 695,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 273,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.208717969,
+            "prompt_time": 0.020174802,
+            "completion_time": 0.345563688,
+            "total_time": 0.36573849
+          },
+          "at": "2026-12-04T09:34:19.169118+00:00"
+        },
+        {
+          "n": 2,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.186598+00:00"
+        },
+        {
+          "n": 3,
+          "name": "match_product",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "{\"product\": \"робот-пилосос\", \"items\": [{\"sku\": \"SIR-R10\", \"name\": \"Робот-пилосос «Сіріус R10»\", \"quantity\": 1, \"price\": \"12999.00\"}, {\"sku\": \"SIR-F3\", \"name\": \"Фільтри для «Сіріус R10», 3 шт.\", \"quantity\": 2, \"price\": \"449.00\"}]}",
+          "output": "{\"sku\":\"SIR-R10\"}",
+          "elapsed": 0.5630000000091968,
+          "usage": {
+            "completion_tokens": 225,
+            "prompt_tokens": 303,
+            "total_tokens": 528,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 204,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.206051513,
+            "prompt_time": 0.015910651,
+            "completion_time": 0.226923159,
+            "total_time": 0.24283381
+          },
+          "at": "2026-12-04T09:34:19.738984+00:00"
+        },
+        {
+          "n": 4,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.748747+00:00"
+        },
+        {
+          "n": 5,
+          "name": "list_returns",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": []
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.748747+00:00"
+        },
+        {
+          "n": 6,
+          "name": "get_product",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "sku": "SIR-R10"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "category": "побутова техніка",
+              "price": "12999.00",
+              "weight_kg": 4.8,
+              "warranty_months": 24,
+              "returnable": true,
+              "bulky": false,
+              "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.760297+00:00"
+        },
+        {
+          "n": 7,
+          "name": "route",
+          "kind": "code",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "route": "return",
+            "order_id": "10412",
+            "product": "робот-пилосос",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.763841+00:00"
+        },
+        {
+          "n": 8,
+          "name": "approval",
+          "kind": "human",
+          "status": "waiting",
+          "detail": null,
+          "input": {
+            "summary": "Повернення товару",
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "grounds": {
+              "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "order": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              },
+              "product": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              },
+              "policy": "Перевірено"
+            }
+          },
+          "output": null,
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.768976+00:00"
+        }
+      ],
+      "data": {
+        "parsed": {
+          "route": "return",
+          "order_id": "10412",
+          "product": "робот-пилосос",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "order": {
+          "order_id": "10412",
+          "created_at": "2026-09-25",
+          "status": "delivered",
+          "status_label": "Виконано",
+          "total": "13897.00",
+          "items": [
+            {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "quantity": 1,
+              "price": "12999.00"
+            },
+            {
+              "sku": "SIR-F3",
+              "name": "Фільтри для «Сіріус R10», 3 шт.",
+              "quantity": 2,
+              "price": "449.00"
+            }
+          ],
+          "delivery": {
+            "method": "pickup",
+            "carrier": null,
+            "city": "Кременчук",
+            "tracking": null,
+            "delivered_at": "2026-09-29",
+            "cost": "0.00",
+            "point": "Склад, вул. Промислова, 7"
+          }
+        },
+        "product": {
+          "sku": "SIR-R10",
+          "name": "Робот-пилосос «Сіріус R10»",
+          "category": "побутова техніка",
+          "price": "12999.00",
+          "weight_kg": 4.8,
+          "warranty_months": 24,
+          "returnable": true,
+          "bulky": false,
+          "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+        }
+      },
+      "pending": {
+        "summary": "Повернення товару",
+        "tool": "create_return",
+        "arguments": {
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "grounds": {
+          "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "order": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1,
+                "price": "12999.00"
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2,
+                "price": "449.00"
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "carrier": null,
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29",
+              "cost": "0.00",
+              "point": "Склад, вул. Промислова, 7"
+            }
+          },
+          "product": {
+            "sku": "SIR-R10",
+            "name": "Робот-пилосос «Сіріус R10»",
+            "category": "побутова техніка",
+            "price": "12999.00",
+            "weight_kg": 4.8,
+            "warranty_months": 24,
+            "returnable": true,
+            "bulky": false,
+            "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+          },
+          "policy": "Перевірено"
+        }
+      },
+      "decision": null,
+      "reply": null,
+      "stopped": null,
+      "usage": {
+        "prompt_tokens": 682,
+        "completion_tokens": 541
+      },
+      "elapsed": {
+        "model": 1.3289999999979045,
+        "tool": 0.0,
+        "code": 0,
+        "human": 0
+      },
+      "created_at": "2026-12-04T09:34:18.398942+00:00",
+      "updated_at": "2026-12-04T09:34:19.768976+00:00"
+    },
+    "final": {
+      "run_id": "971e2f74d4ee4cc8952cd62e34df07a9",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "done",
+      "route": "return",
+      "steps": [
+        {
+          "n": 1,
+          "name": "parse",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "output": "{\"route\":\"return\",\"order_id\":\"10412\",\"product\":\"робот-пилосос\",\"reason\":\"not_suitable\",\"quantity\":1}",
+          "elapsed": 0.7659999999887077,
+          "usage": {
+            "completion_tokens": 316,
+            "prompt_tokens": 379,
+            "total_tokens": 695,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 273,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.208717969,
+            "prompt_time": 0.020174802,
+            "completion_time": 0.345563688,
+            "total_time": 0.36573849
+          },
+          "at": "2026-12-04T09:34:19.169118+00:00"
+        },
+        {
+          "n": 2,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.186598+00:00"
+        },
+        {
+          "n": 3,
+          "name": "match_product",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "{\"product\": \"робот-пилосос\", \"items\": [{\"sku\": \"SIR-R10\", \"name\": \"Робот-пилосос «Сіріус R10»\", \"quantity\": 1, \"price\": \"12999.00\"}, {\"sku\": \"SIR-F3\", \"name\": \"Фільтри для «Сіріус R10», 3 шт.\", \"quantity\": 2, \"price\": \"449.00\"}]}",
+          "output": "{\"sku\":\"SIR-R10\"}",
+          "elapsed": 0.5630000000091968,
+          "usage": {
+            "completion_tokens": 225,
+            "prompt_tokens": 303,
+            "total_tokens": 528,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 204,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.206051513,
+            "prompt_time": 0.015910651,
+            "completion_time": 0.226923159,
+            "total_time": 0.24283381
+          },
+          "at": "2026-12-04T09:34:19.738984+00:00"
+        },
+        {
+          "n": 4,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.748747+00:00"
+        },
+        {
+          "n": 5,
+          "name": "list_returns",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": []
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.748747+00:00"
+        },
+        {
+          "n": 6,
+          "name": "get_product",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "sku": "SIR-R10"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "category": "побутова техніка",
+              "price": "12999.00",
+              "weight_kg": 4.8,
+              "warranty_months": 24,
+              "returnable": true,
+              "bulky": false,
+              "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.760297+00:00"
+        },
+        {
+          "n": 7,
+          "name": "route",
+          "kind": "code",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "route": "return",
+            "order_id": "10412",
+            "product": "робот-пилосос",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.763841+00:00"
+        },
+        {
+          "n": 8,
+          "name": "approval",
+          "kind": "human",
+          "status": "waiting",
+          "detail": null,
+          "input": {
+            "summary": "Повернення товару",
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "grounds": {
+              "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "order": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              },
+              "product": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              },
+              "policy": "Перевірено"
+            }
+          },
+          "output": null,
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.768976+00:00"
+        },
+        {
+          "n": 9,
+          "name": "decision",
+          "kind": "human",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "summary": "Повернення товару",
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "grounds": {
+              "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "order": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              },
+              "product": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              },
+              "policy": "Перевірено"
+            }
+          },
+          "output": {
+            "approve": true,
+            "comment": "Тест оператора",
+            "operator": "demo",
+            "at": "2026-12-04T09:34:19.768976+00:00"
+          },
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.768976+00:00"
+        },
+        {
+          "n": 10,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.779291+00:00"
+        },
+        {
+          "n": 11,
+          "name": "list_returns",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": []
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.788639+00:00"
+        },
+        {
+          "n": 12,
+          "name": "get_product",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "sku": "SIR-R10"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "category": "побутова техніка",
+              "price": "12999.00",
+              "weight_kg": 4.8,
+              "warranty_months": 24,
+              "returnable": true,
+              "bulky": false,
+              "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.788639+00:00"
+        },
+        {
+          "n": 13,
+          "name": "create_return",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "return_id": "R-5001",
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "quantity": 1,
+              "reason": "not_suitable",
+              "status": "created",
+              "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:19.809219+00:00"
+        },
+        {
+          "n": 14,
+          "name": "reply",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+          "output": "Добрий день! Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+          "elapsed": 0.46799999999348074,
+          "usage": {
+            "completion_tokens": 315,
+            "prompt_tokens": 156,
+            "total_tokens": 471,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 252,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.016375732,
+            "prompt_time": 0.00749837,
+            "completion_time": 0.332024935,
+            "total_time": 0.339523305
+          },
+          "at": "2026-12-04T09:34:20.299790+00:00"
+        }
+      ],
+      "data": {
+        "parsed": {
+          "route": "return",
+          "order_id": "10412",
+          "product": "робот-пилосос",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "order": {
+          "order_id": "10412",
+          "created_at": "2026-09-25",
+          "status": "delivered",
+          "status_label": "Виконано",
+          "total": "13897.00",
+          "items": [
+            {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "quantity": 1,
+              "price": "12999.00"
+            },
+            {
+              "sku": "SIR-F3",
+              "name": "Фільтри для «Сіріус R10», 3 шт.",
+              "quantity": 2,
+              "price": "449.00"
+            }
+          ],
+          "delivery": {
+            "method": "pickup",
+            "carrier": null,
+            "city": "Кременчук",
+            "tracking": null,
+            "delivered_at": "2026-09-29",
+            "cost": "0.00",
+            "point": "Склад, вул. Промислова, 7"
+          }
+        },
+        "product": {
+          "sku": "SIR-R10",
+          "name": "Робот-пилосос «Сіріус R10»",
+          "category": "побутова техніка",
+          "price": "12999.00",
+          "weight_kg": 4.8,
+          "warranty_months": 24,
+          "returnable": true,
+          "bulky": false,
+          "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+        },
+        "intent": {
+          "summary": "Повернення товару",
+          "tool": "create_return",
+          "arguments": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "grounds": {
+            "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+            "order": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            },
+            "product": {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "category": "побутова техніка",
+              "price": "12999.00",
+              "weight_kg": 4.8,
+              "warranty_months": 24,
+              "returnable": true,
+              "bulky": false,
+              "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+            },
+            "policy": "Перевірено"
+          }
+        },
+        "action_result": {
+          "return_id": "R-5001",
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "quantity": 1,
+          "reason": "not_suitable",
+          "status": "created",
+          "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+        },
+        "fact": "Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+      },
+      "pending": {
+        "summary": "Повернення товару",
+        "tool": "create_return",
+        "arguments": {
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "grounds": {
+          "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "order": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1,
+                "price": "12999.00"
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2,
+                "price": "449.00"
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "carrier": null,
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29",
+              "cost": "0.00",
+              "point": "Склад, вул. Промислова, 7"
+            }
+          },
+          "product": {
+            "sku": "SIR-R10",
+            "name": "Робот-пилосос «Сіріус R10»",
+            "category": "побутова техніка",
+            "price": "12999.00",
+            "weight_kg": 4.8,
+            "warranty_months": 24,
+            "returnable": true,
+            "bulky": false,
+            "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+          },
+          "policy": "Перевірено"
+        }
+      },
+      "decision": {
+        "approve": true,
+        "comment": "Тест оператора",
+        "operator": "demo",
+        "at": "2026-12-04T09:34:19.768976+00:00"
+      },
+      "reply": "Добрий день! Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+      "stopped": null,
+      "usage": {
+        "prompt_tokens": 838,
+        "completion_tokens": 856
+      },
+      "elapsed": {
+        "model": 1.7969999999913853,
+        "tool": 0.0,
+        "code": 0,
+        "human": 0
+      },
+      "created_at": "2026-12-04T09:34:18.398942+00:00",
+      "updated_at": "2026-12-04T09:34:20.299790+00:00"
+    },
+    "extra": [
+      {
+        "run_id": "971e2f74d4ee4cc8952cd62e34df07a9",
+        "customer_id": "C-1003",
+        "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+        "status": "done",
+        "route": "return",
+        "steps": [
+          {
+            "n": 1,
+            "name": "parse",
+            "kind": "model",
+            "status": "ok",
+            "detail": null,
+            "input": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+            "output": "{\"route\":\"return\",\"order_id\":\"10412\",\"product\":\"робот-пилосос\",\"reason\":\"not_suitable\",\"quantity\":1}",
+            "elapsed": 0.7659999999887077,
+            "usage": {
+              "completion_tokens": 316,
+              "prompt_tokens": 379,
+              "total_tokens": 695,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": null,
+                "audio_tokens": null,
+                "reasoning_tokens": 273,
+                "rejected_prediction_tokens": null,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": null,
+              "queue_time": 0.208717969,
+              "prompt_time": 0.020174802,
+              "completion_time": 0.345563688,
+              "total_time": 0.36573849
+            },
+            "at": "2026-12-04T09:34:19.169118+00:00"
+          },
+          {
+            "n": 2,
+            "name": "get_order",
+            "kind": "tool",
+            "status": "ok",
+            "detail": null,
+            "input": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "output": {
+              "ok": true,
+              "data": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              }
+            },
+            "elapsed": 0.0,
+            "usage": null,
+            "at": "2026-12-04T09:34:19.186598+00:00"
+          },
+          {
+            "n": 3,
+            "name": "match_product",
+            "kind": "model",
+            "status": "ok",
+            "detail": null,
+            "input": "{\"product\": \"робот-пилосос\", \"items\": [{\"sku\": \"SIR-R10\", \"name\": \"Робот-пилосос «Сіріус R10»\", \"quantity\": 1, \"price\": \"12999.00\"}, {\"sku\": \"SIR-F3\", \"name\": \"Фільтри для «Сіріус R10», 3 шт.\", \"quantity\": 2, \"price\": \"449.00\"}]}",
+            "output": "{\"sku\":\"SIR-R10\"}",
+            "elapsed": 0.5630000000091968,
+            "usage": {
+              "completion_tokens": 225,
+              "prompt_tokens": 303,
+              "total_tokens": 528,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": null,
+                "audio_tokens": null,
+                "reasoning_tokens": 204,
+                "rejected_prediction_tokens": null,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": null,
+              "queue_time": 0.206051513,
+              "prompt_time": 0.015910651,
+              "completion_time": 0.226923159,
+              "total_time": 0.24283381
+            },
+            "at": "2026-12-04T09:34:19.738984+00:00"
+          },
+          {
+            "n": 4,
+            "name": "get_order",
+            "kind": "tool",
+            "status": "ok",
+            "detail": null,
+            "input": {
+              "order_id": "10412"
+            },
+            "output": {
+              "ok": true,
+              "data": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              }
+            },
+            "elapsed": 0.0,
+            "usage": null,
+            "at": "2026-12-04T09:34:19.748747+00:00"
+          },
+          {
+            "n": 5,
+            "name": "list_returns",
+            "kind": "tool",
+            "status": "ok",
+            "detail": null,
+            "input": {
+              "order_id": "10412"
+            },
+            "output": {
+              "ok": true,
+              "data": []
+            },
+            "elapsed": 0.0,
+            "usage": null,
+            "at": "2026-12-04T09:34:19.748747+00:00"
+          },
+          {
+            "n": 6,
+            "name": "get_product",
+            "kind": "tool",
+            "status": "ok",
+            "detail": null,
+            "input": {
+              "sku": "SIR-R10"
+            },
+            "output": {
+              "ok": true,
+              "data": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              }
+            },
+            "elapsed": 0.0,
+            "usage": null,
+            "at": "2026-12-04T09:34:19.760297+00:00"
+          },
+          {
+            "n": 7,
+            "name": "route",
+            "kind": "code",
+            "status": "ok",
+            "detail": null,
+            "input": {
+              "route": "return",
+              "order_id": "10412",
+              "product": "робот-пилосос",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "output": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "elapsed": 0,
+            "usage": null,
+            "at": "2026-12-04T09:34:19.763841+00:00"
+          },
+          {
+            "n": 8,
+            "name": "approval",
+            "kind": "human",
+            "status": "waiting",
+            "detail": null,
+            "input": {
+              "summary": "Повернення товару",
+              "tool": "create_return",
+              "arguments": {
+                "order_id": "10412",
+                "sku": "SIR-R10",
+                "reason": "not_suitable",
+                "quantity": 1
+              },
+              "grounds": {
+                "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+                "order": {
+                  "order_id": "10412",
+                  "created_at": "2026-09-25",
+                  "status": "delivered",
+                  "status_label": "Виконано",
+                  "total": "13897.00",
+                  "items": [
+                    {
+                      "sku": "SIR-R10",
+                      "name": "Робот-пилосос «Сіріус R10»",
+                      "quantity": 1,
+                      "price": "12999.00"
+                    },
+                    {
+                      "sku": "SIR-F3",
+                      "name": "Фільтри для «Сіріус R10», 3 шт.",
+                      "quantity": 2,
+                      "price": "449.00"
+                    }
+                  ],
+                  "delivery": {
+                    "method": "pickup",
+                    "carrier": null,
+                    "city": "Кременчук",
+                    "tracking": null,
+                    "delivered_at": "2026-09-29",
+                    "cost": "0.00",
+                    "point": "Склад, вул. Промислова, 7"
+                  }
+                },
+                "product": {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "category": "побутова техніка",
+                  "price": "12999.00",
+                  "weight_kg": 4.8,
+                  "warranty_months": 24,
+                  "returnable": true,
+                  "bulky": false,
+                  "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+                },
+                "policy": "Перевірено"
+              }
+            },
+            "output": null,
+            "elapsed": 0,
+            "usage": null,
+            "at": "2026-12-04T09:34:19.768976+00:00"
+          },
+          {
+            "n": 9,
+            "name": "decision",
+            "kind": "human",
+            "status": "ok",
+            "detail": null,
+            "input": {
+              "summary": "Повернення товару",
+              "tool": "create_return",
+              "arguments": {
+                "order_id": "10412",
+                "sku": "SIR-R10",
+                "reason": "not_suitable",
+                "quantity": 1
+              },
+              "grounds": {
+                "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+                "order": {
+                  "order_id": "10412",
+                  "created_at": "2026-09-25",
+                  "status": "delivered",
+                  "status_label": "Виконано",
+                  "total": "13897.00",
+                  "items": [
+                    {
+                      "sku": "SIR-R10",
+                      "name": "Робот-пилосос «Сіріус R10»",
+                      "quantity": 1,
+                      "price": "12999.00"
+                    },
+                    {
+                      "sku": "SIR-F3",
+                      "name": "Фільтри для «Сіріус R10», 3 шт.",
+                      "quantity": 2,
+                      "price": "449.00"
+                    }
+                  ],
+                  "delivery": {
+                    "method": "pickup",
+                    "carrier": null,
+                    "city": "Кременчук",
+                    "tracking": null,
+                    "delivered_at": "2026-09-29",
+                    "cost": "0.00",
+                    "point": "Склад, вул. Промислова, 7"
+                  }
+                },
+                "product": {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "category": "побутова техніка",
+                  "price": "12999.00",
+                  "weight_kg": 4.8,
+                  "warranty_months": 24,
+                  "returnable": true,
+                  "bulky": false,
+                  "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+                },
+                "policy": "Перевірено"
+              }
+            },
+            "output": {
+              "approve": true,
+              "comment": "Тест оператора",
+              "operator": "demo",
+              "at": "2026-12-04T09:34:19.768976+00:00"
+            },
+            "elapsed": 0,
+            "usage": null,
+            "at": "2026-12-04T09:34:19.768976+00:00"
+          },
+          {
+            "n": 10,
+            "name": "get_order",
+            "kind": "tool",
+            "status": "ok",
+            "detail": null,
+            "input": {
+              "order_id": "10412"
+            },
+            "output": {
+              "ok": true,
+              "data": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              }
+            },
+            "elapsed": 0.0,
+            "usage": null,
+            "at": "2026-12-04T09:34:19.779291+00:00"
+          },
+          {
+            "n": 11,
+            "name": "list_returns",
+            "kind": "tool",
+            "status": "ok",
+            "detail": null,
+            "input": {
+              "order_id": "10412"
+            },
+            "output": {
+              "ok": true,
+              "data": []
+            },
+            "elapsed": 0.0,
+            "usage": null,
+            "at": "2026-12-04T09:34:19.788639+00:00"
+          },
+          {
+            "n": 12,
+            "name": "get_product",
+            "kind": "tool",
+            "status": "ok",
+            "detail": null,
+            "input": {
+              "sku": "SIR-R10"
+            },
+            "output": {
+              "ok": true,
+              "data": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              }
+            },
+            "elapsed": 0.0,
+            "usage": null,
+            "at": "2026-12-04T09:34:19.788639+00:00"
+          },
+          {
+            "n": 13,
+            "name": "create_return",
+            "kind": "tool",
+            "status": "ok",
+            "detail": null,
+            "input": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "output": {
+              "ok": true,
+              "data": {
+                "return_id": "R-5001",
+                "order_id": "10412",
+                "sku": "SIR-R10",
+                "quantity": 1,
+                "reason": "not_suitable",
+                "status": "created",
+                "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+              }
+            },
+            "elapsed": 0.0,
+            "usage": null,
+            "at": "2026-12-04T09:34:19.809219+00:00"
+          },
+          {
+            "n": 14,
+            "name": "reply",
+            "kind": "model",
+            "status": "ok",
+            "detail": null,
+            "input": "Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+            "output": "Добрий день! Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+            "elapsed": 0.46799999999348074,
+            "usage": {
+              "completion_tokens": 315,
+              "prompt_tokens": 156,
+              "total_tokens": 471,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": null,
+                "audio_tokens": null,
+                "reasoning_tokens": 252,
+                "rejected_prediction_tokens": null,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": null,
+              "queue_time": 0.016375732,
+              "prompt_time": 0.00749837,
+              "completion_time": 0.332024935,
+              "total_time": 0.339523305
+            },
+            "at": "2026-12-04T09:34:20.299790+00:00"
+          }
+        ],
+        "data": {
+          "parsed": {
+            "route": "return",
+            "order_id": "10412",
+            "product": "робот-пилосос",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "order": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1,
+                "price": "12999.00"
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2,
+                "price": "449.00"
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "carrier": null,
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29",
+              "cost": "0.00",
+              "point": "Склад, вул. Промислова, 7"
+            }
+          },
+          "product": {
+            "sku": "SIR-R10",
+            "name": "Робот-пилосос «Сіріус R10»",
+            "category": "побутова техніка",
+            "price": "12999.00",
+            "weight_kg": 4.8,
+            "warranty_months": 24,
+            "returnable": true,
+            "bulky": false,
+            "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+          },
+          "intent": {
+            "summary": "Повернення товару",
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "grounds": {
+              "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "order": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              },
+              "product": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              },
+              "policy": "Перевірено"
+            }
+          },
+          "action_result": {
+            "return_id": "R-5001",
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "quantity": 1,
+            "reason": "not_suitable",
+            "status": "created",
+            "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+          },
+          "fact": "Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+        },
+        "pending": {
+          "summary": "Повернення товару",
+          "tool": "create_return",
+          "arguments": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "grounds": {
+            "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+            "order": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            },
+            "product": {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "category": "побутова техніка",
+              "price": "12999.00",
+              "weight_kg": 4.8,
+              "warranty_months": 24,
+              "returnable": true,
+              "bulky": false,
+              "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+            },
+            "policy": "Перевірено"
+          }
+        },
+        "decision": {
+          "approve": true,
+          "comment": "Тест оператора",
+          "operator": "demo",
+          "at": "2026-12-04T09:34:19.768976+00:00"
+        },
+        "reply": "Добрий день! Створено заявку R-5001. Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару.",
+        "stopped": null,
+        "usage": {
+          "prompt_tokens": 838,
+          "completion_tokens": 856
+        },
+        "elapsed": {
+          "model": 1.7969999999913853,
+          "tool": 0.0,
+          "code": 0,
+          "human": 0
+        },
+        "created_at": "2026-12-04T09:34:18.398942+00:00",
+        "updated_at": "2026-12-04T09:34:20.299790+00:00"
+      },
+      {
+        "before": {
+          "run_id": "7561638c33c74eadad026a2d79a933bc",
+          "customer_id": "C-1003",
+          "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "status": "done",
+          "route": "return",
+          "steps": [
+            {
+              "n": 1,
+              "name": "parse",
+              "kind": "model",
+              "status": "ok",
+              "detail": null,
+              "input": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "output": "{\"route\":\"return\",\"order_id\":\"10412\",\"product\":\"робот-пилосос\",\"reason\":\"not_suitable\",\"quantity\":1}",
+              "elapsed": 0.6560000000026776,
+              "usage": {
+                "completion_tokens": 316,
+                "prompt_tokens": 379,
+                "total_tokens": 695,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 273,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.208259975,
+                "prompt_time": 0.019581319,
+                "completion_time": 0.326656732,
+                "total_time": 0.346238051
+              },
+              "at": "2026-12-04T09:34:20.989320+00:00"
+            },
+            {
+              "n": 2,
+              "name": "get_order",
+              "kind": "tool",
+              "status": "ok",
+              "detail": null,
+              "input": {
+                "order_id": "10412",
+                "sku": "SIR-R10",
+                "reason": "not_suitable",
+                "quantity": 1
+              },
+              "output": {
+                "ok": true,
+                "data": {
+                  "order_id": "10412",
+                  "created_at": "2026-09-25",
+                  "status": "delivered",
+                  "status_label": "Виконано",
+                  "total": "13897.00",
+                  "items": [
+                    {
+                      "sku": "SIR-R10",
+                      "name": "Робот-пилосос «Сіріус R10»",
+                      "quantity": 1,
+                      "price": "12999.00"
+                    },
+                    {
+                      "sku": "SIR-F3",
+                      "name": "Фільтри для «Сіріус R10», 3 шт.",
+                      "quantity": 2,
+                      "price": "449.00"
+                    }
+                  ],
+                  "delivery": {
+                    "method": "pickup",
+                    "carrier": null,
+                    "city": "Кременчук",
+                    "tracking": null,
+                    "delivered_at": "2026-09-29",
+                    "cost": "0.00",
+                    "point": "Склад, вул. Промислова, 7"
+                  }
+                }
+              },
+              "elapsed": 0.0,
+              "usage": null,
+              "at": "2026-12-04T09:34:21.004090+00:00"
+            },
+            {
+              "n": 3,
+              "name": "match_product",
+              "kind": "model",
+              "status": "ok",
+              "detail": null,
+              "input": "{\"product\": \"робот-пилосос\", \"items\": [{\"sku\": \"SIR-R10\", \"name\": \"Робот-пилосос «Сіріус R10»\", \"quantity\": 1, \"price\": \"12999.00\"}, {\"sku\": \"SIR-F3\", \"name\": \"Фільтри для «Сіріус R10», 3 шт.\", \"quantity\": 2, \"price\": \"449.00\"}]}",
+              "output": "{\"sku\":\"SIR-R10\"}",
+              "elapsed": 0.625,
+              "usage": {
+                "completion_tokens": 225,
+                "prompt_tokens": 303,
+                "total_tokens": 528,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 204,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.278807008,
+                "prompt_time": 0.016112496,
+                "completion_time": 0.231878742,
+                "total_time": 0.247991238
+              },
+              "at": "2026-12-04T09:34:21.639130+00:00"
+            },
+            {
+              "n": 4,
+              "name": "get_order",
+              "kind": "tool",
+              "status": "ok",
+              "detail": null,
+              "input": {
+                "order_id": "10412"
+              },
+              "output": {
+                "ok": true,
+                "data": {
+                  "order_id": "10412",
+                  "created_at": "2026-09-25",
+                  "status": "delivered",
+                  "status_label": "Виконано",
+                  "total": "13897.00",
+                  "items": [
+                    {
+                      "sku": "SIR-R10",
+                      "name": "Робот-пилосос «Сіріус R10»",
+                      "quantity": 1,
+                      "price": "12999.00"
+                    },
+                    {
+                      "sku": "SIR-F3",
+                      "name": "Фільтри для «Сіріус R10», 3 шт.",
+                      "quantity": 2,
+                      "price": "449.00"
+                    }
+                  ],
+                  "delivery": {
+                    "method": "pickup",
+                    "carrier": null,
+                    "city": "Кременчук",
+                    "tracking": null,
+                    "delivered_at": "2026-09-29",
+                    "cost": "0.00",
+                    "point": "Склад, вул. Промислова, 7"
+                  }
+                }
+              },
+              "elapsed": 0.0,
+              "usage": null,
+              "at": "2026-12-04T09:34:21.669113+00:00"
+            },
+            {
+              "n": 5,
+              "name": "list_returns",
+              "kind": "tool",
+              "status": "ok",
+              "detail": null,
+              "input": {
+                "order_id": "10412"
+              },
+              "output": {
+                "ok": true,
+                "data": [
+                  {
+                    "return_id": "R-5001",
+                    "order_id": "10412",
+                    "sku": "SIR-R10",
+                    "quantity": 1,
+                    "reason": "not_suitable",
+                    "status": "created",
+                    "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+                  }
+                ]
+              },
+              "elapsed": 0.0,
+              "usage": null,
+              "at": "2026-12-04T09:34:21.669113+00:00"
+            },
+            {
+              "n": 6,
+              "name": "reply",
+              "kind": "model",
+              "status": "ok",
+              "detail": null,
+              "input": "Заявка вже існує: R-5001",
+              "output": "Добрий день! Заявка вже існує: R-5001",
+              "elapsed": 0.28100000000267755,
+              "usage": {
+                "completion_tokens": 143,
+                "prompt_tokens": 118,
+                "total_tokens": 261,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 118,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.017395379,
+                "prompt_time": 0.007902032,
+                "completion_time": 0.153260633,
+                "total_time": 0.161162665
+              },
+              "at": "2026-12-04T09:34:21.969211+00:00"
+            }
+          ],
+          "data": {
+            "parsed": {
+              "route": "return",
+              "order_id": "10412",
+              "product": "робот-пилосос",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "order": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            },
+            "fact": "Заявка вже існує: R-5001"
+          },
+          "pending": null,
+          "decision": null,
+          "reply": "Добрий день! Заявка вже існує: R-5001",
+          "stopped": null,
+          "usage": {
+            "prompt_tokens": 800,
+            "completion_tokens": 684
+          },
+          "elapsed": {
+            "model": 1.562000000005355,
+            "tool": 0.0
+          },
+          "created_at": "2026-12-04T09:34:20.328849+00:00",
+          "updated_at": "2026-12-04T09:34:21.969211+00:00"
+        },
+        "final": {
+          "run_id": "7561638c33c74eadad026a2d79a933bc",
+          "customer_id": "C-1003",
+          "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "status": "done",
+          "route": "return",
+          "steps": [
+            {
+              "n": 1,
+              "name": "parse",
+              "kind": "model",
+              "status": "ok",
+              "detail": null,
+              "input": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "output": "{\"route\":\"return\",\"order_id\":\"10412\",\"product\":\"робот-пилосос\",\"reason\":\"not_suitable\",\"quantity\":1}",
+              "elapsed": 0.6560000000026776,
+              "usage": {
+                "completion_tokens": 316,
+                "prompt_tokens": 379,
+                "total_tokens": 695,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 273,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.208259975,
+                "prompt_time": 0.019581319,
+                "completion_time": 0.326656732,
+                "total_time": 0.346238051
+              },
+              "at": "2026-12-04T09:34:20.989320+00:00"
+            },
+            {
+              "n": 2,
+              "name": "get_order",
+              "kind": "tool",
+              "status": "ok",
+              "detail": null,
+              "input": {
+                "order_id": "10412",
+                "sku": "SIR-R10",
+                "reason": "not_suitable",
+                "quantity": 1
+              },
+              "output": {
+                "ok": true,
+                "data": {
+                  "order_id": "10412",
+                  "created_at": "2026-09-25",
+                  "status": "delivered",
+                  "status_label": "Виконано",
+                  "total": "13897.00",
+                  "items": [
+                    {
+                      "sku": "SIR-R10",
+                      "name": "Робот-пилосос «Сіріус R10»",
+                      "quantity": 1,
+                      "price": "12999.00"
+                    },
+                    {
+                      "sku": "SIR-F3",
+                      "name": "Фільтри для «Сіріус R10», 3 шт.",
+                      "quantity": 2,
+                      "price": "449.00"
+                    }
+                  ],
+                  "delivery": {
+                    "method": "pickup",
+                    "carrier": null,
+                    "city": "Кременчук",
+                    "tracking": null,
+                    "delivered_at": "2026-09-29",
+                    "cost": "0.00",
+                    "point": "Склад, вул. Промислова, 7"
+                  }
+                }
+              },
+              "elapsed": 0.0,
+              "usage": null,
+              "at": "2026-12-04T09:34:21.004090+00:00"
+            },
+            {
+              "n": 3,
+              "name": "match_product",
+              "kind": "model",
+              "status": "ok",
+              "detail": null,
+              "input": "{\"product\": \"робот-пилосос\", \"items\": [{\"sku\": \"SIR-R10\", \"name\": \"Робот-пилосос «Сіріус R10»\", \"quantity\": 1, \"price\": \"12999.00\"}, {\"sku\": \"SIR-F3\", \"name\": \"Фільтри для «Сіріус R10», 3 шт.\", \"quantity\": 2, \"price\": \"449.00\"}]}",
+              "output": "{\"sku\":\"SIR-R10\"}",
+              "elapsed": 0.625,
+              "usage": {
+                "completion_tokens": 225,
+                "prompt_tokens": 303,
+                "total_tokens": 528,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 204,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.278807008,
+                "prompt_time": 0.016112496,
+                "completion_time": 0.231878742,
+                "total_time": 0.247991238
+              },
+              "at": "2026-12-04T09:34:21.639130+00:00"
+            },
+            {
+              "n": 4,
+              "name": "get_order",
+              "kind": "tool",
+              "status": "ok",
+              "detail": null,
+              "input": {
+                "order_id": "10412"
+              },
+              "output": {
+                "ok": true,
+                "data": {
+                  "order_id": "10412",
+                  "created_at": "2026-09-25",
+                  "status": "delivered",
+                  "status_label": "Виконано",
+                  "total": "13897.00",
+                  "items": [
+                    {
+                      "sku": "SIR-R10",
+                      "name": "Робот-пилосос «Сіріус R10»",
+                      "quantity": 1,
+                      "price": "12999.00"
+                    },
+                    {
+                      "sku": "SIR-F3",
+                      "name": "Фільтри для «Сіріус R10», 3 шт.",
+                      "quantity": 2,
+                      "price": "449.00"
+                    }
+                  ],
+                  "delivery": {
+                    "method": "pickup",
+                    "carrier": null,
+                    "city": "Кременчук",
+                    "tracking": null,
+                    "delivered_at": "2026-09-29",
+                    "cost": "0.00",
+                    "point": "Склад, вул. Промислова, 7"
+                  }
+                }
+              },
+              "elapsed": 0.0,
+              "usage": null,
+              "at": "2026-12-04T09:34:21.669113+00:00"
+            },
+            {
+              "n": 5,
+              "name": "list_returns",
+              "kind": "tool",
+              "status": "ok",
+              "detail": null,
+              "input": {
+                "order_id": "10412"
+              },
+              "output": {
+                "ok": true,
+                "data": [
+                  {
+                    "return_id": "R-5001",
+                    "order_id": "10412",
+                    "sku": "SIR-R10",
+                    "quantity": 1,
+                    "reason": "not_suitable",
+                    "status": "created",
+                    "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+                  }
+                ]
+              },
+              "elapsed": 0.0,
+              "usage": null,
+              "at": "2026-12-04T09:34:21.669113+00:00"
+            },
+            {
+              "n": 6,
+              "name": "reply",
+              "kind": "model",
+              "status": "ok",
+              "detail": null,
+              "input": "Заявка вже існує: R-5001",
+              "output": "Добрий день! Заявка вже існує: R-5001",
+              "elapsed": 0.28100000000267755,
+              "usage": {
+                "completion_tokens": 143,
+                "prompt_tokens": 118,
+                "total_tokens": 261,
+                "completion_tokens_details": {
+                  "accepted_prediction_tokens": null,
+                  "audio_tokens": null,
+                  "reasoning_tokens": 118,
+                  "rejected_prediction_tokens": null,
+                  "text_tokens": null
+                },
+                "prompt_tokens_details": null,
+                "queue_time": 0.017395379,
+                "prompt_time": 0.007902032,
+                "completion_time": 0.153260633,
+                "total_time": 0.161162665
+              },
+              "at": "2026-12-04T09:34:21.969211+00:00"
+            }
+          ],
+          "data": {
+            "parsed": {
+              "route": "return",
+              "order_id": "10412",
+              "product": "робот-пилосос",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "order": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            },
+            "fact": "Заявка вже існує: R-5001"
+          },
+          "pending": null,
+          "decision": null,
+          "reply": "Добрий день! Заявка вже існує: R-5001",
+          "stopped": null,
+          "usage": {
+            "prompt_tokens": 800,
+            "completion_tokens": 684
+          },
+          "elapsed": {
+            "model": 1.562000000005355,
+            "tool": 0.0
+          },
+          "created_at": "2026-12-04T09:34:20.328849+00:00",
+          "updated_at": "2026-12-04T09:34:21.969211+00:00"
+        }
+      }
+    ],
+    "shop": {
+      "returns": [
+        {
+          "return_id": "R-5001",
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "quantity": 1,
+          "reason": "not_suitable",
+          "comment": "",
+          "created_at": "2026-10-06",
+          "status": "created",
+          "next_steps": "Надішліть товар на склад, зазначивши номер повернення на упаковці. Кошти повертаються протягом 7 банківських днів після надходження товару."
+        }
+      ],
+      "orders": {
+        "10377": "delivered",
+        "10412": "delivered",
+        "10421": "delivered",
+        "10458": "shipped",
+        "10463": "preparing",
+        "10466": "at_pickup_point",
+        "10470": "cancelled"
+      }
+    }
+  },
+  {
+    "id": "budget",
+    "before": {
+      "run_id": "04147496b29d4818b7f55e096e9f7db2",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "stopped",
+      "route": null,
+      "steps": [],
+      "data": {},
+      "pending": null,
+      "decision": null,
+      "reply": "Звернення зупинено. Недостатньо бюджету токенів",
+      "stopped": "Недостатньо бюджету токенів",
+      "usage": {},
+      "elapsed": {},
+      "created_at": "2026-12-04T09:34:22.058528+00:00",
+      "updated_at": "2026-12-04T09:34:22.058528+00:00"
+    },
+    "final": {
+      "run_id": "04147496b29d4818b7f55e096e9f7db2",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "stopped",
+      "route": null,
+      "steps": [],
+      "data": {},
+      "pending": null,
+      "decision": null,
+      "reply": "Звернення зупинено. Недостатньо бюджету токенів",
+      "stopped": "Недостатньо бюджету токенів",
+      "usage": {},
+      "elapsed": {},
+      "created_at": "2026-12-04T09:34:22.058528+00:00",
+      "updated_at": "2026-12-04T09:34:22.058528+00:00"
+    },
+    "extra": [],
+    "shop": {
+      "returns": [],
+      "orders": {
+        "10377": "delivered",
+        "10412": "delivered",
+        "10421": "delivered",
+        "10458": "shipped",
+        "10463": "preparing",
+        "10466": "at_pickup_point",
+        "10470": "cancelled"
+      }
+    }
+  },
+  {
+    "id": "failure",
+    "before": {
+      "run_id": "97cbde9ca51845339b5a554340ee190f",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "failed",
+      "route": "return",
+      "steps": [
+        {
+          "n": 1,
+          "name": "parse",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "output": "{\"route\":\"return\",\"order_id\":\"10412\",\"product\":\"робот-пилосос\",\"reason\":\"not_suitable\",\"quantity\":1}",
+          "elapsed": 0.6710000000020955,
+          "usage": {
+            "completion_tokens": 316,
+            "prompt_tokens": 379,
+            "total_tokens": 695,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 273,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.208843261,
+            "prompt_time": 0.021002935,
+            "completion_time": 0.328513344,
+            "total_time": 0.349516279
+          },
+          "at": "2026-12-04T09:34:22.759220+00:00"
+        },
+        {
+          "n": 2,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:22.769277+00:00"
+        },
+        {
+          "n": 3,
+          "name": "match_product",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "{\"product\": \"робот-пилосос\", \"items\": [{\"sku\": \"SIR-R10\", \"name\": \"Робот-пилосос «Сіріус R10»\", \"quantity\": 1, \"price\": \"12999.00\"}, {\"sku\": \"SIR-F3\", \"name\": \"Фільтри для «Сіріус R10», 3 шт.\", \"quantity\": 2, \"price\": \"449.00\"}]}",
+          "output": "{\"sku\":\"SIR-R10\"}",
+          "elapsed": 0.4529999999940628,
+          "usage": {
+            "completion_tokens": 138,
+            "prompt_tokens": 303,
+            "total_tokens": 441,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 117,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": null,
+              "cache_write_tokens": null,
+              "cached_tokens": 256,
+              "image_tokens": null,
+              "text_tokens": null
+            },
+            "queue_time": 0.20789178,
+            "prompt_time": 0.003444361,
+            "completion_time": 0.13883507,
+            "total_time": 0.142279431
+          },
+          "at": "2026-12-04T09:34:23.228677+00:00"
+        },
+        {
+          "n": 4,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:23.239324+00:00"
+        },
+        {
+          "n": 5,
+          "name": "list_returns",
+          "kind": "tool",
+          "status": "error",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": false,
+            "code": "unavailable",
+            "message": "сервіс магазину тимчасово недоступний"
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:23.244329+00:00"
+        },
+        {
+          "n": 6,
+          "name": "reply",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "сервіс магазину тимчасово недоступний",
+          "output": "Добрий день! сервіс магазину тимчасово недоступний.",
+          "elapsed": 0.5469999999913853,
+          "usage": {
+            "completion_tokens": 199,
+            "prompt_tokens": 117,
+            "total_tokens": 316,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 175,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.208716381,
+            "prompt_time": 0.032204607,
+            "completion_time": 0.202018702,
+            "total_time": 0.234223309
+          },
+          "at": "2026-12-04T09:34:23.800294+00:00"
+        }
+      ],
+      "data": {
+        "parsed": {
+          "route": "return",
+          "order_id": "10412",
+          "product": "робот-пилосос",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "order": {
+          "order_id": "10412",
+          "created_at": "2026-09-25",
+          "status": "delivered",
+          "status_label": "Виконано",
+          "total": "13897.00",
+          "items": [
+            {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "quantity": 1,
+              "price": "12999.00"
+            },
+            {
+              "sku": "SIR-F3",
+              "name": "Фільтри для «Сіріус R10», 3 шт.",
+              "quantity": 2,
+              "price": "449.00"
+            }
+          ],
+          "delivery": {
+            "method": "pickup",
+            "carrier": null,
+            "city": "Кременчук",
+            "tracking": null,
+            "delivered_at": "2026-09-29",
+            "cost": "0.00",
+            "point": "Склад, вул. Промислова, 7"
+          }
+        },
+        "fact": "сервіс магазину тимчасово недоступний",
+        "reply_validation": "Шаблон: модель змінила перевірені факти"
+      },
+      "pending": null,
+      "decision": null,
+      "reply": "сервіс магазину тимчасово недоступний",
+      "stopped": null,
+      "usage": {
+        "prompt_tokens": 799,
+        "completion_tokens": 653
+      },
+      "elapsed": {
+        "model": 1.6709999999875436,
+        "tool": 0.0
+      },
+      "created_at": "2026-12-04T09:34:22.079447+00:00",
+      "updated_at": "2026-12-04T09:34:23.800294+00:00"
+    },
+    "final": {
+      "run_id": "97cbde9ca51845339b5a554340ee190f",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "failed",
+      "route": "return",
+      "steps": [
+        {
+          "n": 1,
+          "name": "parse",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "output": "{\"route\":\"return\",\"order_id\":\"10412\",\"product\":\"робот-пилосос\",\"reason\":\"not_suitable\",\"quantity\":1}",
+          "elapsed": 0.6710000000020955,
+          "usage": {
+            "completion_tokens": 316,
+            "prompt_tokens": 379,
+            "total_tokens": 695,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 273,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.208843261,
+            "prompt_time": 0.021002935,
+            "completion_time": 0.328513344,
+            "total_time": 0.349516279
+          },
+          "at": "2026-12-04T09:34:22.759220+00:00"
+        },
+        {
+          "n": 2,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:22.769277+00:00"
+        },
+        {
+          "n": 3,
+          "name": "match_product",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "{\"product\": \"робот-пилосос\", \"items\": [{\"sku\": \"SIR-R10\", \"name\": \"Робот-пилосос «Сіріус R10»\", \"quantity\": 1, \"price\": \"12999.00\"}, {\"sku\": \"SIR-F3\", \"name\": \"Фільтри для «Сіріус R10», 3 шт.\", \"quantity\": 2, \"price\": \"449.00\"}]}",
+          "output": "{\"sku\":\"SIR-R10\"}",
+          "elapsed": 0.4529999999940628,
+          "usage": {
+            "completion_tokens": 138,
+            "prompt_tokens": 303,
+            "total_tokens": 441,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 117,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": null,
+              "cache_write_tokens": null,
+              "cached_tokens": 256,
+              "image_tokens": null,
+              "text_tokens": null
+            },
+            "queue_time": 0.20789178,
+            "prompt_time": 0.003444361,
+            "completion_time": 0.13883507,
+            "total_time": 0.142279431
+          },
+          "at": "2026-12-04T09:34:23.228677+00:00"
+        },
+        {
+          "n": 4,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:23.239324+00:00"
+        },
+        {
+          "n": 5,
+          "name": "list_returns",
+          "kind": "tool",
+          "status": "error",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": false,
+            "code": "unavailable",
+            "message": "сервіс магазину тимчасово недоступний"
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:23.244329+00:00"
+        },
+        {
+          "n": 6,
+          "name": "reply",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "сервіс магазину тимчасово недоступний",
+          "output": "Добрий день! сервіс магазину тимчасово недоступний.",
+          "elapsed": 0.5469999999913853,
+          "usage": {
+            "completion_tokens": 199,
+            "prompt_tokens": 117,
+            "total_tokens": 316,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 175,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.208716381,
+            "prompt_time": 0.032204607,
+            "completion_time": 0.202018702,
+            "total_time": 0.234223309
+          },
+          "at": "2026-12-04T09:34:23.800294+00:00"
+        }
+      ],
+      "data": {
+        "parsed": {
+          "route": "return",
+          "order_id": "10412",
+          "product": "робот-пилосос",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "order": {
+          "order_id": "10412",
+          "created_at": "2026-09-25",
+          "status": "delivered",
+          "status_label": "Виконано",
+          "total": "13897.00",
+          "items": [
+            {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "quantity": 1,
+              "price": "12999.00"
+            },
+            {
+              "sku": "SIR-F3",
+              "name": "Фільтри для «Сіріус R10», 3 шт.",
+              "quantity": 2,
+              "price": "449.00"
+            }
+          ],
+          "delivery": {
+            "method": "pickup",
+            "carrier": null,
+            "city": "Кременчук",
+            "tracking": null,
+            "delivered_at": "2026-09-29",
+            "cost": "0.00",
+            "point": "Склад, вул. Промислова, 7"
+          }
+        },
+        "fact": "сервіс магазину тимчасово недоступний",
+        "reply_validation": "Шаблон: модель змінила перевірені факти"
+      },
+      "pending": null,
+      "decision": null,
+      "reply": "сервіс магазину тимчасово недоступний",
+      "stopped": null,
+      "usage": {
+        "prompt_tokens": 799,
+        "completion_tokens": 653
+      },
+      "elapsed": {
+        "model": 1.6709999999875436,
+        "tool": 0.0
+      },
+      "created_at": "2026-12-04T09:34:22.079447+00:00",
+      "updated_at": "2026-12-04T09:34:23.800294+00:00"
+    },
+    "extra": [],
+    "shop": {
+      "returns": [],
+      "orders": {
+        "10377": "delivered",
+        "10412": "delivered",
+        "10421": "delivered",
+        "10458": "shipped",
+        "10463": "preparing",
+        "10466": "at_pickup_point",
+        "10470": "cancelled"
+      }
+    }
+  },
+  {
+    "id": "reject",
+    "before": {
+      "run_id": "d073220ccaaf4da7946d3ff07064243a",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "awaiting_approval",
+      "route": "return",
+      "steps": [
+        {
+          "n": 1,
+          "name": "parse",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "output": "{\"route\":\"return\",\"order_id\":\"10412\",\"product\":\"робот-пилосос\",\"reason\":\"not_suitable\",\"quantity\":1}",
+          "elapsed": 0.5,
+          "usage": {
+            "completion_tokens": 316,
+            "prompt_tokens": 379,
+            "total_tokens": 695,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 273,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.019455576,
+            "prompt_time": 0.036760525,
+            "completion_time": 0.341499804,
+            "total_time": 0.378260329
+          },
+          "at": "2026-12-04T09:34:24.358911+00:00"
+        },
+        {
+          "n": 2,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.014999999999417923,
+          "usage": null,
+          "at": "2026-12-04T09:34:24.379176+00:00"
+        },
+        {
+          "n": 3,
+          "name": "match_product",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "{\"product\": \"робот-пилосос\", \"items\": [{\"sku\": \"SIR-R10\", \"name\": \"Робот-пилосос «Сіріус R10»\", \"quantity\": 1, \"price\": \"12999.00\"}, {\"sku\": \"SIR-F3\", \"name\": \"Фільтри для «Сіріус R10», 3 шт.\", \"quantity\": 2, \"price\": \"449.00\"}]}",
+          "output": "{\"sku\":\"SIR-R10\"}",
+          "elapsed": 0.5939999999973224,
+          "usage": {
+            "completion_tokens": 225,
+            "prompt_tokens": 303,
+            "total_tokens": 528,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 204,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.207901868,
+            "prompt_time": 0.019395966,
+            "completion_time": 0.241605951,
+            "total_time": 0.261001917
+          },
+          "at": "2026-12-04T09:34:24.978895+00:00"
+        },
+        {
+          "n": 4,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:24.988912+00:00"
+        },
+        {
+          "n": 5,
+          "name": "list_returns",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": []
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:24.988912+00:00"
+        },
+        {
+          "n": 6,
+          "name": "get_product",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "sku": "SIR-R10"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "category": "побутова техніка",
+              "price": "12999.00",
+              "weight_kg": 4.8,
+              "warranty_months": 24,
+              "returnable": true,
+              "bulky": false,
+              "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:24.998873+00:00"
+        },
+        {
+          "n": 7,
+          "name": "route",
+          "kind": "code",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "route": "return",
+            "order_id": "10412",
+            "product": "робот-пилосос",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:24.998873+00:00"
+        },
+        {
+          "n": 8,
+          "name": "approval",
+          "kind": "human",
+          "status": "waiting",
+          "detail": null,
+          "input": {
+            "summary": "Повернення товару",
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "grounds": {
+              "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "order": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              },
+              "product": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              },
+              "policy": "Перевірено"
+            }
+          },
+          "output": null,
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:25.008560+00:00"
+        }
+      ],
+      "data": {
+        "parsed": {
+          "route": "return",
+          "order_id": "10412",
+          "product": "робот-пилосос",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "order": {
+          "order_id": "10412",
+          "created_at": "2026-09-25",
+          "status": "delivered",
+          "status_label": "Виконано",
+          "total": "13897.00",
+          "items": [
+            {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "quantity": 1,
+              "price": "12999.00"
+            },
+            {
+              "sku": "SIR-F3",
+              "name": "Фільтри для «Сіріус R10», 3 шт.",
+              "quantity": 2,
+              "price": "449.00"
+            }
+          ],
+          "delivery": {
+            "method": "pickup",
+            "carrier": null,
+            "city": "Кременчук",
+            "tracking": null,
+            "delivered_at": "2026-09-29",
+            "cost": "0.00",
+            "point": "Склад, вул. Промислова, 7"
+          }
+        },
+        "product": {
+          "sku": "SIR-R10",
+          "name": "Робот-пилосос «Сіріус R10»",
+          "category": "побутова техніка",
+          "price": "12999.00",
+          "weight_kg": 4.8,
+          "warranty_months": 24,
+          "returnable": true,
+          "bulky": false,
+          "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+        }
+      },
+      "pending": {
+        "summary": "Повернення товару",
+        "tool": "create_return",
+        "arguments": {
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "grounds": {
+          "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "order": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1,
+                "price": "12999.00"
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2,
+                "price": "449.00"
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "carrier": null,
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29",
+              "cost": "0.00",
+              "point": "Склад, вул. Промислова, 7"
+            }
+          },
+          "product": {
+            "sku": "SIR-R10",
+            "name": "Робот-пилосос «Сіріус R10»",
+            "category": "побутова техніка",
+            "price": "12999.00",
+            "weight_kg": 4.8,
+            "warranty_months": 24,
+            "returnable": true,
+            "bulky": false,
+            "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+          },
+          "policy": "Перевірено"
+        }
+      },
+      "decision": null,
+      "reply": null,
+      "stopped": null,
+      "usage": {
+        "prompt_tokens": 682,
+        "completion_tokens": 541
+      },
+      "elapsed": {
+        "model": 1.0939999999973224,
+        "tool": 0.014999999999417923,
+        "code": 0,
+        "human": 0
+      },
+      "created_at": "2026-12-04T09:34:23.848391+00:00",
+      "updated_at": "2026-12-04T09:34:25.008560+00:00"
+    },
+    "final": {
+      "run_id": "d073220ccaaf4da7946d3ff07064243a",
+      "customer_id": "C-1003",
+      "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+      "status": "rejected",
+      "route": "return",
+      "steps": [
+        {
+          "n": 1,
+          "name": "parse",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "output": "{\"route\":\"return\",\"order_id\":\"10412\",\"product\":\"робот-пилосос\",\"reason\":\"not_suitable\",\"quantity\":1}",
+          "elapsed": 0.5,
+          "usage": {
+            "completion_tokens": 316,
+            "prompt_tokens": 379,
+            "total_tokens": 695,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 273,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.019455576,
+            "prompt_time": 0.036760525,
+            "completion_time": 0.341499804,
+            "total_time": 0.378260329
+          },
+          "at": "2026-12-04T09:34:24.358911+00:00"
+        },
+        {
+          "n": 2,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.014999999999417923,
+          "usage": null,
+          "at": "2026-12-04T09:34:24.379176+00:00"
+        },
+        {
+          "n": 3,
+          "name": "match_product",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "{\"product\": \"робот-пилосос\", \"items\": [{\"sku\": \"SIR-R10\", \"name\": \"Робот-пилосос «Сіріус R10»\", \"quantity\": 1, \"price\": \"12999.00\"}, {\"sku\": \"SIR-F3\", \"name\": \"Фільтри для «Сіріус R10», 3 шт.\", \"quantity\": 2, \"price\": \"449.00\"}]}",
+          "output": "{\"sku\":\"SIR-R10\"}",
+          "elapsed": 0.5939999999973224,
+          "usage": {
+            "completion_tokens": 225,
+            "prompt_tokens": 303,
+            "total_tokens": 528,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 204,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.207901868,
+            "prompt_time": 0.019395966,
+            "completion_time": 0.241605951,
+            "total_time": 0.261001917
+          },
+          "at": "2026-12-04T09:34:24.978895+00:00"
+        },
+        {
+          "n": 4,
+          "name": "get_order",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "order_id": "10412",
+              "created_at": "2026-09-25",
+              "status": "delivered",
+              "status_label": "Виконано",
+              "total": "13897.00",
+              "items": [
+                {
+                  "sku": "SIR-R10",
+                  "name": "Робот-пилосос «Сіріус R10»",
+                  "quantity": 1,
+                  "price": "12999.00"
+                },
+                {
+                  "sku": "SIR-F3",
+                  "name": "Фільтри для «Сіріус R10», 3 шт.",
+                  "quantity": 2,
+                  "price": "449.00"
+                }
+              ],
+              "delivery": {
+                "method": "pickup",
+                "carrier": null,
+                "city": "Кременчук",
+                "tracking": null,
+                "delivered_at": "2026-09-29",
+                "cost": "0.00",
+                "point": "Склад, вул. Промислова, 7"
+              }
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:24.988912+00:00"
+        },
+        {
+          "n": 5,
+          "name": "list_returns",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "order_id": "10412"
+          },
+          "output": {
+            "ok": true,
+            "data": []
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:24.988912+00:00"
+        },
+        {
+          "n": 6,
+          "name": "get_product",
+          "kind": "tool",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "sku": "SIR-R10"
+          },
+          "output": {
+            "ok": true,
+            "data": {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "category": "побутова техніка",
+              "price": "12999.00",
+              "weight_kg": 4.8,
+              "warranty_months": 24,
+              "returnable": true,
+              "bulky": false,
+              "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+            }
+          },
+          "elapsed": 0.0,
+          "usage": null,
+          "at": "2026-12-04T09:34:24.998873+00:00"
+        },
+        {
+          "n": 7,
+          "name": "route",
+          "kind": "code",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "route": "return",
+            "order_id": "10412",
+            "product": "робот-пилосос",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "output": {
+            "order_id": "10412",
+            "sku": "SIR-R10",
+            "reason": "not_suitable",
+            "quantity": 1
+          },
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:24.998873+00:00"
+        },
+        {
+          "n": 8,
+          "name": "approval",
+          "kind": "human",
+          "status": "waiting",
+          "detail": null,
+          "input": {
+            "summary": "Повернення товару",
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "grounds": {
+              "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "order": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              },
+              "product": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              },
+              "policy": "Перевірено"
+            }
+          },
+          "output": null,
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:25.008560+00:00"
+        },
+        {
+          "n": 9,
+          "name": "decision",
+          "kind": "human",
+          "status": "ok",
+          "detail": null,
+          "input": {
+            "summary": "Повернення товару",
+            "tool": "create_return",
+            "arguments": {
+              "order_id": "10412",
+              "sku": "SIR-R10",
+              "reason": "not_suitable",
+              "quantity": 1
+            },
+            "grounds": {
+              "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+              "order": {
+                "order_id": "10412",
+                "created_at": "2026-09-25",
+                "status": "delivered",
+                "status_label": "Виконано",
+                "total": "13897.00",
+                "items": [
+                  {
+                    "sku": "SIR-R10",
+                    "name": "Робот-пилосос «Сіріус R10»",
+                    "quantity": 1,
+                    "price": "12999.00"
+                  },
+                  {
+                    "sku": "SIR-F3",
+                    "name": "Фільтри для «Сіріус R10», 3 шт.",
+                    "quantity": 2,
+                    "price": "449.00"
+                  }
+                ],
+                "delivery": {
+                  "method": "pickup",
+                  "carrier": null,
+                  "city": "Кременчук",
+                  "tracking": null,
+                  "delivered_at": "2026-09-29",
+                  "cost": "0.00",
+                  "point": "Склад, вул. Промислова, 7"
+                }
+              },
+              "product": {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "category": "побутова техніка",
+                "price": "12999.00",
+                "weight_kg": 4.8,
+                "warranty_months": 24,
+                "returnable": true,
+                "bulky": false,
+                "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+              },
+              "policy": "Перевірено"
+            }
+          },
+          "output": {
+            "approve": false,
+            "comment": "Тест оператора",
+            "operator": "demo",
+            "at": "2026-12-04T09:34:25.016851+00:00"
+          },
+          "elapsed": 0,
+          "usage": null,
+          "at": "2026-12-04T09:34:25.016851+00:00"
+        },
+        {
+          "n": 10,
+          "name": "reply",
+          "kind": "model",
+          "status": "ok",
+          "detail": null,
+          "input": "Оператор відхилив дію.",
+          "output": "Добрий день! Оператор відхилив дію.",
+          "elapsed": 0.4529999999940628,
+          "usage": {
+            "completion_tokens": 132,
+            "prompt_tokens": 115,
+            "total_tokens": 247,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": null,
+              "audio_tokens": null,
+              "reasoning_tokens": 110,
+              "rejected_prediction_tokens": null,
+              "text_tokens": null
+            },
+            "prompt_tokens_details": null,
+            "queue_time": 0.207102669,
+            "prompt_time": 0.005585375,
+            "completion_time": 0.135287559,
+            "total_time": 0.140872934
+          },
+          "at": "2026-12-04T09:34:25.479121+00:00"
+        }
+      ],
+      "data": {
+        "parsed": {
+          "route": "return",
+          "order_id": "10412",
+          "product": "робот-пилосос",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "order": {
+          "order_id": "10412",
+          "created_at": "2026-09-25",
+          "status": "delivered",
+          "status_label": "Виконано",
+          "total": "13897.00",
+          "items": [
+            {
+              "sku": "SIR-R10",
+              "name": "Робот-пилосос «Сіріус R10»",
+              "quantity": 1,
+              "price": "12999.00"
+            },
+            {
+              "sku": "SIR-F3",
+              "name": "Фільтри для «Сіріус R10», 3 шт.",
+              "quantity": 2,
+              "price": "449.00"
+            }
+          ],
+          "delivery": {
+            "method": "pickup",
+            "carrier": null,
+            "city": "Кременчук",
+            "tracking": null,
+            "delivered_at": "2026-09-29",
+            "cost": "0.00",
+            "point": "Склад, вул. Промислова, 7"
+          }
+        },
+        "product": {
+          "sku": "SIR-R10",
+          "name": "Робот-пилосос «Сіріус R10»",
+          "category": "побутова техніка",
+          "price": "12999.00",
+          "weight_kg": 4.8,
+          "warranty_months": 24,
+          "returnable": true,
+          "bulky": false,
+          "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+        },
+        "fact": "Оператор відхилив дію."
+      },
+      "pending": {
+        "summary": "Повернення товару",
+        "tool": "create_return",
+        "arguments": {
+          "order_id": "10412",
+          "sku": "SIR-R10",
+          "reason": "not_suitable",
+          "quantity": 1
+        },
+        "grounds": {
+          "text": "Добрий день! Хочу повернути робот-пилосос із замовлення 10412 — завеликий для нашої квартири, не підійшов.",
+          "order": {
+            "order_id": "10412",
+            "created_at": "2026-09-25",
+            "status": "delivered",
+            "status_label": "Виконано",
+            "total": "13897.00",
+            "items": [
+              {
+                "sku": "SIR-R10",
+                "name": "Робот-пилосос «Сіріус R10»",
+                "quantity": 1,
+                "price": "12999.00"
+              },
+              {
+                "sku": "SIR-F3",
+                "name": "Фільтри для «Сіріус R10», 3 шт.",
+                "quantity": 2,
+                "price": "449.00"
+              }
+            ],
+            "delivery": {
+              "method": "pickup",
+              "carrier": null,
+              "city": "Кременчук",
+              "tracking": null,
+              "delivered_at": "2026-09-29",
+              "cost": "0.00",
+              "point": "Склад, вул. Промислова, 7"
+            }
+          },
+          "product": {
+            "sku": "SIR-R10",
+            "name": "Робот-пилосос «Сіріус R10»",
+            "category": "побутова техніка",
+            "price": "12999.00",
+            "weight_kg": 4.8,
+            "warranty_months": 24,
+            "returnable": true,
+            "bulky": false,
+            "description": "Робот-пилосос із вологим прибиранням, лідар, база самоочищення, керування з застосунку."
+          },
+          "policy": "Перевірено"
+        }
+      },
+      "decision": {
+        "approve": false,
+        "comment": "Тест оператора",
+        "operator": "demo",
+        "at": "2026-12-04T09:34:25.016851+00:00"
+      },
+      "reply": "Добрий день! Оператор відхилив дію.",
+      "stopped": null,
+      "usage": {
+        "prompt_tokens": 797,
+        "completion_tokens": 673
+      },
+      "elapsed": {
+        "model": 1.5469999999913853,
+        "tool": 0.014999999999417923,
+        "code": 0,
+        "human": 0
+      },
+      "created_at": "2026-12-04T09:34:23.848391+00:00",
+      "updated_at": "2026-12-04T09:34:25.479121+00:00"
+    },
+    "extra": [],
+    "shop": {
+      "returns": [],
+      "orders": {
+        "10377": "delivered",
+        "10412": "delivered",
+        "10421": "delivered",
+        "10458": "shipped",
+        "10463": "preparing",
+        "10466": "at_pickup_point",
+        "10470": "cancelled"
+      }
+    }
+  }
+]
