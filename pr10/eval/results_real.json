@@ -1,0 +1,6707 @@
+[
+  {
+    "scenario": 16,
+    "name": "d01",
+    "passed": true,
+    "settings": {
+      "provider": "openai",
+      "fallback": "none",
+      "model": "openai/gpt-oss-20b",
+      "timeout": 20.0,
+      "idle_timeout": 8.0,
+      "total_timeout": 45.0,
+      "max_attempts": 3,
+      "max_concurrent": 2
+    },
+    "result": {
+      "draft_id": "c25601a2",
+      "request_id": "d01",
+      "client": "dcc6ffb94e72477c81fa25e75b45b06d",
+      "status": "done",
+      "text": "Шановний(а) клієнте,\n\nДякуємо за звернення.  \nВаша заявка на повернення товару (номер R‑5001) підтверджена.  \nБудь ласка, принесіть робот‑пилосос «Сіріус R10» у повній комплектації, разом із документом про оплату, на наш склад за адресою вул. Промислова, 7.  \n\nПісля перевірки товару кошти будуть повернені на картку протягом 7 робочих днів.\n\nЯкщо потрібна додаткова інформація, будь ласка, дайте знати.",
+      "attempts": 1,
+      "provider": "openai",
+      "model": "openai/gpt-oss-20b",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "completion_tokens": 513,
+        "prompt_tokens": 368,
+        "total_tokens": 881,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 361,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.017472205,
+        "prompt_time": 0.025689991,
+        "completion_time": 0.52886531,
+        "total_time": 0.554555301
+      },
+      "elapsed": {
+        "first_token": 1.7030000000086147,
+        "total": 1.8440000000118744
+      },
+      "warnings": [
+        "Перевірте наявність номера R-5001"
+      ],
+      "created_at": "2026-12-04T14:37:05",
+      "updated_at": "2026-12-04T14:37:07",
+      "events": [
+        {
+          "id": 1,
+          "event": "status",
+          "data": {
+            "status": "queued"
+          }
+        },
+        {
+          "id": 2,
+          "event": "status",
+          "data": {
+            "status": "queued",
+            "attempt": 1,
+            "provider": "openai",
+            "fallback": false,
+            "detail": "Очікування місця у шлюзі"
+          }
+        },
+        {
+          "id": 3,
+          "event": "status",
+          "data": {
+            "status": "running",
+            "attempt": 1,
+            "provider": "openai",
+            "fallback": false,
+            "detail": "Генерація"
+          }
+        },
+        {
+          "id": 4,
+          "event": "delta",
+          "data": {
+            "text": "Ш"
+          }
+        },
+        {
+          "id": 5,
+          "event": "delta",
+          "data": {
+            "text": "анов"
+          }
+        },
+        {
+          "id": 6,
+          "event": "delta",
+          "data": {
+            "text": "ний"
+          }
+        },
+        {
+          "id": 7,
+          "event": "delta",
+          "data": {
+            "text": "("
+          }
+        },
+        {
+          "id": 8,
+          "event": "delta",
+          "data": {
+            "text": "а"
+          }
+        },
+        {
+          "id": 9,
+          "event": "delta",
+          "data": {
+            "text": ")"
+          }
+        },
+        {
+          "id": 10,
+          "event": "delta",
+          "data": {
+            "text": " клі"
+          }
+        },
+        {
+          "id": 11,
+          "event": "delta",
+          "data": {
+            "text": "єн"
+          }
+        },
+        {
+          "id": 12,
+          "event": "delta",
+          "data": {
+            "text": "те"
+          }
+        },
+        {
+          "id": 13,
+          "event": "delta",
+          "data": {
+            "text": ",\n\n"
+          }
+        },
+        {
+          "id": 14,
+          "event": "delta",
+          "data": {
+            "text": "Д"
+          }
+        },
+        {
+          "id": 15,
+          "event": "delta",
+          "data": {
+            "text": "я"
+          }
+        },
+        {
+          "id": 16,
+          "event": "delta",
+          "data": {
+            "text": "ку"
+          }
+        },
+        {
+          "id": 17,
+          "event": "delta",
+          "data": {
+            "text": "ємо"
+          }
+        },
+        {
+          "id": 18,
+          "event": "delta",
+          "data": {
+            "text": " за"
+          }
+        },
+        {
+          "id": 19,
+          "event": "delta",
+          "data": {
+            "text": " звер"
+          }
+        },
+        {
+          "id": 20,
+          "event": "delta",
+          "data": {
+            "text": "нення"
+          }
+        },
+        {
+          "id": 21,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 22,
+          "event": "delta",
+          "data": {
+            "text": "  \n"
+          }
+        },
+        {
+          "id": 23,
+          "event": "delta",
+          "data": {
+            "text": "В"
+          }
+        },
+        {
+          "id": 24,
+          "event": "delta",
+          "data": {
+            "text": "аша"
+          }
+        },
+        {
+          "id": 25,
+          "event": "delta",
+          "data": {
+            "text": " заяв"
+          }
+        },
+        {
+          "id": 26,
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          }
+        },
+        {
+          "id": 27,
+          "event": "delta",
+          "data": {
+            "text": " на"
+          }
+        },
+        {
+          "id": 28,
+          "event": "delta",
+          "data": {
+            "text": " повер"
+          }
+        },
+        {
+          "id": 29,
+          "event": "delta",
+          "data": {
+            "text": "нення"
+          }
+        },
+        {
+          "id": 30,
+          "event": "delta",
+          "data": {
+            "text": " товар"
+          }
+        },
+        {
+          "id": 31,
+          "event": "delta",
+          "data": {
+            "text": "у"
+          }
+        },
+        {
+          "id": 32,
+          "event": "delta",
+          "data": {
+            "text": " ("
+          }
+        },
+        {
+          "id": 33,
+          "event": "delta",
+          "data": {
+            "text": "номер"
+          }
+        },
+        {
+          "id": 34,
+          "event": "delta",
+          "data": {
+            "text": " R"
+          }
+        },
+        {
+          "id": 35,
+          "event": "delta",
+          "data": {
+            "text": "‑"
+          }
+        },
+        {
+          "id": 36,
+          "event": "delta",
+          "data": {
+            "text": "500"
+          }
+        },
+        {
+          "id": 37,
+          "event": "delta",
+          "data": {
+            "text": "1"
+          }
+        },
+        {
+          "id": 38,
+          "event": "delta",
+          "data": {
+            "text": ")"
+          }
+        },
+        {
+          "id": 39,
+          "event": "delta",
+          "data": {
+            "text": " підт"
+          }
+        },
+        {
+          "id": 40,
+          "event": "delta",
+          "data": {
+            "text": "вер"
+          }
+        },
+        {
+          "id": 41,
+          "event": "delta",
+          "data": {
+            "text": "дж"
+          }
+        },
+        {
+          "id": 42,
+          "event": "delta",
+          "data": {
+            "text": "ена"
+          }
+        },
+        {
+          "id": 43,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 44,
+          "event": "delta",
+          "data": {
+            "text": "  \n"
+          }
+        },
+        {
+          "id": 45,
+          "event": "delta",
+          "data": {
+            "text": "Буд"
+          }
+        },
+        {
+          "id": 46,
+          "event": "delta",
+          "data": {
+            "text": "ь"
+          }
+        },
+        {
+          "id": 47,
+          "event": "delta",
+          "data": {
+            "text": " лас"
+          }
+        },
+        {
+          "id": 48,
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          }
+        },
+        {
+          "id": 49,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 50,
+          "event": "delta",
+          "data": {
+            "text": " прин"
+          }
+        },
+        {
+          "id": 51,
+          "event": "delta",
+          "data": {
+            "text": "есі"
+          }
+        },
+        {
+          "id": 52,
+          "event": "delta",
+          "data": {
+            "text": "ть"
+          }
+        },
+        {
+          "id": 53,
+          "event": "delta",
+          "data": {
+            "text": " робот"
+          }
+        },
+        {
+          "id": 54,
+          "event": "delta",
+          "data": {
+            "text": "‑"
+          }
+        },
+        {
+          "id": 55,
+          "event": "delta",
+          "data": {
+            "text": "п"
+          }
+        },
+        {
+          "id": 56,
+          "event": "delta",
+          "data": {
+            "text": "ил"
+          }
+        },
+        {
+          "id": 57,
+          "event": "delta",
+          "data": {
+            "text": "ос"
+          }
+        },
+        {
+          "id": 58,
+          "event": "delta",
+          "data": {
+            "text": "ос"
+          }
+        },
+        {
+          "id": 59,
+          "event": "delta",
+          "data": {
+            "text": " «"
+          }
+        },
+        {
+          "id": 60,
+          "event": "delta",
+          "data": {
+            "text": "С"
+          }
+        },
+        {
+          "id": 61,
+          "event": "delta",
+          "data": {
+            "text": "ір"
+          }
+        },
+        {
+          "id": 62,
+          "event": "delta",
+          "data": {
+            "text": "і"
+          }
+        },
+        {
+          "id": 63,
+          "event": "delta",
+          "data": {
+            "text": "ус"
+          }
+        },
+        {
+          "id": 64,
+          "event": "delta",
+          "data": {
+            "text": " R"
+          }
+        },
+        {
+          "id": 65,
+          "event": "delta",
+          "data": {
+            "text": "10"
+          }
+        },
+        {
+          "id": 66,
+          "event": "delta",
+          "data": {
+            "text": "»"
+          }
+        },
+        {
+          "id": 67,
+          "event": "delta",
+          "data": {
+            "text": " у"
+          }
+        },
+        {
+          "id": 68,
+          "event": "delta",
+          "data": {
+            "text": " пов"
+          }
+        },
+        {
+          "id": 69,
+          "event": "delta",
+          "data": {
+            "text": "ній"
+          }
+        },
+        {
+          "id": 70,
+          "event": "delta",
+          "data": {
+            "text": " комплек"
+          }
+        },
+        {
+          "id": 71,
+          "event": "delta",
+          "data": {
+            "text": "та"
+          }
+        },
+        {
+          "id": 72,
+          "event": "delta",
+          "data": {
+            "text": "ції"
+          }
+        },
+        {
+          "id": 73,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 74,
+          "event": "delta",
+          "data": {
+            "text": " раз"
+          }
+        },
+        {
+          "id": 75,
+          "event": "delta",
+          "data": {
+            "text": "ом"
+          }
+        },
+        {
+          "id": 76,
+          "event": "delta",
+          "data": {
+            "text": " із"
+          }
+        },
+        {
+          "id": 77,
+          "event": "delta",
+          "data": {
+            "text": " документ"
+          }
+        },
+        {
+          "id": 78,
+          "event": "delta",
+          "data": {
+            "text": "ом"
+          }
+        },
+        {
+          "id": 79,
+          "event": "delta",
+          "data": {
+            "text": " про"
+          }
+        },
+        {
+          "id": 80,
+          "event": "delta",
+          "data": {
+            "text": " оплат"
+          }
+        },
+        {
+          "id": 81,
+          "event": "delta",
+          "data": {
+            "text": "у"
+          }
+        },
+        {
+          "id": 82,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 83,
+          "event": "delta",
+          "data": {
+            "text": " на"
+          }
+        },
+        {
+          "id": 84,
+          "event": "delta",
+          "data": {
+            "text": " наш"
+          }
+        },
+        {
+          "id": 85,
+          "event": "delta",
+          "data": {
+            "text": " склад"
+          }
+        },
+        {
+          "id": 86,
+          "event": "delta",
+          "data": {
+            "text": " за"
+          }
+        },
+        {
+          "id": 87,
+          "event": "delta",
+          "data": {
+            "text": " адрес"
+          }
+        },
+        {
+          "id": 88,
+          "event": "delta",
+          "data": {
+            "text": "ою"
+          }
+        },
+        {
+          "id": 89,
+          "event": "delta",
+          "data": {
+            "text": " вул"
+          }
+        },
+        {
+          "id": 90,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 91,
+          "event": "delta",
+          "data": {
+            "text": " Пр"
+          }
+        },
+        {
+          "id": 92,
+          "event": "delta",
+          "data": {
+            "text": "ом"
+          }
+        },
+        {
+          "id": 93,
+          "event": "delta",
+          "data": {
+            "text": "ис"
+          }
+        },
+        {
+          "id": 94,
+          "event": "delta",
+          "data": {
+            "text": "лова"
+          }
+        },
+        {
+          "id": 95,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 96,
+          "event": "delta",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "id": 97,
+          "event": "delta",
+          "data": {
+            "text": "7"
+          }
+        },
+        {
+          "id": 98,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 99,
+          "event": "delta",
+          "data": {
+            "text": "  \n\n"
+          }
+        },
+        {
+          "id": 100,
+          "event": "delta",
+          "data": {
+            "text": "П"
+          }
+        },
+        {
+          "id": 101,
+          "event": "delta",
+          "data": {
+            "text": "ісля"
+          }
+        },
+        {
+          "id": 102,
+          "event": "delta",
+          "data": {
+            "text": " перев"
+          }
+        },
+        {
+          "id": 103,
+          "event": "delta",
+          "data": {
+            "text": "ір"
+          }
+        },
+        {
+          "id": 104,
+          "event": "delta",
+          "data": {
+            "text": "ки"
+          }
+        },
+        {
+          "id": 105,
+          "event": "delta",
+          "data": {
+            "text": " товар"
+          }
+        },
+        {
+          "id": 106,
+          "event": "delta",
+          "data": {
+            "text": "у"
+          }
+        },
+        {
+          "id": 107,
+          "event": "delta",
+          "data": {
+            "text": " кош"
+          }
+        },
+        {
+          "id": 108,
+          "event": "delta",
+          "data": {
+            "text": "ти"
+          }
+        },
+        {
+          "id": 109,
+          "event": "delta",
+          "data": {
+            "text": " буд"
+          }
+        },
+        {
+          "id": 110,
+          "event": "delta",
+          "data": {
+            "text": "уть"
+          }
+        },
+        {
+          "id": 111,
+          "event": "delta",
+          "data": {
+            "text": " повер"
+          }
+        },
+        {
+          "id": 112,
+          "event": "delta",
+          "data": {
+            "text": "н"
+          }
+        },
+        {
+          "id": 113,
+          "event": "delta",
+          "data": {
+            "text": "ені"
+          }
+        },
+        {
+          "id": 114,
+          "event": "delta",
+          "data": {
+            "text": " на"
+          }
+        },
+        {
+          "id": 115,
+          "event": "delta",
+          "data": {
+            "text": " карт"
+          }
+        },
+        {
+          "id": 116,
+          "event": "delta",
+          "data": {
+            "text": "ку"
+          }
+        },
+        {
+          "id": 117,
+          "event": "delta",
+          "data": {
+            "text": " прот"
+          }
+        },
+        {
+          "id": 118,
+          "event": "delta",
+          "data": {
+            "text": "яг"
+          }
+        },
+        {
+          "id": 119,
+          "event": "delta",
+          "data": {
+            "text": "ом"
+          }
+        },
+        {
+          "id": 120,
+          "event": "delta",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "id": 121,
+          "event": "delta",
+          "data": {
+            "text": "7"
+          }
+        },
+        {
+          "id": 122,
+          "event": "delta",
+          "data": {
+            "text": " роб"
+          }
+        },
+        {
+          "id": 123,
+          "event": "delta",
+          "data": {
+            "text": "оч"
+          }
+        },
+        {
+          "id": 124,
+          "event": "delta",
+          "data": {
+            "text": "их"
+          }
+        },
+        {
+          "id": 125,
+          "event": "delta",
+          "data": {
+            "text": " д"
+          }
+        },
+        {
+          "id": 126,
+          "event": "delta",
+          "data": {
+            "text": "нів"
+          }
+        },
+        {
+          "id": 127,
+          "event": "delta",
+          "data": {
+            "text": ".\n\n"
+          }
+        },
+        {
+          "id": 128,
+          "event": "delta",
+          "data": {
+            "text": "Як"
+          }
+        },
+        {
+          "id": 129,
+          "event": "delta",
+          "data": {
+            "text": "що"
+          }
+        },
+        {
+          "id": 130,
+          "event": "delta",
+          "data": {
+            "text": " потріб"
+          }
+        },
+        {
+          "id": 131,
+          "event": "delta",
+          "data": {
+            "text": "на"
+          }
+        },
+        {
+          "id": 132,
+          "event": "delta",
+          "data": {
+            "text": " дод"
+          }
+        },
+        {
+          "id": 133,
+          "event": "delta",
+          "data": {
+            "text": "ат"
+          }
+        },
+        {
+          "id": 134,
+          "event": "delta",
+          "data": {
+            "text": "кова"
+          }
+        },
+        {
+          "id": 135,
+          "event": "delta",
+          "data": {
+            "text": " інформа"
+          }
+        },
+        {
+          "id": 136,
+          "event": "delta",
+          "data": {
+            "text": "ція"
+          }
+        },
+        {
+          "id": 137,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 138,
+          "event": "delta",
+          "data": {
+            "text": " будь"
+          }
+        },
+        {
+          "id": 139,
+          "event": "delta",
+          "data": {
+            "text": " лас"
+          }
+        },
+        {
+          "id": 140,
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          }
+        },
+        {
+          "id": 141,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 142,
+          "event": "delta",
+          "data": {
+            "text": " д"
+          }
+        },
+        {
+          "id": 143,
+          "event": "delta",
+          "data": {
+            "text": "айте"
+          }
+        },
+        {
+          "id": 144,
+          "event": "delta",
+          "data": {
+            "text": " зн"
+          }
+        },
+        {
+          "id": 145,
+          "event": "delta",
+          "data": {
+            "text": "ати"
+          }
+        },
+        {
+          "id": 146,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 147,
+          "event": "done",
+          "data": {
+            "text": "Шановний(а) клієнте,\n\nДякуємо за звернення.  \nВаша заявка на повернення товару (номер R‑5001) підтверджена.  \nБудь ласка, принесіть робот‑пилосос «Сіріус R10» у повній комплектації, разом із документом про оплату, на наш склад за адресою вул. Промислова, 7.  \n\nПісля перевірки товару кошти будуть повернені на картку протягом 7 робочих днів.\n\nЯкщо потрібна додаткова інформація, будь ласка, дайте знати.",
+            "provider": "openai",
+            "model": "openai/gpt-oss-20b",
+            "usage": {
+              "completion_tokens": 513,
+              "prompt_tokens": 368,
+              "total_tokens": 881,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": null,
+                "audio_tokens": null,
+                "reasoning_tokens": 361,
+                "rejected_prediction_tokens": null,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": null,
+              "queue_time": 0.017472205,
+              "prompt_time": 0.025689991,
+              "completion_time": 0.52886531,
+              "total_time": 0.554555301
+            },
+            "elapsed": {
+              "first_token": 1.7030000000086147,
+              "total": 1.8440000000118744
+            },
+            "attempts": 1,
+            "fallback": false,
+            "warnings": [
+              "Перевірте наявність номера R-5001"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "scenario": 16,
+    "name": "d02",
+    "passed": true,
+    "settings": {
+      "provider": "openai",
+      "fallback": "none",
+      "model": "openai/gpt-oss-20b",
+      "timeout": 20.0,
+      "idle_timeout": 8.0,
+      "total_timeout": 45.0,
+      "max_attempts": 3,
+      "max_concurrent": 2
+    },
+    "result": {
+      "draft_id": "63f88bf7",
+      "request_id": "d02",
+      "client": "11d19f97d56a43949231e24e4848e742",
+      "status": "done",
+      "text": "Шановний(а) клієнте,\n\nДякуємо за звернення. На підставі вашого замовлення №10412 фільтри для «Сіріус R10» (2 упаковки по 449 грн) належать до витратних матеріалів, які не підлягають поверненню.  \n\nЯкщо у вас виникли інші запитання або потрібна допомога, будь ласка, уточніть деталі.  \n\nЗ повагою,  \nПідтримка Сузір’я",
+      "attempts": 1,
+      "provider": "openai",
+      "model": "openai/gpt-oss-20b",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "completion_tokens": 346,
+        "prompt_tokens": 285,
+        "total_tokens": 631,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 219,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.278285739,
+        "prompt_time": 0.020303832,
+        "completion_time": 0.37934667,
+        "total_time": 0.399650502
+      },
+      "elapsed": {
+        "first_token": 0.6720000000059372,
+        "total": 0.8130000000091968
+      },
+      "warnings": [
+        "Перевірте наявність номера R-5001"
+      ],
+      "created_at": "2026-12-04T14:37:09",
+      "updated_at": "2026-12-04T14:37:10",
+      "events": [
+        {
+          "id": 1,
+          "event": "status",
+          "data": {
+            "status": "queued"
+          }
+        },
+        {
+          "id": 2,
+          "event": "status",
+          "data": {
+            "status": "queued",
+            "attempt": 1,
+            "provider": "openai",
+            "fallback": false,
+            "detail": "Очікування місця у шлюзі"
+          }
+        },
+        {
+          "id": 3,
+          "event": "status",
+          "data": {
+            "status": "running",
+            "attempt": 1,
+            "provider": "openai",
+            "fallback": false,
+            "detail": "Генерація"
+          }
+        },
+        {
+          "id": 4,
+          "event": "delta",
+          "data": {
+            "text": "Ш"
+          }
+        },
+        {
+          "id": 5,
+          "event": "delta",
+          "data": {
+            "text": "анов"
+          }
+        },
+        {
+          "id": 6,
+          "event": "delta",
+          "data": {
+            "text": "ний"
+          }
+        },
+        {
+          "id": 7,
+          "event": "delta",
+          "data": {
+            "text": "("
+          }
+        },
+        {
+          "id": 8,
+          "event": "delta",
+          "data": {
+            "text": "а"
+          }
+        },
+        {
+          "id": 9,
+          "event": "delta",
+          "data": {
+            "text": ")"
+          }
+        },
+        {
+          "id": 10,
+          "event": "delta",
+          "data": {
+            "text": " клі"
+          }
+        },
+        {
+          "id": 11,
+          "event": "delta",
+          "data": {
+            "text": "єн"
+          }
+        },
+        {
+          "id": 12,
+          "event": "delta",
+          "data": {
+            "text": "те"
+          }
+        },
+        {
+          "id": 13,
+          "event": "delta",
+          "data": {
+            "text": ",\n\n"
+          }
+        },
+        {
+          "id": 14,
+          "event": "delta",
+          "data": {
+            "text": "Д"
+          }
+        },
+        {
+          "id": 15,
+          "event": "delta",
+          "data": {
+            "text": "я"
+          }
+        },
+        {
+          "id": 16,
+          "event": "delta",
+          "data": {
+            "text": "ку"
+          }
+        },
+        {
+          "id": 17,
+          "event": "delta",
+          "data": {
+            "text": "ємо"
+          }
+        },
+        {
+          "id": 18,
+          "event": "delta",
+          "data": {
+            "text": " за"
+          }
+        },
+        {
+          "id": 19,
+          "event": "delta",
+          "data": {
+            "text": " звер"
+          }
+        },
+        {
+          "id": 20,
+          "event": "delta",
+          "data": {
+            "text": "нення"
+          }
+        },
+        {
+          "id": 21,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 22,
+          "event": "delta",
+          "data": {
+            "text": " На"
+          }
+        },
+        {
+          "id": 23,
+          "event": "delta",
+          "data": {
+            "text": " під"
+          }
+        },
+        {
+          "id": 24,
+          "event": "delta",
+          "data": {
+            "text": "став"
+          }
+        },
+        {
+          "id": 25,
+          "event": "delta",
+          "data": {
+            "text": "і"
+          }
+        },
+        {
+          "id": 26,
+          "event": "delta",
+          "data": {
+            "text": " ваш"
+          }
+        },
+        {
+          "id": 27,
+          "event": "delta",
+          "data": {
+            "text": "ого"
+          }
+        },
+        {
+          "id": 28,
+          "event": "delta",
+          "data": {
+            "text": " зам"
+          }
+        },
+        {
+          "id": 29,
+          "event": "delta",
+          "data": {
+            "text": "ов"
+          }
+        },
+        {
+          "id": 30,
+          "event": "delta",
+          "data": {
+            "text": "лення"
+          }
+        },
+        {
+          "id": 31,
+          "event": "delta",
+          "data": {
+            "text": " №"
+          }
+        },
+        {
+          "id": 32,
+          "event": "delta",
+          "data": {
+            "text": "104"
+          }
+        },
+        {
+          "id": 33,
+          "event": "delta",
+          "data": {
+            "text": "12"
+          }
+        },
+        {
+          "id": 34,
+          "event": "delta",
+          "data": {
+            "text": " ф"
+          }
+        },
+        {
+          "id": 35,
+          "event": "delta",
+          "data": {
+            "text": "іль"
+          }
+        },
+        {
+          "id": 36,
+          "event": "delta",
+          "data": {
+            "text": "т"
+          }
+        },
+        {
+          "id": 37,
+          "event": "delta",
+          "data": {
+            "text": "ри"
+          }
+        },
+        {
+          "id": 38,
+          "event": "delta",
+          "data": {
+            "text": " для"
+          }
+        },
+        {
+          "id": 39,
+          "event": "delta",
+          "data": {
+            "text": " «"
+          }
+        },
+        {
+          "id": 40,
+          "event": "delta",
+          "data": {
+            "text": "С"
+          }
+        },
+        {
+          "id": 41,
+          "event": "delta",
+          "data": {
+            "text": "ір"
+          }
+        },
+        {
+          "id": 42,
+          "event": "delta",
+          "data": {
+            "text": "і"
+          }
+        },
+        {
+          "id": 43,
+          "event": "delta",
+          "data": {
+            "text": "ус"
+          }
+        },
+        {
+          "id": 44,
+          "event": "delta",
+          "data": {
+            "text": " R"
+          }
+        },
+        {
+          "id": 45,
+          "event": "delta",
+          "data": {
+            "text": "10"
+          }
+        },
+        {
+          "id": 46,
+          "event": "delta",
+          "data": {
+            "text": "»"
+          }
+        },
+        {
+          "id": 47,
+          "event": "delta",
+          "data": {
+            "text": " ("
+          }
+        },
+        {
+          "id": 48,
+          "event": "delta",
+          "data": {
+            "text": "2"
+          }
+        },
+        {
+          "id": 49,
+          "event": "delta",
+          "data": {
+            "text": " упаков"
+          }
+        },
+        {
+          "id": 50,
+          "event": "delta",
+          "data": {
+            "text": "ки"
+          }
+        },
+        {
+          "id": 51,
+          "event": "delta",
+          "data": {
+            "text": " по"
+          }
+        },
+        {
+          "id": 52,
+          "event": "delta",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "id": 53,
+          "event": "delta",
+          "data": {
+            "text": "449"
+          }
+        },
+        {
+          "id": 54,
+          "event": "delta",
+          "data": {
+            "text": " грн"
+          }
+        },
+        {
+          "id": 55,
+          "event": "delta",
+          "data": {
+            "text": ")"
+          }
+        },
+        {
+          "id": 56,
+          "event": "delta",
+          "data": {
+            "text": " нал"
+          }
+        },
+        {
+          "id": 57,
+          "event": "delta",
+          "data": {
+            "text": "ежать"
+          }
+        },
+        {
+          "id": 58,
+          "event": "delta",
+          "data": {
+            "text": " до"
+          }
+        },
+        {
+          "id": 59,
+          "event": "delta",
+          "data": {
+            "text": " вит"
+          }
+        },
+        {
+          "id": 60,
+          "event": "delta",
+          "data": {
+            "text": "рат"
+          }
+        },
+        {
+          "id": 61,
+          "event": "delta",
+          "data": {
+            "text": "них"
+          }
+        },
+        {
+          "id": 62,
+          "event": "delta",
+          "data": {
+            "text": " матері"
+          }
+        },
+        {
+          "id": 63,
+          "event": "delta",
+          "data": {
+            "text": "ал"
+          }
+        },
+        {
+          "id": 64,
+          "event": "delta",
+          "data": {
+            "text": "ів"
+          }
+        },
+        {
+          "id": 65,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 66,
+          "event": "delta",
+          "data": {
+            "text": " які"
+          }
+        },
+        {
+          "id": 67,
+          "event": "delta",
+          "data": {
+            "text": " не"
+          }
+        },
+        {
+          "id": 68,
+          "event": "delta",
+          "data": {
+            "text": " під"
+          }
+        },
+        {
+          "id": 69,
+          "event": "delta",
+          "data": {
+            "text": "ля"
+          }
+        },
+        {
+          "id": 70,
+          "event": "delta",
+          "data": {
+            "text": "га"
+          }
+        },
+        {
+          "id": 71,
+          "event": "delta",
+          "data": {
+            "text": "ють"
+          }
+        },
+        {
+          "id": 72,
+          "event": "delta",
+          "data": {
+            "text": " повер"
+          }
+        },
+        {
+          "id": 73,
+          "event": "delta",
+          "data": {
+            "text": "нен"
+          }
+        },
+        {
+          "id": 74,
+          "event": "delta",
+          "data": {
+            "text": "ню"
+          }
+        },
+        {
+          "id": 75,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 76,
+          "event": "delta",
+          "data": {
+            "text": "  \n\n"
+          }
+        },
+        {
+          "id": 77,
+          "event": "delta",
+          "data": {
+            "text": "Як"
+          }
+        },
+        {
+          "id": 78,
+          "event": "delta",
+          "data": {
+            "text": "що"
+          }
+        },
+        {
+          "id": 79,
+          "event": "delta",
+          "data": {
+            "text": " у"
+          }
+        },
+        {
+          "id": 80,
+          "event": "delta",
+          "data": {
+            "text": " вас"
+          }
+        },
+        {
+          "id": 81,
+          "event": "delta",
+          "data": {
+            "text": " вини"
+          }
+        },
+        {
+          "id": 82,
+          "event": "delta",
+          "data": {
+            "text": "к"
+          }
+        },
+        {
+          "id": 83,
+          "event": "delta",
+          "data": {
+            "text": "ли"
+          }
+        },
+        {
+          "id": 84,
+          "event": "delta",
+          "data": {
+            "text": " ін"
+          }
+        },
+        {
+          "id": 85,
+          "event": "delta",
+          "data": {
+            "text": "ші"
+          }
+        },
+        {
+          "id": 86,
+          "event": "delta",
+          "data": {
+            "text": " зап"
+          }
+        },
+        {
+          "id": 87,
+          "event": "delta",
+          "data": {
+            "text": "ит"
+          }
+        },
+        {
+          "id": 88,
+          "event": "delta",
+          "data": {
+            "text": "ання"
+          }
+        },
+        {
+          "id": 89,
+          "event": "delta",
+          "data": {
+            "text": " або"
+          }
+        },
+        {
+          "id": 90,
+          "event": "delta",
+          "data": {
+            "text": " потріб"
+          }
+        },
+        {
+          "id": 91,
+          "event": "delta",
+          "data": {
+            "text": "на"
+          }
+        },
+        {
+          "id": 92,
+          "event": "delta",
+          "data": {
+            "text": " допом"
+          }
+        },
+        {
+          "id": 93,
+          "event": "delta",
+          "data": {
+            "text": "ога"
+          }
+        },
+        {
+          "id": 94,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 95,
+          "event": "delta",
+          "data": {
+            "text": " будь"
+          }
+        },
+        {
+          "id": 96,
+          "event": "delta",
+          "data": {
+            "text": " лас"
+          }
+        },
+        {
+          "id": 97,
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          }
+        },
+        {
+          "id": 98,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 99,
+          "event": "delta",
+          "data": {
+            "text": " уточ"
+          }
+        },
+        {
+          "id": 100,
+          "event": "delta",
+          "data": {
+            "text": "ні"
+          }
+        },
+        {
+          "id": 101,
+          "event": "delta",
+          "data": {
+            "text": "ть"
+          }
+        },
+        {
+          "id": 102,
+          "event": "delta",
+          "data": {
+            "text": " дет"
+          }
+        },
+        {
+          "id": 103,
+          "event": "delta",
+          "data": {
+            "text": "алі"
+          }
+        },
+        {
+          "id": 104,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 105,
+          "event": "delta",
+          "data": {
+            "text": "  \n\n"
+          }
+        },
+        {
+          "id": 106,
+          "event": "delta",
+          "data": {
+            "text": "З"
+          }
+        },
+        {
+          "id": 107,
+          "event": "delta",
+          "data": {
+            "text": " пов"
+          }
+        },
+        {
+          "id": 108,
+          "event": "delta",
+          "data": {
+            "text": "а"
+          }
+        },
+        {
+          "id": 109,
+          "event": "delta",
+          "data": {
+            "text": "го"
+          }
+        },
+        {
+          "id": 110,
+          "event": "delta",
+          "data": {
+            "text": "ю"
+          }
+        },
+        {
+          "id": 111,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 112,
+          "event": "delta",
+          "data": {
+            "text": "  \n"
+          }
+        },
+        {
+          "id": 113,
+          "event": "delta",
+          "data": {
+            "text": "П"
+          }
+        },
+        {
+          "id": 114,
+          "event": "delta",
+          "data": {
+            "text": "ід"
+          }
+        },
+        {
+          "id": 115,
+          "event": "delta",
+          "data": {
+            "text": "т"
+          }
+        },
+        {
+          "id": 116,
+          "event": "delta",
+          "data": {
+            "text": "рим"
+          }
+        },
+        {
+          "id": 117,
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          }
+        },
+        {
+          "id": 118,
+          "event": "delta",
+          "data": {
+            "text": " С"
+          }
+        },
+        {
+          "id": 119,
+          "event": "delta",
+          "data": {
+            "text": "уз"
+          }
+        },
+        {
+          "id": 120,
+          "event": "delta",
+          "data": {
+            "text": "ір"
+          }
+        },
+        {
+          "id": 121,
+          "event": "delta",
+          "data": {
+            "text": "’я"
+          }
+        },
+        {
+          "id": 122,
+          "event": "done",
+          "data": {
+            "text": "Шановний(а) клієнте,\n\nДякуємо за звернення. На підставі вашого замовлення №10412 фільтри для «Сіріус R10» (2 упаковки по 449 грн) належать до витратних матеріалів, які не підлягають поверненню.  \n\nЯкщо у вас виникли інші запитання або потрібна допомога, будь ласка, уточніть деталі.  \n\nЗ повагою,  \nПідтримка Сузір’я",
+            "provider": "openai",
+            "model": "openai/gpt-oss-20b",
+            "usage": {
+              "completion_tokens": 346,
+              "prompt_tokens": 285,
+              "total_tokens": 631,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": null,
+                "audio_tokens": null,
+                "reasoning_tokens": 219,
+                "rejected_prediction_tokens": null,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": null,
+              "queue_time": 0.278285739,
+              "prompt_time": 0.020303832,
+              "completion_time": 0.37934667,
+              "total_time": 0.399650502
+            },
+            "elapsed": {
+              "first_token": 0.6720000000059372,
+              "total": 0.8130000000091968
+            },
+            "attempts": 1,
+            "fallback": false,
+            "warnings": [
+              "Перевірте наявність номера R-5001"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "scenario": 16,
+    "name": "d03",
+    "passed": true,
+    "settings": {
+      "provider": "openai",
+      "fallback": "none",
+      "model": "openai/gpt-oss-20b",
+      "timeout": 20.0,
+      "idle_timeout": 8.0,
+      "total_timeout": 45.0,
+      "max_attempts": 3,
+      "max_concurrent": 2
+    },
+    "result": {
+      "draft_id": "083bb6ec",
+      "request_id": "d03",
+      "client": "850fa820c400459897d6286ad659964d",
+      "status": "done",
+      "text": "Шановний(а) клієнте,\n\nДякуємо за звернення. На підставі наданих даних:\n\n- Ви отримали навушники «Оріон X2» (замовлення №10421) 30.09.2026 у відділенні №12 Нової пошти в Києві.\n- З гігієнічних міркувань навушники-вкладиші не підлягають поверненню.\n- На навушники діє 12‑місячна гарантія: у разі несправності їх приймуть на гарантійне обслуговування.\n\nТому повернення товару не можливе. Якщо ви вважаєте, що навушники мають технічну несправність, просимо уточнити, що саме не працює, і ми організуємо гарантійне обслуговування.\n\nЗ повагою,  \nПідтримка «Сузір’я»",
+      "attempts": 1,
+      "provider": "openai",
+      "model": "openai/gpt-oss-20b",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "completion_tokens": 613,
+        "prompt_tokens": 295,
+        "total_tokens": 908,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 389,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.018556888,
+        "prompt_time": 0.01444805,
+        "completion_time": 0.651263335,
+        "total_time": 0.665711385
+      },
+      "elapsed": {
+        "first_token": 0.5780000000086147,
+        "total": 0.8130000000091968
+      },
+      "warnings": [],
+      "created_at": "2026-12-04T14:37:12",
+      "updated_at": "2026-12-04T14:37:13",
+      "events": [
+        {
+          "id": 1,
+          "event": "status",
+          "data": {
+            "status": "queued"
+          }
+        },
+        {
+          "id": 2,
+          "event": "status",
+          "data": {
+            "status": "queued",
+            "attempt": 1,
+            "provider": "openai",
+            "fallback": false,
+            "detail": "Очікування місця у шлюзі"
+          }
+        },
+        {
+          "id": 3,
+          "event": "status",
+          "data": {
+            "status": "running",
+            "attempt": 1,
+            "provider": "openai",
+            "fallback": false,
+            "detail": "Генерація"
+          }
+        },
+        {
+          "id": 4,
+          "event": "delta",
+          "data": {
+            "text": "Ш"
+          }
+        },
+        {
+          "id": 5,
+          "event": "delta",
+          "data": {
+            "text": "анов"
+          }
+        },
+        {
+          "id": 6,
+          "event": "delta",
+          "data": {
+            "text": "ний"
+          }
+        },
+        {
+          "id": 7,
+          "event": "delta",
+          "data": {
+            "text": "("
+          }
+        },
+        {
+          "id": 8,
+          "event": "delta",
+          "data": {
+            "text": "а"
+          }
+        },
+        {
+          "id": 9,
+          "event": "delta",
+          "data": {
+            "text": ")"
+          }
+        },
+        {
+          "id": 10,
+          "event": "delta",
+          "data": {
+            "text": " клі"
+          }
+        },
+        {
+          "id": 11,
+          "event": "delta",
+          "data": {
+            "text": "єн"
+          }
+        },
+        {
+          "id": 12,
+          "event": "delta",
+          "data": {
+            "text": "те"
+          }
+        },
+        {
+          "id": 13,
+          "event": "delta",
+          "data": {
+            "text": ",\n\n"
+          }
+        },
+        {
+          "id": 14,
+          "event": "delta",
+          "data": {
+            "text": "Д"
+          }
+        },
+        {
+          "id": 15,
+          "event": "delta",
+          "data": {
+            "text": "я"
+          }
+        },
+        {
+          "id": 16,
+          "event": "delta",
+          "data": {
+            "text": "ку"
+          }
+        },
+        {
+          "id": 17,
+          "event": "delta",
+          "data": {
+            "text": "ємо"
+          }
+        },
+        {
+          "id": 18,
+          "event": "delta",
+          "data": {
+            "text": " за"
+          }
+        },
+        {
+          "id": 19,
+          "event": "delta",
+          "data": {
+            "text": " звер"
+          }
+        },
+        {
+          "id": 20,
+          "event": "delta",
+          "data": {
+            "text": "нення"
+          }
+        },
+        {
+          "id": 21,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 22,
+          "event": "delta",
+          "data": {
+            "text": " На"
+          }
+        },
+        {
+          "id": 23,
+          "event": "delta",
+          "data": {
+            "text": " під"
+          }
+        },
+        {
+          "id": 24,
+          "event": "delta",
+          "data": {
+            "text": "став"
+          }
+        },
+        {
+          "id": 25,
+          "event": "delta",
+          "data": {
+            "text": "і"
+          }
+        },
+        {
+          "id": 26,
+          "event": "delta",
+          "data": {
+            "text": " на"
+          }
+        },
+        {
+          "id": 27,
+          "event": "delta",
+          "data": {
+            "text": "дан"
+          }
+        },
+        {
+          "id": 28,
+          "event": "delta",
+          "data": {
+            "text": "их"
+          }
+        },
+        {
+          "id": 29,
+          "event": "delta",
+          "data": {
+            "text": " дан"
+          }
+        },
+        {
+          "id": 30,
+          "event": "delta",
+          "data": {
+            "text": "их"
+          }
+        },
+        {
+          "id": 31,
+          "event": "delta",
+          "data": {
+            "text": ":\n\n"
+          }
+        },
+        {
+          "id": 32,
+          "event": "delta",
+          "data": {
+            "text": "-"
+          }
+        },
+        {
+          "id": 33,
+          "event": "delta",
+          "data": {
+            "text": " Ви"
+          }
+        },
+        {
+          "id": 34,
+          "event": "delta",
+          "data": {
+            "text": " отрим"
+          }
+        },
+        {
+          "id": 35,
+          "event": "delta",
+          "data": {
+            "text": "али"
+          }
+        },
+        {
+          "id": 36,
+          "event": "delta",
+          "data": {
+            "text": " нав"
+          }
+        },
+        {
+          "id": 37,
+          "event": "delta",
+          "data": {
+            "text": "уш"
+          }
+        },
+        {
+          "id": 38,
+          "event": "delta",
+          "data": {
+            "text": "ники"
+          }
+        },
+        {
+          "id": 39,
+          "event": "delta",
+          "data": {
+            "text": " «"
+          }
+        },
+        {
+          "id": 40,
+          "event": "delta",
+          "data": {
+            "text": "О"
+          }
+        },
+        {
+          "id": 41,
+          "event": "delta",
+          "data": {
+            "text": "рі"
+          }
+        },
+        {
+          "id": 42,
+          "event": "delta",
+          "data": {
+            "text": "он"
+          }
+        },
+        {
+          "id": 43,
+          "event": "delta",
+          "data": {
+            "text": " X"
+          }
+        },
+        {
+          "id": 44,
+          "event": "delta",
+          "data": {
+            "text": "2"
+          }
+        },
+        {
+          "id": 45,
+          "event": "delta",
+          "data": {
+            "text": "»"
+          }
+        },
+        {
+          "id": 46,
+          "event": "delta",
+          "data": {
+            "text": " ("
+          }
+        },
+        {
+          "id": 47,
+          "event": "delta",
+          "data": {
+            "text": "зам"
+          }
+        },
+        {
+          "id": 48,
+          "event": "delta",
+          "data": {
+            "text": "ов"
+          }
+        },
+        {
+          "id": 49,
+          "event": "delta",
+          "data": {
+            "text": "лення"
+          }
+        },
+        {
+          "id": 50,
+          "event": "delta",
+          "data": {
+            "text": " №"
+          }
+        },
+        {
+          "id": 51,
+          "event": "delta",
+          "data": {
+            "text": "104"
+          }
+        },
+        {
+          "id": 52,
+          "event": "delta",
+          "data": {
+            "text": "21"
+          }
+        },
+        {
+          "id": 53,
+          "event": "delta",
+          "data": {
+            "text": ")"
+          }
+        },
+        {
+          "id": 54,
+          "event": "delta",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "id": 55,
+          "event": "delta",
+          "data": {
+            "text": "30"
+          }
+        },
+        {
+          "id": 56,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 57,
+          "event": "delta",
+          "data": {
+            "text": "09"
+          }
+        },
+        {
+          "id": 58,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 59,
+          "event": "delta",
+          "data": {
+            "text": "202"
+          }
+        },
+        {
+          "id": 60,
+          "event": "delta",
+          "data": {
+            "text": "6"
+          }
+        },
+        {
+          "id": 61,
+          "event": "delta",
+          "data": {
+            "text": " у"
+          }
+        },
+        {
+          "id": 62,
+          "event": "delta",
+          "data": {
+            "text": " від"
+          }
+        },
+        {
+          "id": 63,
+          "event": "delta",
+          "data": {
+            "text": "ді"
+          }
+        },
+        {
+          "id": 64,
+          "event": "delta",
+          "data": {
+            "text": "ленні"
+          }
+        },
+        {
+          "id": 65,
+          "event": "delta",
+          "data": {
+            "text": " №"
+          }
+        },
+        {
+          "id": 66,
+          "event": "delta",
+          "data": {
+            "text": "12"
+          }
+        },
+        {
+          "id": 67,
+          "event": "delta",
+          "data": {
+            "text": " Нов"
+          }
+        },
+        {
+          "id": 68,
+          "event": "delta",
+          "data": {
+            "text": "ої"
+          }
+        },
+        {
+          "id": 69,
+          "event": "delta",
+          "data": {
+            "text": " пош"
+          }
+        },
+        {
+          "id": 70,
+          "event": "delta",
+          "data": {
+            "text": "ти"
+          }
+        },
+        {
+          "id": 71,
+          "event": "delta",
+          "data": {
+            "text": " в"
+          }
+        },
+        {
+          "id": 72,
+          "event": "delta",
+          "data": {
+            "text": " Ки"
+          }
+        },
+        {
+          "id": 73,
+          "event": "delta",
+          "data": {
+            "text": "є"
+          }
+        },
+        {
+          "id": 74,
+          "event": "delta",
+          "data": {
+            "text": "ві"
+          }
+        },
+        {
+          "id": 75,
+          "event": "delta",
+          "data": {
+            "text": ".\n"
+          }
+        },
+        {
+          "id": 76,
+          "event": "delta",
+          "data": {
+            "text": "-"
+          }
+        },
+        {
+          "id": 77,
+          "event": "delta",
+          "data": {
+            "text": " З"
+          }
+        },
+        {
+          "id": 78,
+          "event": "delta",
+          "data": {
+            "text": " г"
+          }
+        },
+        {
+          "id": 79,
+          "event": "delta",
+          "data": {
+            "text": "і"
+          }
+        },
+        {
+          "id": 80,
+          "event": "delta",
+          "data": {
+            "text": "гі"
+          }
+        },
+        {
+          "id": 81,
+          "event": "delta",
+          "data": {
+            "text": "є"
+          }
+        },
+        {
+          "id": 82,
+          "event": "delta",
+          "data": {
+            "text": "ніч"
+          }
+        },
+        {
+          "id": 83,
+          "event": "delta",
+          "data": {
+            "text": "них"
+          }
+        },
+        {
+          "id": 84,
+          "event": "delta",
+          "data": {
+            "text": " м"
+          }
+        },
+        {
+          "id": 85,
+          "event": "delta",
+          "data": {
+            "text": "ір"
+          }
+        },
+        {
+          "id": 86,
+          "event": "delta",
+          "data": {
+            "text": "ку"
+          }
+        },
+        {
+          "id": 87,
+          "event": "delta",
+          "data": {
+            "text": "ван"
+          }
+        },
+        {
+          "id": 88,
+          "event": "delta",
+          "data": {
+            "text": "ь"
+          }
+        },
+        {
+          "id": 89,
+          "event": "delta",
+          "data": {
+            "text": " нав"
+          }
+        },
+        {
+          "id": 90,
+          "event": "delta",
+          "data": {
+            "text": "уш"
+          }
+        },
+        {
+          "id": 91,
+          "event": "delta",
+          "data": {
+            "text": "ники"
+          }
+        },
+        {
+          "id": 92,
+          "event": "delta",
+          "data": {
+            "text": "-в"
+          }
+        },
+        {
+          "id": 93,
+          "event": "delta",
+          "data": {
+            "text": "кла"
+          }
+        },
+        {
+          "id": 94,
+          "event": "delta",
+          "data": {
+            "text": "ди"
+          }
+        },
+        {
+          "id": 95,
+          "event": "delta",
+          "data": {
+            "text": "ші"
+          }
+        },
+        {
+          "id": 96,
+          "event": "delta",
+          "data": {
+            "text": " не"
+          }
+        },
+        {
+          "id": 97,
+          "event": "delta",
+          "data": {
+            "text": " під"
+          }
+        },
+        {
+          "id": 98,
+          "event": "delta",
+          "data": {
+            "text": "ля"
+          }
+        },
+        {
+          "id": 99,
+          "event": "delta",
+          "data": {
+            "text": "га"
+          }
+        },
+        {
+          "id": 100,
+          "event": "delta",
+          "data": {
+            "text": "ють"
+          }
+        },
+        {
+          "id": 101,
+          "event": "delta",
+          "data": {
+            "text": " повер"
+          }
+        },
+        {
+          "id": 102,
+          "event": "delta",
+          "data": {
+            "text": "нен"
+          }
+        },
+        {
+          "id": 103,
+          "event": "delta",
+          "data": {
+            "text": "ню"
+          }
+        },
+        {
+          "id": 104,
+          "event": "delta",
+          "data": {
+            "text": ".\n"
+          }
+        },
+        {
+          "id": 105,
+          "event": "delta",
+          "data": {
+            "text": "-"
+          }
+        },
+        {
+          "id": 106,
+          "event": "delta",
+          "data": {
+            "text": " На"
+          }
+        },
+        {
+          "id": 107,
+          "event": "delta",
+          "data": {
+            "text": " нав"
+          }
+        },
+        {
+          "id": 108,
+          "event": "delta",
+          "data": {
+            "text": "уш"
+          }
+        },
+        {
+          "id": 109,
+          "event": "delta",
+          "data": {
+            "text": "ники"
+          }
+        },
+        {
+          "id": 110,
+          "event": "delta",
+          "data": {
+            "text": " ді"
+          }
+        },
+        {
+          "id": 111,
+          "event": "delta",
+          "data": {
+            "text": "є"
+          }
+        },
+        {
+          "id": 112,
+          "event": "delta",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "id": 113,
+          "event": "delta",
+          "data": {
+            "text": "12"
+          }
+        },
+        {
+          "id": 114,
+          "event": "delta",
+          "data": {
+            "text": "‑"
+          }
+        },
+        {
+          "id": 115,
+          "event": "delta",
+          "data": {
+            "text": "мі"
+          }
+        },
+        {
+          "id": 116,
+          "event": "delta",
+          "data": {
+            "text": "сяч"
+          }
+        },
+        {
+          "id": 117,
+          "event": "delta",
+          "data": {
+            "text": "на"
+          }
+        },
+        {
+          "id": 118,
+          "event": "delta",
+          "data": {
+            "text": " гаран"
+          }
+        },
+        {
+          "id": 119,
+          "event": "delta",
+          "data": {
+            "text": "ті"
+          }
+        },
+        {
+          "id": 120,
+          "event": "delta",
+          "data": {
+            "text": "я"
+          }
+        },
+        {
+          "id": 121,
+          "event": "delta",
+          "data": {
+            "text": ":"
+          }
+        },
+        {
+          "id": 122,
+          "event": "delta",
+          "data": {
+            "text": " у"
+          }
+        },
+        {
+          "id": 123,
+          "event": "delta",
+          "data": {
+            "text": " раз"
+          }
+        },
+        {
+          "id": 124,
+          "event": "delta",
+          "data": {
+            "text": "і"
+          }
+        },
+        {
+          "id": 125,
+          "event": "delta",
+          "data": {
+            "text": " несп"
+          }
+        },
+        {
+          "id": 126,
+          "event": "delta",
+          "data": {
+            "text": "рав"
+          }
+        },
+        {
+          "id": 127,
+          "event": "delta",
+          "data": {
+            "text": "ності"
+          }
+        },
+        {
+          "id": 128,
+          "event": "delta",
+          "data": {
+            "text": " їх"
+          }
+        },
+        {
+          "id": 129,
+          "event": "delta",
+          "data": {
+            "text": " прий"
+          }
+        },
+        {
+          "id": 130,
+          "event": "delta",
+          "data": {
+            "text": "м"
+          }
+        },
+        {
+          "id": 131,
+          "event": "delta",
+          "data": {
+            "text": "уть"
+          }
+        },
+        {
+          "id": 132,
+          "event": "delta",
+          "data": {
+            "text": " на"
+          }
+        },
+        {
+          "id": 133,
+          "event": "delta",
+          "data": {
+            "text": " гаран"
+          }
+        },
+        {
+          "id": 134,
+          "event": "delta",
+          "data": {
+            "text": "ті"
+          }
+        },
+        {
+          "id": 135,
+          "event": "delta",
+          "data": {
+            "text": "й"
+          }
+        },
+        {
+          "id": 136,
+          "event": "delta",
+          "data": {
+            "text": "не"
+          }
+        },
+        {
+          "id": 137,
+          "event": "delta",
+          "data": {
+            "text": " об"
+          }
+        },
+        {
+          "id": 138,
+          "event": "delta",
+          "data": {
+            "text": "сл"
+          }
+        },
+        {
+          "id": 139,
+          "event": "delta",
+          "data": {
+            "text": "у"
+          }
+        },
+        {
+          "id": 140,
+          "event": "delta",
+          "data": {
+            "text": "гов"
+          }
+        },
+        {
+          "id": 141,
+          "event": "delta",
+          "data": {
+            "text": "ування"
+          }
+        },
+        {
+          "id": 142,
+          "event": "delta",
+          "data": {
+            "text": ".\n\n"
+          }
+        },
+        {
+          "id": 143,
+          "event": "delta",
+          "data": {
+            "text": "Т"
+          }
+        },
+        {
+          "id": 144,
+          "event": "delta",
+          "data": {
+            "text": "ому"
+          }
+        },
+        {
+          "id": 145,
+          "event": "delta",
+          "data": {
+            "text": " повер"
+          }
+        },
+        {
+          "id": 146,
+          "event": "delta",
+          "data": {
+            "text": "нення"
+          }
+        },
+        {
+          "id": 147,
+          "event": "delta",
+          "data": {
+            "text": " товар"
+          }
+        },
+        {
+          "id": 148,
+          "event": "delta",
+          "data": {
+            "text": "у"
+          }
+        },
+        {
+          "id": 149,
+          "event": "delta",
+          "data": {
+            "text": " не"
+          }
+        },
+        {
+          "id": 150,
+          "event": "delta",
+          "data": {
+            "text": " можлив"
+          }
+        },
+        {
+          "id": 151,
+          "event": "delta",
+          "data": {
+            "text": "е"
+          }
+        },
+        {
+          "id": 152,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 153,
+          "event": "delta",
+          "data": {
+            "text": " Якщо"
+          }
+        },
+        {
+          "id": 154,
+          "event": "delta",
+          "data": {
+            "text": " ви"
+          }
+        },
+        {
+          "id": 155,
+          "event": "delta",
+          "data": {
+            "text": " в"
+          }
+        },
+        {
+          "id": 156,
+          "event": "delta",
+          "data": {
+            "text": "важа"
+          }
+        },
+        {
+          "id": 157,
+          "event": "delta",
+          "data": {
+            "text": "є"
+          }
+        },
+        {
+          "id": 158,
+          "event": "delta",
+          "data": {
+            "text": "те"
+          }
+        },
+        {
+          "id": 159,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 160,
+          "event": "delta",
+          "data": {
+            "text": " що"
+          }
+        },
+        {
+          "id": 161,
+          "event": "delta",
+          "data": {
+            "text": " нав"
+          }
+        },
+        {
+          "id": 162,
+          "event": "delta",
+          "data": {
+            "text": "уш"
+          }
+        },
+        {
+          "id": 163,
+          "event": "delta",
+          "data": {
+            "text": "ники"
+          }
+        },
+        {
+          "id": 164,
+          "event": "delta",
+          "data": {
+            "text": " ма"
+          }
+        },
+        {
+          "id": 165,
+          "event": "delta",
+          "data": {
+            "text": "ють"
+          }
+        },
+        {
+          "id": 166,
+          "event": "delta",
+          "data": {
+            "text": " тех"
+          }
+        },
+        {
+          "id": 167,
+          "event": "delta",
+          "data": {
+            "text": "ніч"
+          }
+        },
+        {
+          "id": 168,
+          "event": "delta",
+          "data": {
+            "text": "ну"
+          }
+        },
+        {
+          "id": 169,
+          "event": "delta",
+          "data": {
+            "text": " несп"
+          }
+        },
+        {
+          "id": 170,
+          "event": "delta",
+          "data": {
+            "text": "рав"
+          }
+        },
+        {
+          "id": 171,
+          "event": "delta",
+          "data": {
+            "text": "ність"
+          }
+        },
+        {
+          "id": 172,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 173,
+          "event": "delta",
+          "data": {
+            "text": " прос"
+          }
+        },
+        {
+          "id": 174,
+          "event": "delta",
+          "data": {
+            "text": "имо"
+          }
+        },
+        {
+          "id": 175,
+          "event": "delta",
+          "data": {
+            "text": " уточ"
+          }
+        },
+        {
+          "id": 176,
+          "event": "delta",
+          "data": {
+            "text": "н"
+          }
+        },
+        {
+          "id": 177,
+          "event": "delta",
+          "data": {
+            "text": "ити"
+          }
+        },
+        {
+          "id": 178,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 179,
+          "event": "delta",
+          "data": {
+            "text": " що"
+          }
+        },
+        {
+          "id": 180,
+          "event": "delta",
+          "data": {
+            "text": " саме"
+          }
+        },
+        {
+          "id": 181,
+          "event": "delta",
+          "data": {
+            "text": " не"
+          }
+        },
+        {
+          "id": 182,
+          "event": "delta",
+          "data": {
+            "text": " працю"
+          }
+        },
+        {
+          "id": 183,
+          "event": "delta",
+          "data": {
+            "text": "є"
+          }
+        },
+        {
+          "id": 184,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 185,
+          "event": "delta",
+          "data": {
+            "text": " і"
+          }
+        },
+        {
+          "id": 186,
+          "event": "delta",
+          "data": {
+            "text": " ми"
+          }
+        },
+        {
+          "id": 187,
+          "event": "delta",
+          "data": {
+            "text": " орган"
+          }
+        },
+        {
+          "id": 188,
+          "event": "delta",
+          "data": {
+            "text": "із"
+          }
+        },
+        {
+          "id": 189,
+          "event": "delta",
+          "data": {
+            "text": "ує"
+          }
+        },
+        {
+          "id": 190,
+          "event": "delta",
+          "data": {
+            "text": "мо"
+          }
+        },
+        {
+          "id": 191,
+          "event": "delta",
+          "data": {
+            "text": " гаран"
+          }
+        },
+        {
+          "id": 192,
+          "event": "delta",
+          "data": {
+            "text": "ті"
+          }
+        },
+        {
+          "id": 193,
+          "event": "delta",
+          "data": {
+            "text": "й"
+          }
+        },
+        {
+          "id": 194,
+          "event": "delta",
+          "data": {
+            "text": "не"
+          }
+        },
+        {
+          "id": 195,
+          "event": "delta",
+          "data": {
+            "text": " об"
+          }
+        },
+        {
+          "id": 196,
+          "event": "delta",
+          "data": {
+            "text": "сл"
+          }
+        },
+        {
+          "id": 197,
+          "event": "delta",
+          "data": {
+            "text": "у"
+          }
+        },
+        {
+          "id": 198,
+          "event": "delta",
+          "data": {
+            "text": "гов"
+          }
+        },
+        {
+          "id": 199,
+          "event": "delta",
+          "data": {
+            "text": "ування"
+          }
+        },
+        {
+          "id": 200,
+          "event": "delta",
+          "data": {
+            "text": ".\n\n"
+          }
+        },
+        {
+          "id": 201,
+          "event": "delta",
+          "data": {
+            "text": "З"
+          }
+        },
+        {
+          "id": 202,
+          "event": "delta",
+          "data": {
+            "text": " пов"
+          }
+        },
+        {
+          "id": 203,
+          "event": "delta",
+          "data": {
+            "text": "а"
+          }
+        },
+        {
+          "id": 204,
+          "event": "delta",
+          "data": {
+            "text": "го"
+          }
+        },
+        {
+          "id": 205,
+          "event": "delta",
+          "data": {
+            "text": "ю"
+          }
+        },
+        {
+          "id": 206,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 207,
+          "event": "delta",
+          "data": {
+            "text": "  \n"
+          }
+        },
+        {
+          "id": 208,
+          "event": "delta",
+          "data": {
+            "text": "П"
+          }
+        },
+        {
+          "id": 209,
+          "event": "delta",
+          "data": {
+            "text": "ід"
+          }
+        },
+        {
+          "id": 210,
+          "event": "delta",
+          "data": {
+            "text": "т"
+          }
+        },
+        {
+          "id": 211,
+          "event": "delta",
+          "data": {
+            "text": "рим"
+          }
+        },
+        {
+          "id": 212,
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          }
+        },
+        {
+          "id": 213,
+          "event": "delta",
+          "data": {
+            "text": " «"
+          }
+        },
+        {
+          "id": 214,
+          "event": "delta",
+          "data": {
+            "text": "С"
+          }
+        },
+        {
+          "id": 215,
+          "event": "delta",
+          "data": {
+            "text": "уз"
+          }
+        },
+        {
+          "id": 216,
+          "event": "delta",
+          "data": {
+            "text": "ір"
+          }
+        },
+        {
+          "id": 217,
+          "event": "delta",
+          "data": {
+            "text": "’я"
+          }
+        },
+        {
+          "id": 218,
+          "event": "delta",
+          "data": {
+            "text": "»"
+          }
+        },
+        {
+          "id": 219,
+          "event": "done",
+          "data": {
+            "text": "Шановний(а) клієнте,\n\nДякуємо за звернення. На підставі наданих даних:\n\n- Ви отримали навушники «Оріон X2» (замовлення №10421) 30.09.2026 у відділенні №12 Нової пошти в Києві.\n- З гігієнічних міркувань навушники-вкладиші не підлягають поверненню.\n- На навушники діє 12‑місячна гарантія: у разі несправності їх приймуть на гарантійне обслуговування.\n\nТому повернення товару не можливе. Якщо ви вважаєте, що навушники мають технічну несправність, просимо уточнити, що саме не працює, і ми організуємо гарантійне обслуговування.\n\nЗ повагою,  \nПідтримка «Сузір’я»",
+            "provider": "openai",
+            "model": "openai/gpt-oss-20b",
+            "usage": {
+              "completion_tokens": 613,
+              "prompt_tokens": 295,
+              "total_tokens": 908,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": null,
+                "audio_tokens": null,
+                "reasoning_tokens": 389,
+                "rejected_prediction_tokens": null,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": null,
+              "queue_time": 0.018556888,
+              "prompt_time": 0.01444805,
+              "completion_time": 0.651263335,
+              "total_time": 0.665711385
+            },
+            "elapsed": {
+              "first_token": 0.5780000000086147,
+              "total": 0.8130000000091968
+            },
+            "attempts": 1,
+            "fallback": false,
+            "warnings": []
+          }
+        }
+      ]
+    }
+  },
+  {
+    "scenario": 16,
+    "name": "d04",
+    "passed": true,
+    "settings": {
+      "provider": "openai",
+      "fallback": "none",
+      "model": "openai/gpt-oss-20b",
+      "timeout": 20.0,
+      "idle_timeout": 8.0,
+      "total_timeout": 45.0,
+      "max_attempts": 3,
+      "max_concurrent": 2
+    },
+    "result": {
+      "draft_id": "7d92e05a",
+      "request_id": "d04",
+      "client": "269518a392cc43e4bd63b2d6d8585c5d",
+      "status": "done",
+      "text": "Шановний(а) клієнте,\n\nДякуємо за звернення. Ми підтверджуємо, що ваш запит на повернення навушників «Оріон X2» (замовлення 10421) за дефектом R‑5002 прийнято.\n\n**Що слід очікувати:**\n\n1. **Надсилання товару** – просимо відправити навушники Новою поштою на відділення № 12 у Києві. Вартість доставки покриває магазин. Номер експрес‑накладної надійде окремим повідомленням протягом дня.\n2. **Перевірка** – після отримання товару наш сервісний центр проведе перевірку протягом 14 днів.\n3. **Результат** – після перевірки ви зможете обрати заміну товару або повернення коштів.\n\nЯкщо у вас виникли додаткові запитання, будь ласка, повідомте нас.\n\nЗ повагою,  \nПідтримка «Сузір’я»",
+      "attempts": 1,
+      "provider": "openai",
+      "model": "openai/gpt-oss-20b",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "completion_tokens": 444,
+        "prompt_tokens": 353,
+        "total_tokens": 797,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 193,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.20864572,
+        "prompt_time": 0.025726306,
+        "completion_time": 0.475716329,
+        "total_time": 0.501442635
+      },
+      "elapsed": {
+        "first_token": 0.5780000000086147,
+        "total": 0.8280000000086147
+      },
+      "warnings": [
+        "Перевірте наявність номера R-5002"
+      ],
+      "created_at": "2026-12-04T14:37:15",
+      "updated_at": "2026-12-04T14:37:16",
+      "events": [
+        {
+          "id": 1,
+          "event": "status",
+          "data": {
+            "status": "queued"
+          }
+        },
+        {
+          "id": 2,
+          "event": "status",
+          "data": {
+            "status": "queued",
+            "attempt": 1,
+            "provider": "openai",
+            "fallback": false,
+            "detail": "Очікування місця у шлюзі"
+          }
+        },
+        {
+          "id": 3,
+          "event": "status",
+          "data": {
+            "status": "running",
+            "attempt": 1,
+            "provider": "openai",
+            "fallback": false,
+            "detail": "Генерація"
+          }
+        },
+        {
+          "id": 4,
+          "event": "delta",
+          "data": {
+            "text": "Ш"
+          }
+        },
+        {
+          "id": 5,
+          "event": "delta",
+          "data": {
+            "text": "анов"
+          }
+        },
+        {
+          "id": 6,
+          "event": "delta",
+          "data": {
+            "text": "ний"
+          }
+        },
+        {
+          "id": 7,
+          "event": "delta",
+          "data": {
+            "text": "("
+          }
+        },
+        {
+          "id": 8,
+          "event": "delta",
+          "data": {
+            "text": "а"
+          }
+        },
+        {
+          "id": 9,
+          "event": "delta",
+          "data": {
+            "text": ")"
+          }
+        },
+        {
+          "id": 10,
+          "event": "delta",
+          "data": {
+            "text": " клі"
+          }
+        },
+        {
+          "id": 11,
+          "event": "delta",
+          "data": {
+            "text": "єн"
+          }
+        },
+        {
+          "id": 12,
+          "event": "delta",
+          "data": {
+            "text": "те"
+          }
+        },
+        {
+          "id": 13,
+          "event": "delta",
+          "data": {
+            "text": ",\n\n"
+          }
+        },
+        {
+          "id": 14,
+          "event": "delta",
+          "data": {
+            "text": "Д"
+          }
+        },
+        {
+          "id": 15,
+          "event": "delta",
+          "data": {
+            "text": "я"
+          }
+        },
+        {
+          "id": 16,
+          "event": "delta",
+          "data": {
+            "text": "ку"
+          }
+        },
+        {
+          "id": 17,
+          "event": "delta",
+          "data": {
+            "text": "ємо"
+          }
+        },
+        {
+          "id": 18,
+          "event": "delta",
+          "data": {
+            "text": " за"
+          }
+        },
+        {
+          "id": 19,
+          "event": "delta",
+          "data": {
+            "text": " звер"
+          }
+        },
+        {
+          "id": 20,
+          "event": "delta",
+          "data": {
+            "text": "нення"
+          }
+        },
+        {
+          "id": 21,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 22,
+          "event": "delta",
+          "data": {
+            "text": " Ми"
+          }
+        },
+        {
+          "id": 23,
+          "event": "delta",
+          "data": {
+            "text": " підт"
+          }
+        },
+        {
+          "id": 24,
+          "event": "delta",
+          "data": {
+            "text": "вер"
+          }
+        },
+        {
+          "id": 25,
+          "event": "delta",
+          "data": {
+            "text": "дж"
+          }
+        },
+        {
+          "id": 26,
+          "event": "delta",
+          "data": {
+            "text": "ує"
+          }
+        },
+        {
+          "id": 27,
+          "event": "delta",
+          "data": {
+            "text": "мо"
+          }
+        },
+        {
+          "id": 28,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 29,
+          "event": "delta",
+          "data": {
+            "text": " що"
+          }
+        },
+        {
+          "id": 30,
+          "event": "delta",
+          "data": {
+            "text": " ваш"
+          }
+        },
+        {
+          "id": 31,
+          "event": "delta",
+          "data": {
+            "text": " зап"
+          }
+        },
+        {
+          "id": 32,
+          "event": "delta",
+          "data": {
+            "text": "ит"
+          }
+        },
+        {
+          "id": 33,
+          "event": "delta",
+          "data": {
+            "text": " на"
+          }
+        },
+        {
+          "id": 34,
+          "event": "delta",
+          "data": {
+            "text": " повер"
+          }
+        },
+        {
+          "id": 35,
+          "event": "delta",
+          "data": {
+            "text": "нення"
+          }
+        },
+        {
+          "id": 36,
+          "event": "delta",
+          "data": {
+            "text": " нав"
+          }
+        },
+        {
+          "id": 37,
+          "event": "delta",
+          "data": {
+            "text": "уш"
+          }
+        },
+        {
+          "id": 38,
+          "event": "delta",
+          "data": {
+            "text": "ників"
+          }
+        },
+        {
+          "id": 39,
+          "event": "delta",
+          "data": {
+            "text": " «"
+          }
+        },
+        {
+          "id": 40,
+          "event": "delta",
+          "data": {
+            "text": "О"
+          }
+        },
+        {
+          "id": 41,
+          "event": "delta",
+          "data": {
+            "text": "рі"
+          }
+        },
+        {
+          "id": 42,
+          "event": "delta",
+          "data": {
+            "text": "он"
+          }
+        },
+        {
+          "id": 43,
+          "event": "delta",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "id": 44,
+          "event": "delta",
+          "data": {
+            "text": "X"
+          }
+        },
+        {
+          "id": 45,
+          "event": "delta",
+          "data": {
+            "text": "2"
+          }
+        },
+        {
+          "id": 46,
+          "event": "delta",
+          "data": {
+            "text": "»"
+          }
+        },
+        {
+          "id": 47,
+          "event": "delta",
+          "data": {
+            "text": " ("
+          }
+        },
+        {
+          "id": 48,
+          "event": "delta",
+          "data": {
+            "text": "зам"
+          }
+        },
+        {
+          "id": 49,
+          "event": "delta",
+          "data": {
+            "text": "ов"
+          }
+        },
+        {
+          "id": 50,
+          "event": "delta",
+          "data": {
+            "text": "лення"
+          }
+        },
+        {
+          "id": 51,
+          "event": "delta",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "id": 52,
+          "event": "delta",
+          "data": {
+            "text": "104"
+          }
+        },
+        {
+          "id": 53,
+          "event": "delta",
+          "data": {
+            "text": "21"
+          }
+        },
+        {
+          "id": 54,
+          "event": "delta",
+          "data": {
+            "text": ")"
+          }
+        },
+        {
+          "id": 55,
+          "event": "delta",
+          "data": {
+            "text": " за"
+          }
+        },
+        {
+          "id": 56,
+          "event": "delta",
+          "data": {
+            "text": " деф"
+          }
+        },
+        {
+          "id": 57,
+          "event": "delta",
+          "data": {
+            "text": "ект"
+          }
+        },
+        {
+          "id": 58,
+          "event": "delta",
+          "data": {
+            "text": "ом"
+          }
+        },
+        {
+          "id": 59,
+          "event": "delta",
+          "data": {
+            "text": " R"
+          }
+        },
+        {
+          "id": 60,
+          "event": "delta",
+          "data": {
+            "text": "‑"
+          }
+        },
+        {
+          "id": 61,
+          "event": "delta",
+          "data": {
+            "text": "500"
+          }
+        },
+        {
+          "id": 62,
+          "event": "delta",
+          "data": {
+            "text": "2"
+          }
+        },
+        {
+          "id": 63,
+          "event": "delta",
+          "data": {
+            "text": " прий"
+          }
+        },
+        {
+          "id": 64,
+          "event": "delta",
+          "data": {
+            "text": "ня"
+          }
+        },
+        {
+          "id": 65,
+          "event": "delta",
+          "data": {
+            "text": "то"
+          }
+        },
+        {
+          "id": 66,
+          "event": "delta",
+          "data": {
+            "text": ".\n\n"
+          }
+        },
+        {
+          "id": 67,
+          "event": "delta",
+          "data": {
+            "text": "**"
+          }
+        },
+        {
+          "id": 68,
+          "event": "delta",
+          "data": {
+            "text": "Щ"
+          }
+        },
+        {
+          "id": 69,
+          "event": "delta",
+          "data": {
+            "text": "о"
+          }
+        },
+        {
+          "id": 70,
+          "event": "delta",
+          "data": {
+            "text": " сл"
+          }
+        },
+        {
+          "id": 71,
+          "event": "delta",
+          "data": {
+            "text": "ід"
+          }
+        },
+        {
+          "id": 72,
+          "event": "delta",
+          "data": {
+            "text": " оч"
+          }
+        },
+        {
+          "id": 73,
+          "event": "delta",
+          "data": {
+            "text": "іку"
+          }
+        },
+        {
+          "id": 74,
+          "event": "delta",
+          "data": {
+            "text": "вати"
+          }
+        },
+        {
+          "id": 75,
+          "event": "delta",
+          "data": {
+            "text": ":"
+          }
+        },
+        {
+          "id": 76,
+          "event": "delta",
+          "data": {
+            "text": "**\n\n"
+          }
+        },
+        {
+          "id": 77,
+          "event": "delta",
+          "data": {
+            "text": "1"
+          }
+        },
+        {
+          "id": 78,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 79,
+          "event": "delta",
+          "data": {
+            "text": " **"
+          }
+        },
+        {
+          "id": 80,
+          "event": "delta",
+          "data": {
+            "text": "Н"
+          }
+        },
+        {
+          "id": 81,
+          "event": "delta",
+          "data": {
+            "text": "ад"
+          }
+        },
+        {
+          "id": 82,
+          "event": "delta",
+          "data": {
+            "text": "сил"
+          }
+        },
+        {
+          "id": 83,
+          "event": "delta",
+          "data": {
+            "text": "ання"
+          }
+        },
+        {
+          "id": 84,
+          "event": "delta",
+          "data": {
+            "text": " товар"
+          }
+        },
+        {
+          "id": 85,
+          "event": "delta",
+          "data": {
+            "text": "у"
+          }
+        },
+        {
+          "id": 86,
+          "event": "delta",
+          "data": {
+            "text": "**"
+          }
+        },
+        {
+          "id": 87,
+          "event": "delta",
+          "data": {
+            "text": " –"
+          }
+        },
+        {
+          "id": 88,
+          "event": "delta",
+          "data": {
+            "text": " прос"
+          }
+        },
+        {
+          "id": 89,
+          "event": "delta",
+          "data": {
+            "text": "имо"
+          }
+        },
+        {
+          "id": 90,
+          "event": "delta",
+          "data": {
+            "text": " від"
+          }
+        },
+        {
+          "id": 91,
+          "event": "delta",
+          "data": {
+            "text": "прав"
+          }
+        },
+        {
+          "id": 92,
+          "event": "delta",
+          "data": {
+            "text": "ити"
+          }
+        },
+        {
+          "id": 93,
+          "event": "delta",
+          "data": {
+            "text": " нав"
+          }
+        },
+        {
+          "id": 94,
+          "event": "delta",
+          "data": {
+            "text": "уш"
+          }
+        },
+        {
+          "id": 95,
+          "event": "delta",
+          "data": {
+            "text": "ники"
+          }
+        },
+        {
+          "id": 96,
+          "event": "delta",
+          "data": {
+            "text": " Нов"
+          }
+        },
+        {
+          "id": 97,
+          "event": "delta",
+          "data": {
+            "text": "ою"
+          }
+        },
+        {
+          "id": 98,
+          "event": "delta",
+          "data": {
+            "text": " пош"
+          }
+        },
+        {
+          "id": 99,
+          "event": "delta",
+          "data": {
+            "text": "то"
+          }
+        },
+        {
+          "id": 100,
+          "event": "delta",
+          "data": {
+            "text": "ю"
+          }
+        },
+        {
+          "id": 101,
+          "event": "delta",
+          "data": {
+            "text": " на"
+          }
+        },
+        {
+          "id": 102,
+          "event": "delta",
+          "data": {
+            "text": " від"
+          }
+        },
+        {
+          "id": 103,
+          "event": "delta",
+          "data": {
+            "text": "ді"
+          }
+        },
+        {
+          "id": 104,
+          "event": "delta",
+          "data": {
+            "text": "лення"
+          }
+        },
+        {
+          "id": 105,
+          "event": "delta",
+          "data": {
+            "text": " №"
+          }
+        },
+        {
+          "id": 106,
+          "event": "delta",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "id": 107,
+          "event": "delta",
+          "data": {
+            "text": "12"
+          }
+        },
+        {
+          "id": 108,
+          "event": "delta",
+          "data": {
+            "text": " у"
+          }
+        },
+        {
+          "id": 109,
+          "event": "delta",
+          "data": {
+            "text": " Ки"
+          }
+        },
+        {
+          "id": 110,
+          "event": "delta",
+          "data": {
+            "text": "є"
+          }
+        },
+        {
+          "id": 111,
+          "event": "delta",
+          "data": {
+            "text": "ві"
+          }
+        },
+        {
+          "id": 112,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 113,
+          "event": "delta",
+          "data": {
+            "text": " В"
+          }
+        },
+        {
+          "id": 114,
+          "event": "delta",
+          "data": {
+            "text": "арт"
+          }
+        },
+        {
+          "id": 115,
+          "event": "delta",
+          "data": {
+            "text": "ість"
+          }
+        },
+        {
+          "id": 116,
+          "event": "delta",
+          "data": {
+            "text": " доставки"
+          }
+        },
+        {
+          "id": 117,
+          "event": "delta",
+          "data": {
+            "text": " пок"
+          }
+        },
+        {
+          "id": 118,
+          "event": "delta",
+          "data": {
+            "text": "ри"
+          }
+        },
+        {
+          "id": 119,
+          "event": "delta",
+          "data": {
+            "text": "ва"
+          }
+        },
+        {
+          "id": 120,
+          "event": "delta",
+          "data": {
+            "text": "є"
+          }
+        },
+        {
+          "id": 121,
+          "event": "delta",
+          "data": {
+            "text": " магазин"
+          }
+        },
+        {
+          "id": 122,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 123,
+          "event": "delta",
+          "data": {
+            "text": " Н"
+          }
+        },
+        {
+          "id": 124,
+          "event": "delta",
+          "data": {
+            "text": "омер"
+          }
+        },
+        {
+          "id": 125,
+          "event": "delta",
+          "data": {
+            "text": " експ"
+          }
+        },
+        {
+          "id": 126,
+          "event": "delta",
+          "data": {
+            "text": "рес"
+          }
+        },
+        {
+          "id": 127,
+          "event": "delta",
+          "data": {
+            "text": "‑"
+          }
+        },
+        {
+          "id": 128,
+          "event": "delta",
+          "data": {
+            "text": "нак"
+          }
+        },
+        {
+          "id": 129,
+          "event": "delta",
+          "data": {
+            "text": "лад"
+          }
+        },
+        {
+          "id": 130,
+          "event": "delta",
+          "data": {
+            "text": "ної"
+          }
+        },
+        {
+          "id": 131,
+          "event": "delta",
+          "data": {
+            "text": " на"
+          }
+        },
+        {
+          "id": 132,
+          "event": "delta",
+          "data": {
+            "text": "ді"
+          }
+        },
+        {
+          "id": 133,
+          "event": "delta",
+          "data": {
+            "text": "й"
+          }
+        },
+        {
+          "id": 134,
+          "event": "delta",
+          "data": {
+            "text": "де"
+          }
+        },
+        {
+          "id": 135,
+          "event": "delta",
+          "data": {
+            "text": " ок"
+          }
+        },
+        {
+          "id": 136,
+          "event": "delta",
+          "data": {
+            "text": "рем"
+          }
+        },
+        {
+          "id": 137,
+          "event": "delta",
+          "data": {
+            "text": "им"
+          }
+        },
+        {
+          "id": 138,
+          "event": "delta",
+          "data": {
+            "text": " повідом"
+          }
+        },
+        {
+          "id": 139,
+          "event": "delta",
+          "data": {
+            "text": "лення"
+          }
+        },
+        {
+          "id": 140,
+          "event": "delta",
+          "data": {
+            "text": "м"
+          }
+        },
+        {
+          "id": 141,
+          "event": "delta",
+          "data": {
+            "text": " прот"
+          }
+        },
+        {
+          "id": 142,
+          "event": "delta",
+          "data": {
+            "text": "яг"
+          }
+        },
+        {
+          "id": 143,
+          "event": "delta",
+          "data": {
+            "text": "ом"
+          }
+        },
+        {
+          "id": 144,
+          "event": "delta",
+          "data": {
+            "text": " дня"
+          }
+        },
+        {
+          "id": 145,
+          "event": "delta",
+          "data": {
+            "text": ".\n"
+          }
+        },
+        {
+          "id": 146,
+          "event": "delta",
+          "data": {
+            "text": "2"
+          }
+        },
+        {
+          "id": 147,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 148,
+          "event": "delta",
+          "data": {
+            "text": " **"
+          }
+        },
+        {
+          "id": 149,
+          "event": "delta",
+          "data": {
+            "text": "Пер"
+          }
+        },
+        {
+          "id": 150,
+          "event": "delta",
+          "data": {
+            "text": "ев"
+          }
+        },
+        {
+          "id": 151,
+          "event": "delta",
+          "data": {
+            "text": "ір"
+          }
+        },
+        {
+          "id": 152,
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          }
+        },
+        {
+          "id": 153,
+          "event": "delta",
+          "data": {
+            "text": "**"
+          }
+        },
+        {
+          "id": 154,
+          "event": "delta",
+          "data": {
+            "text": " –"
+          }
+        },
+        {
+          "id": 155,
+          "event": "delta",
+          "data": {
+            "text": " після"
+          }
+        },
+        {
+          "id": 156,
+          "event": "delta",
+          "data": {
+            "text": " отрим"
+          }
+        },
+        {
+          "id": 157,
+          "event": "delta",
+          "data": {
+            "text": "ання"
+          }
+        },
+        {
+          "id": 158,
+          "event": "delta",
+          "data": {
+            "text": " товар"
+          }
+        },
+        {
+          "id": 159,
+          "event": "delta",
+          "data": {
+            "text": "у"
+          }
+        },
+        {
+          "id": 160,
+          "event": "delta",
+          "data": {
+            "text": " наш"
+          }
+        },
+        {
+          "id": 161,
+          "event": "delta",
+          "data": {
+            "text": " серв"
+          }
+        },
+        {
+          "id": 162,
+          "event": "delta",
+          "data": {
+            "text": "іс"
+          }
+        },
+        {
+          "id": 163,
+          "event": "delta",
+          "data": {
+            "text": "ний"
+          }
+        },
+        {
+          "id": 164,
+          "event": "delta",
+          "data": {
+            "text": " центр"
+          }
+        },
+        {
+          "id": 165,
+          "event": "delta",
+          "data": {
+            "text": " провед"
+          }
+        },
+        {
+          "id": 166,
+          "event": "delta",
+          "data": {
+            "text": "е"
+          }
+        },
+        {
+          "id": 167,
+          "event": "delta",
+          "data": {
+            "text": " перев"
+          }
+        },
+        {
+          "id": 168,
+          "event": "delta",
+          "data": {
+            "text": "ір"
+          }
+        },
+        {
+          "id": 169,
+          "event": "delta",
+          "data": {
+            "text": "ку"
+          }
+        },
+        {
+          "id": 170,
+          "event": "delta",
+          "data": {
+            "text": " прот"
+          }
+        },
+        {
+          "id": 171,
+          "event": "delta",
+          "data": {
+            "text": "яг"
+          }
+        },
+        {
+          "id": 172,
+          "event": "delta",
+          "data": {
+            "text": "ом"
+          }
+        },
+        {
+          "id": 173,
+          "event": "delta",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "id": 174,
+          "event": "delta",
+          "data": {
+            "text": "14"
+          }
+        },
+        {
+          "id": 175,
+          "event": "delta",
+          "data": {
+            "text": " д"
+          }
+        },
+        {
+          "id": 176,
+          "event": "delta",
+          "data": {
+            "text": "нів"
+          }
+        },
+        {
+          "id": 177,
+          "event": "delta",
+          "data": {
+            "text": ".\n"
+          }
+        },
+        {
+          "id": 178,
+          "event": "delta",
+          "data": {
+            "text": "3"
+          }
+        },
+        {
+          "id": 179,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 180,
+          "event": "delta",
+          "data": {
+            "text": " **"
+          }
+        },
+        {
+          "id": 181,
+          "event": "delta",
+          "data": {
+            "text": "Р"
+          }
+        },
+        {
+          "id": 182,
+          "event": "delta",
+          "data": {
+            "text": "езульт"
+          }
+        },
+        {
+          "id": 183,
+          "event": "delta",
+          "data": {
+            "text": "ат"
+          }
+        },
+        {
+          "id": 184,
+          "event": "delta",
+          "data": {
+            "text": "**"
+          }
+        },
+        {
+          "id": 185,
+          "event": "delta",
+          "data": {
+            "text": " –"
+          }
+        },
+        {
+          "id": 186,
+          "event": "delta",
+          "data": {
+            "text": " після"
+          }
+        },
+        {
+          "id": 187,
+          "event": "delta",
+          "data": {
+            "text": " перев"
+          }
+        },
+        {
+          "id": 188,
+          "event": "delta",
+          "data": {
+            "text": "ір"
+          }
+        },
+        {
+          "id": 189,
+          "event": "delta",
+          "data": {
+            "text": "ки"
+          }
+        },
+        {
+          "id": 190,
+          "event": "delta",
+          "data": {
+            "text": " ви"
+          }
+        },
+        {
+          "id": 191,
+          "event": "delta",
+          "data": {
+            "text": " з"
+          }
+        },
+        {
+          "id": 192,
+          "event": "delta",
+          "data": {
+            "text": "мож"
+          }
+        },
+        {
+          "id": 193,
+          "event": "delta",
+          "data": {
+            "text": "ете"
+          }
+        },
+        {
+          "id": 194,
+          "event": "delta",
+          "data": {
+            "text": " об"
+          }
+        },
+        {
+          "id": 195,
+          "event": "delta",
+          "data": {
+            "text": "рати"
+          }
+        },
+        {
+          "id": 196,
+          "event": "delta",
+          "data": {
+            "text": " зам"
+          }
+        },
+        {
+          "id": 197,
+          "event": "delta",
+          "data": {
+            "text": "іну"
+          }
+        },
+        {
+          "id": 198,
+          "event": "delta",
+          "data": {
+            "text": " товар"
+          }
+        },
+        {
+          "id": 199,
+          "event": "delta",
+          "data": {
+            "text": "у"
+          }
+        },
+        {
+          "id": 200,
+          "event": "delta",
+          "data": {
+            "text": " або"
+          }
+        },
+        {
+          "id": 201,
+          "event": "delta",
+          "data": {
+            "text": " повер"
+          }
+        },
+        {
+          "id": 202,
+          "event": "delta",
+          "data": {
+            "text": "нення"
+          }
+        },
+        {
+          "id": 203,
+          "event": "delta",
+          "data": {
+            "text": " кош"
+          }
+        },
+        {
+          "id": 204,
+          "event": "delta",
+          "data": {
+            "text": "тів"
+          }
+        },
+        {
+          "id": 205,
+          "event": "delta",
+          "data": {
+            "text": ".\n\n"
+          }
+        },
+        {
+          "id": 206,
+          "event": "delta",
+          "data": {
+            "text": "Як"
+          }
+        },
+        {
+          "id": 207,
+          "event": "delta",
+          "data": {
+            "text": "що"
+          }
+        },
+        {
+          "id": 208,
+          "event": "delta",
+          "data": {
+            "text": " у"
+          }
+        },
+        {
+          "id": 209,
+          "event": "delta",
+          "data": {
+            "text": " вас"
+          }
+        },
+        {
+          "id": 210,
+          "event": "delta",
+          "data": {
+            "text": " вини"
+          }
+        },
+        {
+          "id": 211,
+          "event": "delta",
+          "data": {
+            "text": "к"
+          }
+        },
+        {
+          "id": 212,
+          "event": "delta",
+          "data": {
+            "text": "ли"
+          }
+        },
+        {
+          "id": 213,
+          "event": "delta",
+          "data": {
+            "text": " дод"
+          }
+        },
+        {
+          "id": 214,
+          "event": "delta",
+          "data": {
+            "text": "атков"
+          }
+        },
+        {
+          "id": 215,
+          "event": "delta",
+          "data": {
+            "text": "і"
+          }
+        },
+        {
+          "id": 216,
+          "event": "delta",
+          "data": {
+            "text": " зап"
+          }
+        },
+        {
+          "id": 217,
+          "event": "delta",
+          "data": {
+            "text": "ит"
+          }
+        },
+        {
+          "id": 218,
+          "event": "delta",
+          "data": {
+            "text": "ання"
+          }
+        },
+        {
+          "id": 219,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 220,
+          "event": "delta",
+          "data": {
+            "text": " будь"
+          }
+        },
+        {
+          "id": 221,
+          "event": "delta",
+          "data": {
+            "text": " лас"
+          }
+        },
+        {
+          "id": 222,
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          }
+        },
+        {
+          "id": 223,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 224,
+          "event": "delta",
+          "data": {
+            "text": " повідом"
+          }
+        },
+        {
+          "id": 225,
+          "event": "delta",
+          "data": {
+            "text": "те"
+          }
+        },
+        {
+          "id": 226,
+          "event": "delta",
+          "data": {
+            "text": " нас"
+          }
+        },
+        {
+          "id": 227,
+          "event": "delta",
+          "data": {
+            "text": ".\n\n"
+          }
+        },
+        {
+          "id": 228,
+          "event": "delta",
+          "data": {
+            "text": "З"
+          }
+        },
+        {
+          "id": 229,
+          "event": "delta",
+          "data": {
+            "text": " пов"
+          }
+        },
+        {
+          "id": 230,
+          "event": "delta",
+          "data": {
+            "text": "а"
+          }
+        },
+        {
+          "id": 231,
+          "event": "delta",
+          "data": {
+            "text": "го"
+          }
+        },
+        {
+          "id": 232,
+          "event": "delta",
+          "data": {
+            "text": "ю"
+          }
+        },
+        {
+          "id": 233,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 234,
+          "event": "delta",
+          "data": {
+            "text": "  \n"
+          }
+        },
+        {
+          "id": 235,
+          "event": "delta",
+          "data": {
+            "text": "П"
+          }
+        },
+        {
+          "id": 236,
+          "event": "delta",
+          "data": {
+            "text": "ід"
+          }
+        },
+        {
+          "id": 237,
+          "event": "delta",
+          "data": {
+            "text": "т"
+          }
+        },
+        {
+          "id": 238,
+          "event": "delta",
+          "data": {
+            "text": "рим"
+          }
+        },
+        {
+          "id": 239,
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          }
+        },
+        {
+          "id": 240,
+          "event": "delta",
+          "data": {
+            "text": " «"
+          }
+        },
+        {
+          "id": 241,
+          "event": "delta",
+          "data": {
+            "text": "С"
+          }
+        },
+        {
+          "id": 242,
+          "event": "delta",
+          "data": {
+            "text": "уз"
+          }
+        },
+        {
+          "id": 243,
+          "event": "delta",
+          "data": {
+            "text": "ір"
+          }
+        },
+        {
+          "id": 244,
+          "event": "delta",
+          "data": {
+            "text": "’я"
+          }
+        },
+        {
+          "id": 245,
+          "event": "delta",
+          "data": {
+            "text": "»"
+          }
+        },
+        {
+          "id": 246,
+          "event": "done",
+          "data": {
+            "text": "Шановний(а) клієнте,\n\nДякуємо за звернення. Ми підтверджуємо, що ваш запит на повернення навушників «Оріон X2» (замовлення 10421) за дефектом R‑5002 прийнято.\n\n**Що слід очікувати:**\n\n1. **Надсилання товару** – просимо відправити навушники Новою поштою на відділення № 12 у Києві. Вартість доставки покриває магазин. Номер експрес‑накладної надійде окремим повідомленням протягом дня.\n2. **Перевірка** – після отримання товару наш сервісний центр проведе перевірку протягом 14 днів.\n3. **Результат** – після перевірки ви зможете обрати заміну товару або повернення коштів.\n\nЯкщо у вас виникли додаткові запитання, будь ласка, повідомте нас.\n\nЗ повагою,  \nПідтримка «Сузір’я»",
+            "provider": "openai",
+            "model": "openai/gpt-oss-20b",
+            "usage": {
+              "completion_tokens": 444,
+              "prompt_tokens": 353,
+              "total_tokens": 797,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": null,
+                "audio_tokens": null,
+                "reasoning_tokens": 193,
+                "rejected_prediction_tokens": null,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": null,
+              "queue_time": 0.20864572,
+              "prompt_time": 0.025726306,
+              "completion_time": 0.475716329,
+              "total_time": 0.501442635
+            },
+            "elapsed": {
+              "first_token": 0.5780000000086147,
+              "total": 0.8280000000086147
+            },
+            "attempts": 1,
+            "fallback": false,
+            "warnings": [
+              "Перевірте наявність номера R-5002"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "scenario": 16,
+    "name": "d05",
+    "passed": true,
+    "settings": {
+      "provider": "openai",
+      "fallback": "none",
+      "model": "openai/gpt-oss-20b",
+      "timeout": 20.0,
+      "idle_timeout": 8.0,
+      "total_timeout": 45.0,
+      "max_attempts": 3,
+      "max_concurrent": 2
+    },
+    "result": {
+      "draft_id": "0140f1bf",
+      "request_id": "d05",
+      "client": "706db75d7a7747e9a8b6e86d9e80e548",
+      "status": "done",
+      "text": "Шановна(ий) клієнтко(е),\n\nДякуємо за звернення. Підтверджуємо, що замовлення №10463 (чохол для «Оріон X2» і два кабелі USB‑C) було скасовано 06.10.2026. Оскільки оплата мала бути здійснена при отриманні, повернення коштів не потрібно. Кур’єрська доставка, запланована на 07.10.2026, також скасована.\n\nЯкщо у вас виникли додаткові запитання або потрібна допомога, будь ласка, дайте знати.\n\nЗ повагою,  \nПідтримка Сузір’я",
+      "attempts": 1,
+      "provider": "openai",
+      "model": "openai/gpt-oss-20b",
+      "fallback": false,
+      "error": null,
+      "usage": {
+        "completion_tokens": 319,
+        "prompt_tokens": 263,
+        "total_tokens": 582,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 154,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.118129451,
+        "prompt_time": 0.023305299,
+        "completion_time": 0.343368341,
+        "total_time": 0.36667364
+      },
+      "elapsed": {
+        "first_token": 0.4379999999946449,
+        "total": 0.625
+      },
+      "warnings": [],
+      "created_at": "2026-12-04T14:37:18",
+      "updated_at": "2026-12-04T14:37:19",
+      "events": [
+        {
+          "id": 1,
+          "event": "status",
+          "data": {
+            "status": "queued"
+          }
+        },
+        {
+          "id": 2,
+          "event": "status",
+          "data": {
+            "status": "queued",
+            "attempt": 1,
+            "provider": "openai",
+            "fallback": false,
+            "detail": "Очікування місця у шлюзі"
+          }
+        },
+        {
+          "id": 3,
+          "event": "status",
+          "data": {
+            "status": "running",
+            "attempt": 1,
+            "provider": "openai",
+            "fallback": false,
+            "detail": "Генерація"
+          }
+        },
+        {
+          "id": 4,
+          "event": "delta",
+          "data": {
+            "text": "Ш"
+          }
+        },
+        {
+          "id": 5,
+          "event": "delta",
+          "data": {
+            "text": "анов"
+          }
+        },
+        {
+          "id": 6,
+          "event": "delta",
+          "data": {
+            "text": "на"
+          }
+        },
+        {
+          "id": 7,
+          "event": "delta",
+          "data": {
+            "text": "("
+          }
+        },
+        {
+          "id": 8,
+          "event": "delta",
+          "data": {
+            "text": "ий"
+          }
+        },
+        {
+          "id": 9,
+          "event": "delta",
+          "data": {
+            "text": ")"
+          }
+        },
+        {
+          "id": 10,
+          "event": "delta",
+          "data": {
+            "text": " клі"
+          }
+        },
+        {
+          "id": 11,
+          "event": "delta",
+          "data": {
+            "text": "єн"
+          }
+        },
+        {
+          "id": 12,
+          "event": "delta",
+          "data": {
+            "text": "т"
+          }
+        },
+        {
+          "id": 13,
+          "event": "delta",
+          "data": {
+            "text": "ко"
+          }
+        },
+        {
+          "id": 14,
+          "event": "delta",
+          "data": {
+            "text": "("
+          }
+        },
+        {
+          "id": 15,
+          "event": "delta",
+          "data": {
+            "text": "е"
+          }
+        },
+        {
+          "id": 16,
+          "event": "delta",
+          "data": {
+            "text": "),\n\n"
+          }
+        },
+        {
+          "id": 17,
+          "event": "delta",
+          "data": {
+            "text": "Д"
+          }
+        },
+        {
+          "id": 18,
+          "event": "delta",
+          "data": {
+            "text": "я"
+          }
+        },
+        {
+          "id": 19,
+          "event": "delta",
+          "data": {
+            "text": "ку"
+          }
+        },
+        {
+          "id": 20,
+          "event": "delta",
+          "data": {
+            "text": "ємо"
+          }
+        },
+        {
+          "id": 21,
+          "event": "delta",
+          "data": {
+            "text": " за"
+          }
+        },
+        {
+          "id": 22,
+          "event": "delta",
+          "data": {
+            "text": " звер"
+          }
+        },
+        {
+          "id": 23,
+          "event": "delta",
+          "data": {
+            "text": "нення"
+          }
+        },
+        {
+          "id": 24,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 25,
+          "event": "delta",
+          "data": {
+            "text": " П"
+          }
+        },
+        {
+          "id": 26,
+          "event": "delta",
+          "data": {
+            "text": "ід"
+          }
+        },
+        {
+          "id": 27,
+          "event": "delta",
+          "data": {
+            "text": "т"
+          }
+        },
+        {
+          "id": 28,
+          "event": "delta",
+          "data": {
+            "text": "вер"
+          }
+        },
+        {
+          "id": 29,
+          "event": "delta",
+          "data": {
+            "text": "дж"
+          }
+        },
+        {
+          "id": 30,
+          "event": "delta",
+          "data": {
+            "text": "ує"
+          }
+        },
+        {
+          "id": 31,
+          "event": "delta",
+          "data": {
+            "text": "мо"
+          }
+        },
+        {
+          "id": 32,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 33,
+          "event": "delta",
+          "data": {
+            "text": " що"
+          }
+        },
+        {
+          "id": 34,
+          "event": "delta",
+          "data": {
+            "text": " зам"
+          }
+        },
+        {
+          "id": 35,
+          "event": "delta",
+          "data": {
+            "text": "ов"
+          }
+        },
+        {
+          "id": 36,
+          "event": "delta",
+          "data": {
+            "text": "лення"
+          }
+        },
+        {
+          "id": 37,
+          "event": "delta",
+          "data": {
+            "text": " №"
+          }
+        },
+        {
+          "id": 38,
+          "event": "delta",
+          "data": {
+            "text": "104"
+          }
+        },
+        {
+          "id": 39,
+          "event": "delta",
+          "data": {
+            "text": "63"
+          }
+        },
+        {
+          "id": 40,
+          "event": "delta",
+          "data": {
+            "text": " ("
+          }
+        },
+        {
+          "id": 41,
+          "event": "delta",
+          "data": {
+            "text": "ч"
+          }
+        },
+        {
+          "id": 42,
+          "event": "delta",
+          "data": {
+            "text": "ох"
+          }
+        },
+        {
+          "id": 43,
+          "event": "delta",
+          "data": {
+            "text": "ол"
+          }
+        },
+        {
+          "id": 44,
+          "event": "delta",
+          "data": {
+            "text": " для"
+          }
+        },
+        {
+          "id": 45,
+          "event": "delta",
+          "data": {
+            "text": " «"
+          }
+        },
+        {
+          "id": 46,
+          "event": "delta",
+          "data": {
+            "text": "О"
+          }
+        },
+        {
+          "id": 47,
+          "event": "delta",
+          "data": {
+            "text": "рі"
+          }
+        },
+        {
+          "id": 48,
+          "event": "delta",
+          "data": {
+            "text": "он"
+          }
+        },
+        {
+          "id": 49,
+          "event": "delta",
+          "data": {
+            "text": " X"
+          }
+        },
+        {
+          "id": 50,
+          "event": "delta",
+          "data": {
+            "text": "2"
+          }
+        },
+        {
+          "id": 51,
+          "event": "delta",
+          "data": {
+            "text": "»"
+          }
+        },
+        {
+          "id": 52,
+          "event": "delta",
+          "data": {
+            "text": " і"
+          }
+        },
+        {
+          "id": 53,
+          "event": "delta",
+          "data": {
+            "text": " два"
+          }
+        },
+        {
+          "id": 54,
+          "event": "delta",
+          "data": {
+            "text": " каб"
+          }
+        },
+        {
+          "id": 55,
+          "event": "delta",
+          "data": {
+            "text": "елі"
+          }
+        },
+        {
+          "id": 56,
+          "event": "delta",
+          "data": {
+            "text": " USB"
+          }
+        },
+        {
+          "id": 57,
+          "event": "delta",
+          "data": {
+            "text": "‑"
+          }
+        },
+        {
+          "id": 58,
+          "event": "delta",
+          "data": {
+            "text": "C"
+          }
+        },
+        {
+          "id": 59,
+          "event": "delta",
+          "data": {
+            "text": ")"
+          }
+        },
+        {
+          "id": 60,
+          "event": "delta",
+          "data": {
+            "text": " було"
+          }
+        },
+        {
+          "id": 61,
+          "event": "delta",
+          "data": {
+            "text": " с"
+          }
+        },
+        {
+          "id": 62,
+          "event": "delta",
+          "data": {
+            "text": "кас"
+          }
+        },
+        {
+          "id": 63,
+          "event": "delta",
+          "data": {
+            "text": "овано"
+          }
+        },
+        {
+          "id": 64,
+          "event": "delta",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "id": 65,
+          "event": "delta",
+          "data": {
+            "text": "06"
+          }
+        },
+        {
+          "id": 66,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 67,
+          "event": "delta",
+          "data": {
+            "text": "10"
+          }
+        },
+        {
+          "id": 68,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 69,
+          "event": "delta",
+          "data": {
+            "text": "202"
+          }
+        },
+        {
+          "id": 70,
+          "event": "delta",
+          "data": {
+            "text": "6"
+          }
+        },
+        {
+          "id": 71,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 72,
+          "event": "delta",
+          "data": {
+            "text": " О"
+          }
+        },
+        {
+          "id": 73,
+          "event": "delta",
+          "data": {
+            "text": "ск"
+          }
+        },
+        {
+          "id": 74,
+          "event": "delta",
+          "data": {
+            "text": "ільки"
+          }
+        },
+        {
+          "id": 75,
+          "event": "delta",
+          "data": {
+            "text": " оп"
+          }
+        },
+        {
+          "id": 76,
+          "event": "delta",
+          "data": {
+            "text": "лата"
+          }
+        },
+        {
+          "id": 77,
+          "event": "delta",
+          "data": {
+            "text": " мала"
+          }
+        },
+        {
+          "id": 78,
+          "event": "delta",
+          "data": {
+            "text": " бути"
+          }
+        },
+        {
+          "id": 79,
+          "event": "delta",
+          "data": {
+            "text": " здійс"
+          }
+        },
+        {
+          "id": 80,
+          "event": "delta",
+          "data": {
+            "text": "н"
+          }
+        },
+        {
+          "id": 81,
+          "event": "delta",
+          "data": {
+            "text": "ена"
+          }
+        },
+        {
+          "id": 82,
+          "event": "delta",
+          "data": {
+            "text": " при"
+          }
+        },
+        {
+          "id": 83,
+          "event": "delta",
+          "data": {
+            "text": " отрим"
+          }
+        },
+        {
+          "id": 84,
+          "event": "delta",
+          "data": {
+            "text": "анні"
+          }
+        },
+        {
+          "id": 85,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 86,
+          "event": "delta",
+          "data": {
+            "text": " повер"
+          }
+        },
+        {
+          "id": 87,
+          "event": "delta",
+          "data": {
+            "text": "нення"
+          }
+        },
+        {
+          "id": 88,
+          "event": "delta",
+          "data": {
+            "text": " кош"
+          }
+        },
+        {
+          "id": 89,
+          "event": "delta",
+          "data": {
+            "text": "тів"
+          }
+        },
+        {
+          "id": 90,
+          "event": "delta",
+          "data": {
+            "text": " не"
+          }
+        },
+        {
+          "id": 91,
+          "event": "delta",
+          "data": {
+            "text": " потрібно"
+          }
+        },
+        {
+          "id": 92,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 93,
+          "event": "delta",
+          "data": {
+            "text": " Кур"
+          }
+        },
+        {
+          "id": 94,
+          "event": "delta",
+          "data": {
+            "text": "’є"
+          }
+        },
+        {
+          "id": 95,
+          "event": "delta",
+          "data": {
+            "text": "р"
+          }
+        },
+        {
+          "id": 96,
+          "event": "delta",
+          "data": {
+            "text": "ська"
+          }
+        },
+        {
+          "id": 97,
+          "event": "delta",
+          "data": {
+            "text": " доставка"
+          }
+        },
+        {
+          "id": 98,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 99,
+          "event": "delta",
+          "data": {
+            "text": " зап"
+          }
+        },
+        {
+          "id": 100,
+          "event": "delta",
+          "data": {
+            "text": "лан"
+          }
+        },
+        {
+          "id": 101,
+          "event": "delta",
+          "data": {
+            "text": "ована"
+          }
+        },
+        {
+          "id": 102,
+          "event": "delta",
+          "data": {
+            "text": " на"
+          }
+        },
+        {
+          "id": 103,
+          "event": "delta",
+          "data": {
+            "text": " "
+          }
+        },
+        {
+          "id": 104,
+          "event": "delta",
+          "data": {
+            "text": "07"
+          }
+        },
+        {
+          "id": 105,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 106,
+          "event": "delta",
+          "data": {
+            "text": "10"
+          }
+        },
+        {
+          "id": 107,
+          "event": "delta",
+          "data": {
+            "text": "."
+          }
+        },
+        {
+          "id": 108,
+          "event": "delta",
+          "data": {
+            "text": "202"
+          }
+        },
+        {
+          "id": 109,
+          "event": "delta",
+          "data": {
+            "text": "6"
+          }
+        },
+        {
+          "id": 110,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 111,
+          "event": "delta",
+          "data": {
+            "text": " також"
+          }
+        },
+        {
+          "id": 112,
+          "event": "delta",
+          "data": {
+            "text": " с"
+          }
+        },
+        {
+          "id": 113,
+          "event": "delta",
+          "data": {
+            "text": "кас"
+          }
+        },
+        {
+          "id": 114,
+          "event": "delta",
+          "data": {
+            "text": "ована"
+          }
+        },
+        {
+          "id": 115,
+          "event": "delta",
+          "data": {
+            "text": ".\n\n"
+          }
+        },
+        {
+          "id": 116,
+          "event": "delta",
+          "data": {
+            "text": "Як"
+          }
+        },
+        {
+          "id": 117,
+          "event": "delta",
+          "data": {
+            "text": "що"
+          }
+        },
+        {
+          "id": 118,
+          "event": "delta",
+          "data": {
+            "text": " у"
+          }
+        },
+        {
+          "id": 119,
+          "event": "delta",
+          "data": {
+            "text": " вас"
+          }
+        },
+        {
+          "id": 120,
+          "event": "delta",
+          "data": {
+            "text": " вини"
+          }
+        },
+        {
+          "id": 121,
+          "event": "delta",
+          "data": {
+            "text": "к"
+          }
+        },
+        {
+          "id": 122,
+          "event": "delta",
+          "data": {
+            "text": "ли"
+          }
+        },
+        {
+          "id": 123,
+          "event": "delta",
+          "data": {
+            "text": " дод"
+          }
+        },
+        {
+          "id": 124,
+          "event": "delta",
+          "data": {
+            "text": "атков"
+          }
+        },
+        {
+          "id": 125,
+          "event": "delta",
+          "data": {
+            "text": "і"
+          }
+        },
+        {
+          "id": 126,
+          "event": "delta",
+          "data": {
+            "text": " зап"
+          }
+        },
+        {
+          "id": 127,
+          "event": "delta",
+          "data": {
+            "text": "ит"
+          }
+        },
+        {
+          "id": 128,
+          "event": "delta",
+          "data": {
+            "text": "ання"
+          }
+        },
+        {
+          "id": 129,
+          "event": "delta",
+          "data": {
+            "text": " або"
+          }
+        },
+        {
+          "id": 130,
+          "event": "delta",
+          "data": {
+            "text": " потріб"
+          }
+        },
+        {
+          "id": 131,
+          "event": "delta",
+          "data": {
+            "text": "на"
+          }
+        },
+        {
+          "id": 132,
+          "event": "delta",
+          "data": {
+            "text": " допом"
+          }
+        },
+        {
+          "id": 133,
+          "event": "delta",
+          "data": {
+            "text": "ога"
+          }
+        },
+        {
+          "id": 134,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 135,
+          "event": "delta",
+          "data": {
+            "text": " будь"
+          }
+        },
+        {
+          "id": 136,
+          "event": "delta",
+          "data": {
+            "text": " лас"
+          }
+        },
+        {
+          "id": 137,
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          }
+        },
+        {
+          "id": 138,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 139,
+          "event": "delta",
+          "data": {
+            "text": " д"
+          }
+        },
+        {
+          "id": 140,
+          "event": "delta",
+          "data": {
+            "text": "айте"
+          }
+        },
+        {
+          "id": 141,
+          "event": "delta",
+          "data": {
+            "text": " зн"
+          }
+        },
+        {
+          "id": 142,
+          "event": "delta",
+          "data": {
+            "text": "ати"
+          }
+        },
+        {
+          "id": 143,
+          "event": "delta",
+          "data": {
+            "text": ".\n\n"
+          }
+        },
+        {
+          "id": 144,
+          "event": "delta",
+          "data": {
+            "text": "З"
+          }
+        },
+        {
+          "id": 145,
+          "event": "delta",
+          "data": {
+            "text": " пов"
+          }
+        },
+        {
+          "id": 146,
+          "event": "delta",
+          "data": {
+            "text": "а"
+          }
+        },
+        {
+          "id": 147,
+          "event": "delta",
+          "data": {
+            "text": "го"
+          }
+        },
+        {
+          "id": 148,
+          "event": "delta",
+          "data": {
+            "text": "ю"
+          }
+        },
+        {
+          "id": 149,
+          "event": "delta",
+          "data": {
+            "text": ","
+          }
+        },
+        {
+          "id": 150,
+          "event": "delta",
+          "data": {
+            "text": "  \n"
+          }
+        },
+        {
+          "id": 151,
+          "event": "delta",
+          "data": {
+            "text": "П"
+          }
+        },
+        {
+          "id": 152,
+          "event": "delta",
+          "data": {
+            "text": "ід"
+          }
+        },
+        {
+          "id": 153,
+          "event": "delta",
+          "data": {
+            "text": "т"
+          }
+        },
+        {
+          "id": 154,
+          "event": "delta",
+          "data": {
+            "text": "рим"
+          }
+        },
+        {
+          "id": 155,
+          "event": "delta",
+          "data": {
+            "text": "ка"
+          }
+        },
+        {
+          "id": 156,
+          "event": "delta",
+          "data": {
+            "text": " С"
+          }
+        },
+        {
+          "id": 157,
+          "event": "delta",
+          "data": {
+            "text": "уз"
+          }
+        },
+        {
+          "id": 158,
+          "event": "delta",
+          "data": {
+            "text": "ір"
+          }
+        },
+        {
+          "id": 159,
+          "event": "delta",
+          "data": {
+            "text": "’я"
+          }
+        },
+        {
+          "id": 160,
+          "event": "done",
+          "data": {
+            "text": "Шановна(ий) клієнтко(е),\n\nДякуємо за звернення. Підтверджуємо, що замовлення №10463 (чохол для «Оріон X2» і два кабелі USB‑C) було скасовано 06.10.2026. Оскільки оплата мала бути здійснена при отриманні, повернення коштів не потрібно. Кур’єрська доставка, запланована на 07.10.2026, також скасована.\n\nЯкщо у вас виникли додаткові запитання або потрібна допомога, будь ласка, дайте знати.\n\nЗ повагою,  \nПідтримка Сузір’я",
+            "provider": "openai",
+            "model": "openai/gpt-oss-20b",
+            "usage": {
+              "completion_tokens": 319,
+              "prompt_tokens": 263,
+              "total_tokens": 582,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": null,
+                "audio_tokens": null,
+                "reasoning_tokens": 154,
+                "rejected_prediction_tokens": null,
+                "text_tokens": null
+              },
+              "prompt_tokens_details": null,
+              "queue_time": 0.118129451,
+              "prompt_time": 0.023305299,
+              "completion_time": 0.343368341,
+              "total_time": 0.36667364
+            },
+            "elapsed": {
+              "first_token": 0.4379999999946449,
+              "total": 0.625
+            },
+            "attempts": 1,
+            "fallback": false,
+            "warnings": []
+          }
+        }
+      ]
+    }
+  }
+]
