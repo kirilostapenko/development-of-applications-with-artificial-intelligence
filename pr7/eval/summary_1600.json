@@ -1,0 +1,90 @@
+{
+  "groups": {
+    "clean": {
+      "files": 9,
+      "decision_match": 6,
+      "prompt_tokens": 20934,
+      "правильно": 256,
+      "caught": 6,
+      "silent": 4,
+      "помилка": 27
+    },
+    "blur": {
+      "files": 3,
+      "decision_match": 1,
+      "prompt_tokens": 6978,
+      "правильно": 106,
+      "caught": 3,
+      "silent": 0,
+      "помилка": 20
+    },
+    "lowres": {
+      "files": 3,
+      "decision_match": 2,
+      "prompt_tokens": 6978,
+      "правильно": 115,
+      "caught": 1,
+      "silent": 0,
+      "помилка": 11
+    },
+    "jpeg": {
+      "files": 3,
+      "decision_match": 2,
+      "prompt_tokens": 6978,
+      "правильно": 116,
+      "caught": 2,
+      "silent": 0,
+      "помилка": 10
+    },
+    "faded": {
+      "files": 3,
+      "decision_match": 1,
+      "prompt_tokens": 6978,
+      "правильно": 113,
+      "caught": 3,
+      "silent": 0,
+      "помилка": 13
+    },
+    "photo": {
+      "files": 3,
+      "decision_match": 2,
+      "prompt_tokens": 6978,
+      "правильно": 108,
+      "caught": 4,
+      "silent": 5,
+      "помилка": 18
+    },
+    "crop": {
+      "files": 3,
+      "decision_match": 3,
+      "prompt_tokens": 5954,
+      "правильно": 116,
+      "caught": 1,
+      "silent": 0,
+      "помилка": 10
+    },
+    "own": {
+      "files": 2,
+      "decision_match": 0,
+      "prompt_tokens": 4652,
+      "правильно": 55,
+      "caught": 0,
+      "silent": 0,
+      "пропуск": 1,
+      "помилка": 3
+    }
+  },
+  "critical": {
+    "правильно": 80,
+    "помилка": 7
+  },
+  "decisions": {
+    "auto -> auto": 5,
+    "auto -> review": 11,
+    "review -> review": 11,
+    "review -> reject": 1,
+    "reject -> reject": 1
+  },
+  "completed": 29,
+  "expected": 29
+}
